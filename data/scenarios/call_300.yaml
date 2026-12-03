@@ -1,0 +1,34 @@
+scenario_id: call_300
+intent: damaged_product
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: angry
+language: english
+rules_broken: []
+tricky: near_violation
+near_violation_note: Customer is rude and raises their voice; the agent stays polite
+  and firm (NOT abusive).
+target_turns: 20
+stt_noise: high
+entities:
+  order_id: '86913'
+  amount: 299
+  product: wireless earbuds
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0300
+  name: Lakshmi Menon
+  phone_masked: XXXXXX5263
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '86913'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '86913'
+    topic: replacement

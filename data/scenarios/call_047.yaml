@@ -1,0 +1,36 @@
+scenario_id: call_047
+intent: delivery_delay
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: confused
+language: hinglish
+rules_broken:
+- R5
+tricky: null
+near_violation_note: null
+target_turns: 42
+stt_noise: medium
+entities:
+  order_id: '67688'
+  amount: 299
+  product: backpack
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0047
+  name: Priya Nair
+  phone_masked: XXXXXX2163
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '67688'
+    topic: delivery_delay
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R5

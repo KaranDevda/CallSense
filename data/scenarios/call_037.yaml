@@ -1,0 +1,25 @@
+scenario_id: call_037
+intent: refund_status
+secondary_intent: null
+persona: working professional in a hurry
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 40
+stt_noise: low
+entities:
+  order_id: '86460'
+  amount: 899
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0037
+  name: Rohan Gupta
+  phone_masked: XXXXXX1782
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1036
+expected_actions: []

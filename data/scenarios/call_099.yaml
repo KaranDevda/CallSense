@@ -1,0 +1,28 @@
+scenario_id: call_099
+intent: address_change
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: sarcastic
+language: english
+rules_broken: []
+tricky: changes_mind
+near_violation_note: null
+target_turns: 43
+stt_noise: high
+entities:
+  order_id: '25941'
+  amount: 649
+  product: phone cover
+  callback_time: tomorrow at 6 pm
+  refund_promise_days: null
+customer:
+  customer_id: C0099
+  name: Aarav Mehta
+  phone_masked: XXXXXX7666
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1098
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: tomorrow at 6 pm

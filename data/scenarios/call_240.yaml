@@ -1,0 +1,30 @@
+scenario_id: call_240
+intent: delivery_delay
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: near_violation
+near_violation_note: Customer asks to talk to a supervisor and the agent offers a
+  supervisor callback (correct).
+target_turns: 56
+stt_noise: medium
+entities:
+  order_id: '40089'
+  amount: 899
+  product: bedsheet set
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0240
+  name: Neha Kulkarni
+  phone_masked: XXXXXX5572
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '40089'
+    topic: delivery_delay

@@ -1,0 +1,29 @@
+scenario_id: call_188
+intent: refund_status
+secondary_intent: null
+persona: working professional in a hurry
+mood: polite
+language: hindi
+rules_broken:
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 49
+stt_noise: medium
+entities:
+  order_id: '69477'
+  amount: 1599
+  product: mixer grinder
+  callback_time: परसों सुबह 10 बजे
+  refund_promise_days: null
+customer:
+  customer_id: C0188
+  name: Aarav Mehta
+  phone_masked: XXXXXX4335
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1187
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: परसों सुबह 10 बजे

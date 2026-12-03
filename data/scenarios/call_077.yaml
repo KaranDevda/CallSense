@@ -1,0 +1,30 @@
+scenario_id: call_077
+intent: delivery_delay
+secondary_intent: null
+persona: working professional in a hurry
+mood: calm
+language: hinglish
+rules_broken:
+- R4
+tricky: null
+near_violation_note: null
+target_turns: 59
+stt_noise: low
+entities:
+  order_id: '18305'
+  amount: 499
+  product: steel water bottle
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0077
+  name: Neha Kulkarni
+  phone_masked: XXXXXX7631
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '18305'
+    topic: delivery_delay

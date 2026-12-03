@@ -1,0 +1,29 @@
+scenario_id: call_288
+intent: payment_failure
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: frustrated
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 36
+stt_noise: low
+entities:
+  order_id: '46559'
+  amount: 1599
+  product: wireless earbuds
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0288
+  name: Meera Bose
+  phone_masked: XXXXXX7845
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '46559'
+    topic: payment_failure

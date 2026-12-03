@@ -1,0 +1,26 @@
+scenario_id: call_049
+intent: payment_failure
+secondary_intent: null
+persona: working professional in a hurry
+mood: calm
+language: hinglish
+rules_broken:
+- R4
+tricky: null
+near_violation_note: null
+target_turns: 23
+stt_noise: medium
+entities:
+  order_id: '89764'
+  amount: 3999
+  product: phone cover
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0049
+  name: Pooja Patil
+  phone_masked: XXXXXX9743
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: T-1048
+expected_actions: []

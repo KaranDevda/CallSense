@@ -1,0 +1,36 @@
+scenario_id: call_111
+intent: damaged_product
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: confused
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 22
+stt_noise: medium
+entities:
+  order_id: '26036'
+  amount: 2499
+  product: study table lamp
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0111
+  name: Rahul Khanna
+  phone_masked: XXXXXX2692
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '26036'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '26036'
+    topic: replacement
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje

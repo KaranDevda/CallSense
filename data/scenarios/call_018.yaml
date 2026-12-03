@@ -1,0 +1,40 @@
+scenario_id: call_018
+intent: damaged_product
+secondary_intent: refund_status
+persona: homemaker, polite but persistent
+mood: confused
+language: hindi
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 60
+stt_noise: medium
+entities:
+  order_id: '66860'
+  amount: 299
+  product: mixer grinder
+  callback_time: परसों सुबह 10 बजे
+  refund_promise_days: null
+customer:
+  customer_id: C0018
+  name: Aditya Rao
+  phone_masked: XXXXXX1392
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '66860'
+    topic: damaged_product
+- tool: create_task
+  key_args:
+    order_id: '66860'
+    topic: refund_status
+- tool: draft_email
+  key_args:
+    order_id: '66860'
+    topic: replacement
+- tool: schedule_callback
+  key_args:
+    callback_time: परसों सुबह 10 बजे

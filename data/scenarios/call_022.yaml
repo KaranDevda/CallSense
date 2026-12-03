@@ -1,0 +1,28 @@
+scenario_id: call_022
+intent: cancellation
+secondary_intent: null
+persona: working professional in a hurry
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 23
+stt_noise: low
+entities:
+  order_id: '43008'
+  amount: 299
+  product: backpack
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0022
+  name: Priya Nair
+  phone_masked: XXXXXX9745
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1021
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

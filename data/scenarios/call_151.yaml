@@ -1,0 +1,25 @@
+scenario_id: call_151
+intent: wrong_number
+secondary_intent: null
+persona: elderly customer calling for a relative
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 51
+stt_noise: medium
+entities:
+  order_id: null
+  amount: null
+  product: null
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0151
+  name: Priya Nair
+  phone_masked: XXXXXX3546
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions: []

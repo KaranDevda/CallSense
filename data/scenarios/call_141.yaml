@@ -1,0 +1,25 @@
+scenario_id: call_141
+intent: cancellation
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: calm
+language: hinglish
+rules_broken: []
+tricky: changes_mind
+near_violation_note: null
+target_turns: 57
+stt_noise: medium
+entities:
+  order_id: '70118'
+  amount: 299
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0141
+  name: Deepak Yadav
+  phone_masked: XXXXXX4173
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions: []

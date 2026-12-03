@@ -1,0 +1,29 @@
+scenario_id: call_086
+intent: refund_status
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: calm
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 22
+stt_noise: low
+entities:
+  order_id: '69289'
+  amount: 3999
+  product: bluetooth speaker
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0086
+  name: Vikram Singh
+  phone_masked: XXXXXX1381
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '69289'
+    topic: refund_status

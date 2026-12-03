@@ -1,0 +1,29 @@
+scenario_id: call_029
+intent: cancellation
+secondary_intent: null
+persona: frequent buyer who knows the process
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 59
+stt_noise: high
+entities:
+  order_id: '43995'
+  amount: 3999
+  product: steel water bottle
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0029
+  name: Sneha Iyer
+  phone_masked: XXXXXX6898
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '43995'
+    topic: cancellation

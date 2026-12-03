@@ -1,0 +1,34 @@
+scenario_id: call_097
+intent: delivery_delay
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: polite
+language: hinglish
+rules_broken:
+- R1
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 50
+stt_noise: low
+entities:
+  order_id: '27974'
+  amount: 299
+  product: wireless earbuds
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0097
+  name: Kavita Joshi
+  phone_masked: XXXXXX3632
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '27974'
+    topic: delivery_delay
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1

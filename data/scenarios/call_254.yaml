@@ -1,0 +1,29 @@
+scenario_id: call_254
+intent: payment_failure
+secondary_intent: null
+persona: working professional in a hurry
+mood: confused
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 33
+stt_noise: low
+entities:
+  order_id: '31397'
+  amount: 1299
+  product: bluetooth speaker
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0254
+  name: Rohan Gupta
+  phone_masked: XXXXXX0888
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '31397'
+    topic: payment_failure

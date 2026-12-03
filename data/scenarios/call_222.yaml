@@ -1,0 +1,33 @@
+scenario_id: call_222
+intent: address_change
+secondary_intent: payment_failure
+persona: retired schoolteacher, speaks slowly
+mood: frustrated
+language: hinglish
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 41
+stt_noise: medium
+entities:
+  order_id: '76277'
+  amount: 1599
+  product: study table lamp
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0222
+  name: Priya Nair
+  phone_masked: XXXXXX6422
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '76277'
+    topic: address_change
+- tool: create_task
+  key_args:
+    order_id: '76277'
+    topic: payment_failure

@@ -1,0 +1,25 @@
+scenario_id: call_197
+intent: refund_status
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 47
+stt_noise: medium
+entities:
+  order_id: '79063'
+  amount: 2499
+  product: running shoes
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0197
+  name: Neha Kulkarni
+  phone_masked: XXXXXX6088
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1196
+expected_actions: []

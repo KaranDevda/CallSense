@@ -1,0 +1,25 @@
+scenario_id: call_297
+intent: refund_status
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: angry
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 30
+stt_noise: high
+entities:
+  order_id: '21764'
+  amount: 649
+  product: bedsheet set
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0297
+  name: Priya Nair
+  phone_masked: XXXXXX0522
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1296
+expected_actions: []

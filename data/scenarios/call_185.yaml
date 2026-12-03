@@ -1,0 +1,36 @@
+scenario_id: call_185
+intent: damaged_product
+secondary_intent: null
+persona: working professional in a hurry
+mood: confused
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 35
+stt_noise: low
+entities:
+  order_id: '18732'
+  amount: 2499
+  product: running shoes
+  callback_time: aaj raat 8 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0185
+  name: Ananya Das
+  phone_masked: XXXXXX7610
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '18732'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '18732'
+    topic: replacement
+- tool: schedule_callback
+  key_args:
+    callback_time: aaj raat 8 baje

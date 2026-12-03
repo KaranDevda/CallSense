@@ -1,0 +1,32 @@
+scenario_id: call_105
+intent: refund_status
+secondary_intent: null
+persona: working professional in a hurry
+mood: calm
+language: hindi
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 53
+stt_noise: medium
+entities:
+  order_id: '41541'
+  amount: 899
+  product: backpack
+  callback_time: परसों सुबह 10 बजे
+  refund_promise_days: null
+customer:
+  customer_id: C0105
+  name: Fatima Khan
+  phone_masked: XXXXXX4487
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '41541'
+    topic: refund_status
+- tool: schedule_callback
+  key_args:
+    callback_time: परसों सुबह 10 बजे

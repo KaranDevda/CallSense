@@ -1,0 +1,37 @@
+scenario_id: call_039
+intent: damaged_product
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: polite
+language: english
+rules_broken:
+- R6
+tricky: null
+near_violation_note: null
+target_turns: 46
+stt_noise: low
+entities:
+  order_id: '65132'
+  amount: 3999
+  product: bedsheet set
+  callback_time: today at 8 pm
+  refund_promise_days: null
+customer:
+  customer_id: C0039
+  name: Priya Nair
+  phone_masked: XXXXXX9213
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '65132'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '65132'
+    topic: replacement
+- tool: schedule_callback
+  key_args:
+    callback_time: today at 8 pm

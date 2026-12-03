@@ -1,0 +1,28 @@
+scenario_id: call_154
+intent: refund_status
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: confused
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 40
+stt_noise: medium
+entities:
+  order_id: '21018'
+  amount: 1599
+  product: backpack
+  callback_time: day after tomorrow at 10 am
+  refund_promise_days: null
+customer:
+  customer_id: C0154
+  name: Ananya Das
+  phone_masked: XXXXXX2694
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1153
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: day after tomorrow at 10 am

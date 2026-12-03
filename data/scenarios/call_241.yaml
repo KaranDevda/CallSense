@@ -1,0 +1,29 @@
+scenario_id: call_241
+intent: address_change
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: calm
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 45
+stt_noise: medium
+entities:
+  order_id: '54918'
+  amount: 499
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0241
+  name: Deepak Yadav
+  phone_masked: XXXXXX4391
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '54918'
+    topic: address_change

@@ -1,0 +1,32 @@
+scenario_id: call_147
+intent: address_change
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: anxious
+language: hinglish
+rules_broken:
+- R1
+tricky: null
+near_violation_note: null
+target_turns: 27
+stt_noise: low
+entities:
+  order_id: '91779'
+  amount: 1299
+  product: phone cover
+  callback_time: aaj raat 8 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0147
+  name: Neha Kulkarni
+  phone_masked: XXXXXX0202
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1146
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: aaj raat 8 baje
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1

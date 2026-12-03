@@ -1,0 +1,37 @@
+scenario_id: call_011
+intent: delivery_delay
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: frustrated
+language: hinglish
+rules_broken:
+- R3
+- R7
+tricky: null
+near_violation_note: null
+target_turns: 43
+stt_noise: high
+entities:
+  order_id: '27168'
+  amount: 899
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0011
+  name: Priya Nair
+  phone_masked: XXXXXX4597
+other_customer_name: Aditya Rao
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '27168'
+    topic: delivery_delay
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R3
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R7

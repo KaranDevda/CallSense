@@ -1,0 +1,32 @@
+scenario_id: call_164
+intent: cancellation
+secondary_intent: null
+persona: working professional in a hurry
+mood: sarcastic
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 22
+stt_noise: low
+entities:
+  order_id: '63208'
+  amount: 3999
+  product: bedsheet set
+  callback_time: tomorrow at 6 pm
+  refund_promise_days: null
+customer:
+  customer_id: C0164
+  name: Arjun Reddy
+  phone_masked: XXXXXX7275
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '63208'
+    topic: cancellation
+- tool: schedule_callback
+  key_args:
+    callback_time: tomorrow at 6 pm

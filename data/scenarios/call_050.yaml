@@ -1,0 +1,29 @@
+scenario_id: call_050
+intent: cancellation
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: calm
+language: hinglish
+rules_broken:
+- R5
+tricky: null
+near_violation_note: null
+target_turns: 39
+stt_noise: medium
+entities:
+  order_id: '10515'
+  amount: 2499
+  product: backpack
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0050
+  name: Sneha Iyer
+  phone_masked: XXXXXX0202
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1049
+expected_actions:
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R5

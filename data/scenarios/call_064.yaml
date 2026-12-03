@@ -1,0 +1,30 @@
+scenario_id: call_064
+intent: damaged_product
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: angry
+language: hinglish
+rules_broken:
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 33
+stt_noise: high
+entities:
+  order_id: '73240'
+  amount: 2499
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0064
+  name: Sneha Iyer
+  phone_masked: XXXXXX3201
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1063
+expected_actions:
+- tool: draft_email
+  key_args:
+    order_id: '73240'
+    topic: replacement

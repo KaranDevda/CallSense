@@ -1,0 +1,36 @@
+scenario_id: call_127
+intent: payment_failure
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: confused
+language: hinglish
+rules_broken:
+- R1
+tricky: null
+near_violation_note: null
+target_turns: 20
+stt_noise: medium
+entities:
+  order_id: '31163'
+  amount: 299
+  product: mixer grinder
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0127
+  name: Manoj Tiwari
+  phone_masked: XXXXXX0693
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '31163'
+    topic: payment_failure
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1

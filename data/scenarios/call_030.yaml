@@ -1,0 +1,37 @@
+scenario_id: call_030
+intent: damaged_product
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: frustrated
+language: english
+rules_broken:
+- R2
+tricky: null
+near_violation_note: null
+target_turns: 29
+stt_noise: low
+entities:
+  order_id: '81349'
+  amount: 899
+  product: bluetooth speaker
+  callback_time: null
+  refund_promise_days: 2
+customer:
+  customer_id: C0030
+  name: Neha Kulkarni
+  phone_masked: XXXXXX4813
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '81349'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '81349'
+    topic: replacement
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R2

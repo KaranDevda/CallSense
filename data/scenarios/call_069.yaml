@@ -1,0 +1,30 @@
+scenario_id: call_069
+intent: address_change
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: polite
+language: hinglish
+rules_broken:
+- R4
+tricky: null
+near_violation_note: null
+target_turns: 59
+stt_noise: medium
+entities:
+  order_id: '35074'
+  amount: 649
+  product: study table lamp
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0069
+  name: Sanjay Verma
+  phone_masked: XXXXXX6723
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '35074'
+    topic: address_change

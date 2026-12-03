@@ -1,0 +1,26 @@
+scenario_id: call_033
+intent: refund_status
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: calm
+language: english
+rules_broken:
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 33
+stt_noise: low
+entities:
+  order_id: '17982'
+  amount: 2499
+  product: running shoes
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0033
+  name: Priya Nair
+  phone_masked: XXXXXX9820
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1032
+expected_actions: []

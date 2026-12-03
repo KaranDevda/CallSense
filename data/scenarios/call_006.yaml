@@ -1,0 +1,33 @@
+scenario_id: call_006
+intent: refund_status
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: near_violation
+near_violation_note: Agent first asks for the order ID, then shares the status (verification
+  done correctly).
+target_turns: 53
+stt_noise: low
+entities:
+  order_id: '96149'
+  amount: 499
+  product: phone cover
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0006
+  name: Neha Kulkarni
+  phone_masked: XXXXXX9302
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '96149'
+    topic: refund_status
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje

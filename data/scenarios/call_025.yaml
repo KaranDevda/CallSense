@@ -1,0 +1,33 @@
+scenario_id: call_025
+intent: damaged_product
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: confused
+language: hinglish
+rules_broken:
+- R6
+tricky: null
+near_violation_note: null
+target_turns: 41
+stt_noise: medium
+entities:
+  order_id: '75688'
+  amount: 299
+  product: mixer grinder
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0025
+  name: Meera Bose
+  phone_masked: XXXXXX4063
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1024
+expected_actions:
+- tool: draft_email
+  key_args:
+    order_id: '75688'
+    topic: replacement
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

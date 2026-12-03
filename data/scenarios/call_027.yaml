@@ -1,0 +1,32 @@
+scenario_id: call_027
+intent: cancellation
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: sarcastic
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 40
+stt_noise: medium
+entities:
+  order_id: '86865'
+  amount: 1299
+  product: steel water bottle
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0027
+  name: Fatima Khan
+  phone_masked: XXXXXX2174
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '86865'
+    topic: cancellation
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje

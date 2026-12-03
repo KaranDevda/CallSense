@@ -1,0 +1,29 @@
+scenario_id: call_200
+intent: refund_status
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: confused
+language: hinglish
+rules_broken:
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 20
+stt_noise: low
+entities:
+  order_id: '31161'
+  amount: 3999
+  product: cotton kurta
+  callback_time: aaj raat 8 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0200
+  name: Imran Sheikh
+  phone_masked: XXXXXX6581
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1199
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: aaj raat 8 baje

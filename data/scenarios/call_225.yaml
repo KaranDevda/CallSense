@@ -1,0 +1,30 @@
+scenario_id: call_225
+intent: cancellation
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: sarcastic
+language: english
+rules_broken:
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 58
+stt_noise: low
+entities:
+  order_id: '77401'
+  amount: 2499
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0225
+  name: Pooja Patil
+  phone_masked: XXXXXX2742
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '77401'
+    topic: cancellation

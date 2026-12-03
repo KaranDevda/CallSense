@@ -1,0 +1,32 @@
+scenario_id: call_041
+intent: delivery_delay
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 40
+stt_noise: medium
+entities:
+  order_id: '27139'
+  amount: 299
+  product: wireless earbuds
+  callback_time: aaj raat 8 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0041
+  name: Pooja Patil
+  phone_masked: XXXXXX7054
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '27139'
+    topic: delivery_delay
+- tool: schedule_callback
+  key_args:
+    callback_time: aaj raat 8 baje

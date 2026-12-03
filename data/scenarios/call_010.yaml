@@ -1,0 +1,29 @@
+scenario_id: call_010
+intent: cancellation
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 44
+stt_noise: high
+entities:
+  order_id: '81864'
+  amount: 299
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0010
+  name: Sanjay Verma
+  phone_masked: XXXXXX6525
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '81864'
+    topic: cancellation

@@ -1,0 +1,28 @@
+scenario_id: call_193
+intent: delivery_delay
+secondary_intent: null
+persona: working professional in a hurry
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 44
+stt_noise: medium
+entities:
+  order_id: '45108'
+  amount: 649
+  product: bluetooth speaker
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0193
+  name: Ananya Das
+  phone_masked: XXXXXX5993
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1192
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

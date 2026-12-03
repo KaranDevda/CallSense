@@ -1,0 +1,36 @@
+scenario_id: call_270
+intent: delivery_delay
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: angry
+language: hindi
+rules_broken:
+- R1
+- R5
+tricky: null
+near_violation_note: null
+target_turns: 48
+stt_noise: medium
+entities:
+  order_id: '68435'
+  amount: 299
+  product: cotton kurta
+  callback_time: आज रात 8 बजे
+  refund_promise_days: null
+customer:
+  customer_id: C0270
+  name: Rohan Gupta
+  phone_masked: XXXXXX6630
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1269
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: आज रात 8 बजे
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R5

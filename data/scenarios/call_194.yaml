@@ -1,0 +1,30 @@
+scenario_id: call_194
+intent: delivery_delay
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: anxious
+language: hindi
+rules_broken:
+- R6
+tricky: null
+near_violation_note: null
+target_turns: 38
+stt_noise: high
+entities:
+  order_id: '91487'
+  amount: 1299
+  product: bluetooth speaker
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0194
+  name: Rahul Khanna
+  phone_masked: XXXXXX1684
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '91487'
+    topic: delivery_delay

@@ -1,0 +1,34 @@
+scenario_id: call_178
+intent: payment_failure
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: anxious
+language: english
+rules_broken:
+- R5
+- R6
+tricky: null
+near_violation_note: null
+target_turns: 25
+stt_noise: high
+entities:
+  order_id: '12206'
+  amount: 1599
+  product: steel water bottle
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0178
+  name: Vikram Singh
+  phone_masked: XXXXXX4143
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '12206'
+    topic: payment_failure
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R5

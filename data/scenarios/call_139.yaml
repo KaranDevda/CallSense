@@ -1,0 +1,29 @@
+scenario_id: call_139
+intent: delivery_delay
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: frustrated
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 38
+stt_noise: low
+entities:
+  order_id: '54299'
+  amount: 2499
+  product: running shoes
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0139
+  name: Aditya Rao
+  phone_masked: XXXXXX4070
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '54299'
+    topic: delivery_delay

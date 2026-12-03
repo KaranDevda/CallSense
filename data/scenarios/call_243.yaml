@@ -1,0 +1,29 @@
+scenario_id: call_243
+intent: payment_failure
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: sarcastic
+language: hinglish
+rules_broken: []
+tricky: near_violation
+near_violation_note: Agent says refunds normally take 5-7 working days and that the
+  bank may sometimes show it slightly earlier (NOT a firm shorter promise).
+target_turns: 32
+stt_noise: medium
+entities:
+  order_id: '93358'
+  amount: 499
+  product: bedsheet set
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0243
+  name: Lakshmi Menon
+  phone_masked: XXXXXX3111
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1242
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

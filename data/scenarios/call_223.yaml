@@ -1,0 +1,26 @@
+scenario_id: call_223
+intent: cancellation
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: frustrated
+language: hinglish
+rules_broken:
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 25
+stt_noise: medium
+entities:
+  order_id: '82227'
+  amount: 1299
+  product: bluetooth speaker
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0223
+  name: Lakshmi Menon
+  phone_masked: XXXXXX0267
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1222
+expected_actions: []

@@ -1,0 +1,32 @@
+scenario_id: call_116
+intent: cancellation
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: frustrated
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 44
+stt_noise: low
+entities:
+  order_id: '28740'
+  amount: 1299
+  product: bluetooth speaker
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0116
+  name: Neha Kulkarni
+  phone_masked: XXXXXX4491
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '28740'
+    topic: cancellation
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje

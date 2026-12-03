@@ -1,0 +1,32 @@
+scenario_id: call_028
+intent: payment_failure
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: frustrated
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 47
+stt_noise: high
+entities:
+  order_id: '52728'
+  amount: 299
+  product: bluetooth speaker
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0028
+  name: Rahul Khanna
+  phone_masked: XXXXXX2620
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '52728'
+    topic: payment_failure
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

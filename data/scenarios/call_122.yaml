@@ -1,0 +1,30 @@
+scenario_id: call_122
+intent: delivery_delay
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: near_violation
+near_violation_note: Agent first asks for the order ID, then shares the status (verification
+  done correctly).
+target_turns: 58
+stt_noise: high
+entities:
+  order_id: '62200'
+  amount: 899
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0122
+  name: Isha Malhotra
+  phone_masked: XXXXXX4981
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '62200'
+    topic: delivery_delay

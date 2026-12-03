@@ -1,0 +1,29 @@
+scenario_id: call_161
+intent: complaint_about_agent
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: confused
+language: english
+rules_broken:
+- R3
+tricky: null
+near_violation_note: null
+target_turns: 53
+stt_noise: high
+entities:
+  order_id: '65345'
+  amount: 299
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0161
+  name: Ananya Das
+  phone_masked: XXXXXX6012
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1160
+expected_actions:
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R3

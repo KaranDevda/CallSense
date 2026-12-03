@@ -1,0 +1,29 @@
+scenario_id: call_183
+intent: refund_status
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: confused
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 48
+stt_noise: low
+entities:
+  order_id: '89715'
+  amount: 899
+  product: steel water bottle
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0183
+  name: Rohan Gupta
+  phone_masked: XXXXXX5431
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '89715'
+    topic: refund_status

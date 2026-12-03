@@ -1,0 +1,25 @@
+scenario_id: call_257
+intent: wrong_number
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: calm
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 23
+stt_noise: medium
+entities:
+  order_id: null
+  amount: null
+  product: null
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0257
+  name: Manoj Tiwari
+  phone_masked: XXXXXX3454
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions: []

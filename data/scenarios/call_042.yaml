@@ -1,0 +1,28 @@
+scenario_id: call_042
+intent: refund_status
+secondary_intent: null
+persona: elderly customer calling for a relative
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 30
+stt_noise: medium
+entities:
+  order_id: '79707'
+  amount: 499
+  product: phone cover
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0042
+  name: Rahul Khanna
+  phone_masked: XXXXXX2231
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1041
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje

@@ -1,0 +1,30 @@
+scenario_id: call_251
+intent: damaged_product
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: sarcastic
+language: english
+rules_broken:
+- R6
+tricky: null
+near_violation_note: null
+target_turns: 20
+stt_noise: low
+entities:
+  order_id: '91978'
+  amount: 299
+  product: phone cover
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0251
+  name: Kavita Joshi
+  phone_masked: XXXXXX0080
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: T-1250
+expected_actions:
+- tool: draft_email
+  key_args:
+    order_id: '91978'
+    topic: replacement

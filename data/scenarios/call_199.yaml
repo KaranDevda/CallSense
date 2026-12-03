@@ -1,0 +1,37 @@
+scenario_id: call_199
+intent: delivery_delay
+secondary_intent: damaged_product
+persona: college student, casual tone
+mood: calm
+language: english
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 48
+stt_noise: medium
+entities:
+  order_id: '24346'
+  amount: 2499
+  product: study table lamp
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0199
+  name: Aarav Mehta
+  phone_masked: XXXXXX1766
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '24346'
+    topic: delivery_delay
+- tool: create_task
+  key_args:
+    order_id: '24346'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '24346'
+    topic: replacement

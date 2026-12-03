@@ -1,0 +1,25 @@
+scenario_id: call_182
+intent: wrong_number
+secondary_intent: null
+persona: elderly customer calling for a relative
+mood: sarcastic
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 37
+stt_noise: high
+entities:
+  order_id: null
+  amount: null
+  product: null
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0182
+  name: Manoj Tiwari
+  phone_masked: XXXXXX2567
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions: []

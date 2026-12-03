@@ -1,0 +1,36 @@
+scenario_id: call_016
+intent: complaint_about_agent
+secondary_intent: cancellation
+persona: frequent buyer who knows the process
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 21
+stt_noise: low
+entities:
+  order_id: '79020'
+  amount: 2499
+  product: study table lamp
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0016
+  name: Deepak Yadav
+  phone_masked: XXXXXX8670
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '79020'
+    topic: complaint_about_agent
+- tool: create_task
+  key_args:
+    order_id: '79020'
+    topic: cancellation
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

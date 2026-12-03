@@ -1,0 +1,29 @@
+scenario_id: call_032
+intent: refund_status
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: polite
+language: hinglish
+rules_broken:
+- R2
+tricky: null
+near_violation_note: null
+target_turns: 59
+stt_noise: medium
+entities:
+  order_id: '27180'
+  amount: 1299
+  product: wireless earbuds
+  callback_time: null
+  refund_promise_days: 1
+customer:
+  customer_id: C0032
+  name: Manoj Tiwari
+  phone_masked: XXXXXX3181
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: T-1031
+expected_actions:
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R2

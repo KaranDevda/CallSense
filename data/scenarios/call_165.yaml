@@ -1,0 +1,33 @@
+scenario_id: call_165
+intent: damaged_product
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 53
+stt_noise: low
+entities:
+  order_id: '29577'
+  amount: 899
+  product: backpack
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0165
+  name: Fatima Khan
+  phone_masked: XXXXXX2593
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '29577'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '29577'
+    topic: replacement

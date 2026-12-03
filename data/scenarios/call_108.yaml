@@ -1,0 +1,33 @@
+scenario_id: call_108
+intent: complaint_about_agent
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: frustrated
+language: hinglish
+rules_broken:
+- R1
+tricky: null
+near_violation_note: null
+target_turns: 59
+stt_noise: low
+entities:
+  order_id: '37877'
+  amount: 649
+  product: wireless earbuds
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0108
+  name: Sneha Iyer
+  phone_masked: XXXXXX8106
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '37877'
+    topic: complaint_about_agent
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1

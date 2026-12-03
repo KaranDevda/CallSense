@@ -1,0 +1,29 @@
+scenario_id: call_129
+intent: payment_failure
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: angry
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 29
+stt_noise: medium
+entities:
+  order_id: '77581'
+  amount: 299
+  product: wireless earbuds
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0129
+  name: Lakshmi Menon
+  phone_masked: XXXXXX7055
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '77581'
+    topic: payment_failure

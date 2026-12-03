@@ -1,0 +1,32 @@
+scenario_id: call_015
+intent: refund_status
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 37
+stt_noise: medium
+entities:
+  order_id: '23470'
+  amount: 2499
+  product: study table lamp
+  callback_time: aaj raat 8 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0015
+  name: Arjun Reddy
+  phone_masked: XXXXXX9332
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '23470'
+    topic: refund_status
+- tool: schedule_callback
+  key_args:
+    callback_time: aaj raat 8 baje

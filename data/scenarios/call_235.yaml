@@ -1,0 +1,29 @@
+scenario_id: call_235
+intent: address_change
+secondary_intent: payment_failure
+persona: college student, casual tone
+mood: polite
+language: english
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 60
+stt_noise: medium
+entities:
+  order_id: '81553'
+  amount: 499
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0235
+  name: Sneha Iyer
+  phone_masked: XXXXXX9875
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1234
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '81553'
+    topic: payment_failure

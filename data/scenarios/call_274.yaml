@@ -1,0 +1,36 @@
+scenario_id: call_274
+intent: address_change
+secondary_intent: complaint_about_agent
+persona: retired schoolteacher, speaks slowly
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 33
+stt_noise: high
+entities:
+  order_id: '53113'
+  amount: 299
+  product: backpack
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0274
+  name: Priya Nair
+  phone_masked: XXXXXX6024
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '53113'
+    topic: address_change
+- tool: create_task
+  key_args:
+    order_id: '53113'
+    topic: complaint_about_agent
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

@@ -1,0 +1,29 @@
+scenario_id: call_176
+intent: cancellation
+secondary_intent: null
+persona: frequent buyer who knows the process
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 54
+stt_noise: medium
+entities:
+  order_id: '19491'
+  amount: 499
+  product: running shoes
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0176
+  name: Vikram Singh
+  phone_masked: XXXXXX3448
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '19491'
+    topic: cancellation

@@ -1,0 +1,33 @@
+scenario_id: call_088
+intent: complaint_about_agent
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: calm
+language: hinglish
+rules_broken:
+- R7
+tricky: null
+near_violation_note: null
+target_turns: 59
+stt_noise: high
+entities:
+  order_id: '79898'
+  amount: 1299
+  product: backpack
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0088
+  name: Ananya Das
+  phone_masked: XXXXXX6847
+other_customer_name: Pooja Patil
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '79898'
+    topic: complaint_about_agent
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R7

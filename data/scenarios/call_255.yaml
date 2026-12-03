@@ -1,0 +1,32 @@
+scenario_id: call_255
+intent: delivery_delay
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: sarcastic
+language: hinglish
+rules_broken:
+- R5
+tricky: null
+near_violation_note: null
+target_turns: 26
+stt_noise: low
+entities:
+  order_id: '17261'
+  amount: 1599
+  product: cotton kurta
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0255
+  name: Imran Sheikh
+  phone_masked: XXXXXX7029
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1254
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R5

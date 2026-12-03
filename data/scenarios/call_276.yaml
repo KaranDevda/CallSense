@@ -1,0 +1,28 @@
+scenario_id: call_276
+intent: address_change
+secondary_intent: null
+persona: frequent buyer who knows the process
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 21
+stt_noise: medium
+entities:
+  order_id: '52406'
+  amount: 299
+  product: study table lamp
+  callback_time: aaj raat 8 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0276
+  name: Aditya Rao
+  phone_masked: XXXXXX4439
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1275
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: aaj raat 8 baje

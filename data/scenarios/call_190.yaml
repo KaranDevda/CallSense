@@ -1,0 +1,29 @@
+scenario_id: call_190
+intent: cancellation
+secondary_intent: null
+persona: working professional in a hurry
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 23
+stt_noise: medium
+entities:
+  order_id: '54453'
+  amount: 499
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0190
+  name: Arjun Reddy
+  phone_masked: XXXXXX6176
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '54453'
+    topic: cancellation

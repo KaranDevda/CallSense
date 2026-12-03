@@ -1,0 +1,34 @@
+scenario_id: call_239
+intent: refund_status
+secondary_intent: null
+persona: elderly customer calling for a relative
+mood: confused
+language: hinglish
+rules_broken:
+- R1
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 55
+stt_noise: medium
+entities:
+  order_id: '38204'
+  amount: 3999
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0239
+  name: Deepak Yadav
+  phone_masked: XXXXXX1182
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '38204'
+    topic: refund_status
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1

@@ -1,0 +1,33 @@
+scenario_id: call_014
+intent: damaged_product
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: frustrated
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 35
+stt_noise: low
+entities:
+  order_id: '95154'
+  amount: 1599
+  product: bluetooth speaker
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0014
+  name: Deepak Yadav
+  phone_masked: XXXXXX8144
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '95154'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '95154'
+    topic: replacement
