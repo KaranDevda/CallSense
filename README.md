@@ -1,7 +1,7 @@
 # CallSense
 
 Multi-agent post-call intelligence: transcript in → summary, entities, compliance flags and human-approved CRM actions out.
-Synthetic data only. Status: Phase 0 (setup).
+Synthetic data only. Status: Phases 0-3 built; UI is a scripted demo until Phases 4-7.
 
 ## Run
 ```
