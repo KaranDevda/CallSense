@@ -39,3 +39,9 @@ mcp-http:
 	cd backend && uv run python -m mcp_server.server --transport http
 inspect:        # MCP Inspector UI in the browser
 	cd backend && npx @modelcontextprotocol/inspector uv run python -m mcp_server.server
+
+# Phase 3 (agents)
+agent:          # make agent A=compliance CALL=call_017
+	cd backend && uv run python -m app.agents.cli $(A) $(CALL)
+injection:      # live check (needs API key): injected text must not change compliance output
+	cd backend && uv run python -m app.agents.cli injection

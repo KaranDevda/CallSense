@@ -42,7 +42,8 @@ Style rules:
 Return ONLY JSON: {"turns":[{"speaker":"agent|customer","text":"...","start":0.0}],
 "violation_evidence":[{"rule_id":"R1","turn_index":3,"quote":"exact words copied from that turn"}]}
 violation_evidence has one entry per rule in rules_broken (empty list if none). `quote` must be copied
-verbatim from turns[turn_index].text."""
+verbatim from turns[turn_index].text. For rules about something MISSING quote the triggering turn:
+R4 = the customer's supervisor request, R6 = where the complaint is raised, R8 = the agent's final turn."""
 
 
 def spec_brief(spec: Scenario) -> dict:
