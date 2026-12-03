@@ -8,3 +8,8 @@
 6. **Alignment checker never sees the spec** – Haiku reads the transcript cold; code compares to the spec, so disagreements are real signals (and generator≠checker model reduces self-agreement bias).
 7. **Test split frozen by hash** – `split.json` is write-once; `split check` recomputes a SHA-256 over test gold.
 8. **Seed CRM generated from the specs** – guarantees orders/customers/open tickets match the transcripts (~20% of calls have an existing open ticket for the duplicate-action guardrail).
+9. **mcp pinned `<2`** – the SOP's FastMCP API (`mcp.server.fastmcp`) was renamed to `MCPServer` in mcp 2.x; pinning keeps the documented API.
+10. **Approval + idempotency live in one helper (`mcp_server/core.py`)** – every write tool goes through `run_write`: approval must exist, be `approved`, and be granted for THAT tool; then a replay check; then the write and its log row commit in one transaction. Defence in depth: a buggy agent still can't write.
+11. **Idempotency stored in `tool_calls` with a partial unique index** (tool, key) WHERE status='ok' – the database, not app code, guarantees one result per key; a race returns the winner's result.
+12. **Structured errors, not exceptions** – tools return `{ok:false, error:{code,message,hint}}` so the agent can react; failures are logged too.
+13. **Tests run against a real Postgres (`callsense_test`)** – approval/idempotency/transaction behaviour is the point, so mocks would prove nothing; tests skip if the DB is absent.

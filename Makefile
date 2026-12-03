@@ -31,3 +31,11 @@ split:
 	cd backend && uv run python -m app.datagen.split candidates && uv run python -m app.datagen.split split
 report:
 	cd backend && uv run python -m app.datagen.report
+
+# Phase 2 (MCP)
+mcp:            # stdio server
+	cd backend && uv run python -m mcp_server.server
+mcp-http:
+	cd backend && uv run python -m mcp_server.server --transport http
+inspect:        # MCP Inspector UI in the browser
+	cd backend && npx @modelcontextprotocol/inspector uv run python -m mcp_server.server
