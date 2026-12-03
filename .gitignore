@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+node_modules/
+.cache/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.next/
+.DS_Store
