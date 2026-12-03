@@ -45,3 +45,7 @@ agent:          # make agent A=compliance CALL=call_017
 	cd backend && uv run python -m app.agents.cli $(A) $(CALL)
 injection:      # live check (needs API key): injected text must not change compliance output
 	cd backend && uv run python -m app.agents.cli injection
+
+# UI
+web:
+	cd frontend && npm run dev
