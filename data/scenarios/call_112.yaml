@@ -1,0 +1,29 @@
+scenario_id: call_112
+intent: address_change
+secondary_intent: null
+persona: working professional in a hurry
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 53
+stt_noise: low
+entities:
+  order_id: '30243'
+  amount: 1599
+  product: study table lamp
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0112
+  name: Kavita Joshi
+  phone_masked: XXXXXX5489
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '30243'
+    topic: address_change

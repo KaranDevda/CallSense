@@ -1,0 +1,36 @@
+scenario_id: call_166
+intent: refund_status
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: anxious
+language: hinglish
+rules_broken:
+- R3
+tricky: null
+near_violation_note: null
+target_turns: 58
+stt_noise: low
+entities:
+  order_id: '80333'
+  amount: 3999
+  product: running shoes
+  callback_time: aaj raat 8 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0166
+  name: Pooja Patil
+  phone_masked: XXXXXX7663
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '80333'
+    topic: refund_status
+- tool: schedule_callback
+  key_args:
+    callback_time: aaj raat 8 baje
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R3

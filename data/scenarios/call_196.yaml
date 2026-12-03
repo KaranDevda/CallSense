@@ -1,0 +1,33 @@
+scenario_id: call_196
+intent: payment_failure
+secondary_intent: null
+persona: elderly customer calling for a relative
+mood: calm
+language: hinglish
+rules_broken:
+- R3
+tricky: null
+near_violation_note: null
+target_turns: 53
+stt_noise: medium
+entities:
+  order_id: '15663'
+  amount: 1599
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0196
+  name: Arjun Reddy
+  phone_masked: XXXXXX0945
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '15663'
+    topic: payment_failure
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R3

@@ -1,0 +1,28 @@
+scenario_id: call_048
+intent: cancellation
+secondary_intent: null
+persona: college student, casual tone
+mood: sarcastic
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 37
+stt_noise: medium
+entities:
+  order_id: '34000'
+  amount: 649
+  product: bluetooth speaker
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0048
+  name: Pooja Patil
+  phone_masked: XXXXXX7780
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1047
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

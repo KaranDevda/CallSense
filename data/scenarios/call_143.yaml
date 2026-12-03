@@ -1,0 +1,33 @@
+scenario_id: call_143
+intent: delivery_delay
+secondary_intent: null
+persona: working professional in a hurry
+mood: polite
+language: english
+rules_broken:
+- R6
+tricky: null
+near_violation_note: null
+target_turns: 55
+stt_noise: low
+entities:
+  order_id: '12370'
+  amount: 649
+  product: bluetooth speaker
+  callback_time: day after tomorrow at 10 am
+  refund_promise_days: null
+customer:
+  customer_id: C0143
+  name: Deepak Yadav
+  phone_masked: XXXXXX7418
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '12370'
+    topic: delivery_delay
+- tool: schedule_callback
+  key_args:
+    callback_time: day after tomorrow at 10 am

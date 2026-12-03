@@ -1,0 +1,25 @@
+scenario_id: call_209
+intent: delivery_delay
+secondary_intent: null
+persona: college student, casual tone
+mood: anxious
+language: hindi
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 41
+stt_noise: medium
+entities:
+  order_id: '36983'
+  amount: 899
+  product: bluetooth speaker
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0209
+  name: Kavita Joshi
+  phone_masked: XXXXXX8941
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1208
+expected_actions: []

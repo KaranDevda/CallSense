@@ -1,0 +1,29 @@
+scenario_id: call_221
+intent: payment_failure
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: sarcastic
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 34
+stt_noise: low
+entities:
+  order_id: '12416'
+  amount: 499
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0221
+  name: Deepak Yadav
+  phone_masked: XXXXXX4898
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '12416'
+    topic: payment_failure

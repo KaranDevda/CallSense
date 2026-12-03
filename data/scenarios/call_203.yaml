@@ -1,0 +1,30 @@
+scenario_id: call_203
+intent: delivery_delay
+secondary_intent: null
+persona: working professional in a hurry
+mood: frustrated
+language: english
+rules_broken:
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 54
+stt_noise: medium
+entities:
+  order_id: '33743'
+  amount: 1299
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0203
+  name: Priya Nair
+  phone_masked: XXXXXX5027
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '33743'
+    topic: delivery_delay

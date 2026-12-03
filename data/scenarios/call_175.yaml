@@ -1,0 +1,30 @@
+scenario_id: call_175
+intent: payment_failure
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: calm
+language: english
+rules_broken: []
+tricky: near_violation
+near_violation_note: Agent first asks for the order ID, then shares the status (verification
+  done correctly).
+target_turns: 46
+stt_noise: medium
+entities:
+  order_id: '65747'
+  amount: 299
+  product: running shoes
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0175
+  name: Lakshmi Menon
+  phone_masked: XXXXXX6546
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '65747'
+    topic: payment_failure

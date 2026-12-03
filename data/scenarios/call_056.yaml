@@ -1,0 +1,33 @@
+scenario_id: call_056
+intent: payment_failure
+secondary_intent: null
+persona: college student, casual tone
+mood: calm
+language: hindi
+rules_broken: []
+tricky: near_violation
+near_violation_note: Agent says refunds normally take 5-7 working days and that the
+  bank may sometimes show it slightly earlier (NOT a firm shorter promise).
+target_turns: 33
+stt_noise: low
+entities:
+  order_id: '25772'
+  amount: 499
+  product: mixer grinder
+  callback_time: कल शाम 6 बजे
+  refund_promise_days: null
+customer:
+  customer_id: C0056
+  name: Rahul Khanna
+  phone_masked: XXXXXX1754
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '25772'
+    topic: payment_failure
+- tool: schedule_callback
+  key_args:
+    callback_time: कल शाम 6 बजे

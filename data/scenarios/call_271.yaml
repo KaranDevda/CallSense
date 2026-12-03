@@ -1,0 +1,25 @@
+scenario_id: call_271
+intent: payment_failure
+secondary_intent: null
+persona: frequent buyer who knows the process
+mood: confused
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 23
+stt_noise: low
+entities:
+  order_id: '10474'
+  amount: 2499
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0271
+  name: Kavita Joshi
+  phone_masked: XXXXXX7929
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1270
+expected_actions: []

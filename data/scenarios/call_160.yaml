@@ -1,0 +1,32 @@
+scenario_id: call_160
+intent: address_change
+secondary_intent: null
+persona: college student, casual tone
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 25
+stt_noise: medium
+entities:
+  order_id: '26981'
+  amount: 899
+  product: bluetooth speaker
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0160
+  name: Kavita Joshi
+  phone_masked: XXXXXX0773
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '26981'
+    topic: address_change
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

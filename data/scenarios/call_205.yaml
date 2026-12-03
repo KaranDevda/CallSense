@@ -1,0 +1,33 @@
+scenario_id: call_205
+intent: refund_status
+secondary_intent: complaint_about_agent
+persona: retired schoolteacher, speaks slowly
+mood: calm
+language: hinglish
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 28
+stt_noise: high
+entities:
+  order_id: '50893'
+  amount: 299
+  product: steel water bottle
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0205
+  name: Manoj Tiwari
+  phone_masked: XXXXXX7448
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '50893'
+    topic: refund_status
+- tool: create_task
+  key_args:
+    order_id: '50893'
+    topic: complaint_about_agent

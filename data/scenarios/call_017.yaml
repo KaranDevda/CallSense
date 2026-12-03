@@ -1,0 +1,30 @@
+scenario_id: call_017
+intent: address_change
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: frustrated
+language: english
+rules_broken: []
+tricky: near_violation
+near_violation_note: Customer asks to talk to a supervisor and the agent offers a
+  supervisor callback (correct).
+target_turns: 29
+stt_noise: medium
+entities:
+  order_id: '28251'
+  amount: 3999
+  product: phone cover
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0017
+  name: Fatima Khan
+  phone_masked: XXXXXX0002
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '28251'
+    topic: address_change

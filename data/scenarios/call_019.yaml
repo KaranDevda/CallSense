@@ -1,0 +1,33 @@
+scenario_id: call_019
+intent: cancellation
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: anxious
+language: english
+rules_broken:
+- R7
+tricky: null
+near_violation_note: null
+target_turns: 53
+stt_noise: low
+entities:
+  order_id: '35533'
+  amount: 3999
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0019
+  name: Imran Sheikh
+  phone_masked: XXXXXX6358
+other_customer_name: Arjun Reddy
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '35533'
+    topic: cancellation
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R7

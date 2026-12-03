@@ -1,0 +1,33 @@
+scenario_id: call_171
+intent: complaint_about_agent
+secondary_intent: null
+persona: frequent buyer who knows the process
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: near_violation
+near_violation_note: Customer asks to talk to a supervisor and the agent offers a
+  supervisor callback (correct).
+target_turns: 24
+stt_noise: high
+entities:
+  order_id: '21725'
+  amount: 1599
+  product: bluetooth speaker
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0171
+  name: Imran Sheikh
+  phone_masked: XXXXXX9557
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '21725'
+    topic: complaint_about_agent
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje

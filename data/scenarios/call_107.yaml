@@ -1,0 +1,29 @@
+scenario_id: call_107
+intent: payment_failure
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: sarcastic
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 40
+stt_noise: high
+entities:
+  order_id: '19584'
+  amount: 499
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0107
+  name: Pooja Patil
+  phone_masked: XXXXXX8516
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '19584'
+    topic: payment_failure

@@ -1,0 +1,25 @@
+scenario_id: call_207
+intent: refund_status
+secondary_intent: null
+persona: working professional in a hurry
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 28
+stt_noise: low
+entities:
+  order_id: '49977'
+  amount: 3999
+  product: study table lamp
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0207
+  name: Priya Nair
+  phone_masked: XXXXXX6794
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1206
+expected_actions: []

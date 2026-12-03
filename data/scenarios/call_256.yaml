@@ -1,0 +1,28 @@
+scenario_id: call_256
+intent: cancellation
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 58
+stt_noise: low
+entities:
+  order_id: '21073'
+  amount: 299
+  product: cotton kurta
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0256
+  name: Fatima Khan
+  phone_masked: XXXXXX9935
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1255
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

@@ -1,0 +1,29 @@
+scenario_id: call_058
+intent: refund_status
+secondary_intent: null
+persona: college student, casual tone
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 20
+stt_noise: medium
+entities:
+  order_id: '18094'
+  amount: 499
+  product: backpack
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0058
+  name: Priya Nair
+  phone_masked: XXXXXX8812
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '18094'
+    topic: refund_status

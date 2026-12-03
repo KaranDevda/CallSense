@@ -1,0 +1,32 @@
+scenario_id: call_113
+intent: delivery_delay
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: polite
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 21
+stt_noise: low
+entities:
+  order_id: '94339'
+  amount: 499
+  product: running shoes
+  callback_time: tomorrow at 6 pm
+  refund_promise_days: null
+customer:
+  customer_id: C0113
+  name: Aarav Mehta
+  phone_masked: XXXXXX5970
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '94339'
+    topic: delivery_delay
+- tool: schedule_callback
+  key_args:
+    callback_time: tomorrow at 6 pm

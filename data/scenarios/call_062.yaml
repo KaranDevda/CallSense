@@ -1,0 +1,32 @@
+scenario_id: call_062
+intent: payment_failure
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: frustrated
+language: hindi
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 49
+stt_noise: medium
+entities:
+  order_id: '79563'
+  amount: 649
+  product: bluetooth speaker
+  callback_time: आज रात 8 बजे
+  refund_promise_days: null
+customer:
+  customer_id: C0062
+  name: Lakshmi Menon
+  phone_masked: XXXXXX0555
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '79563'
+    topic: payment_failure
+- tool: schedule_callback
+  key_args:
+    callback_time: आज रात 8 बजे

@@ -1,0 +1,36 @@
+scenario_id: call_121
+intent: damaged_product
+secondary_intent: null
+persona: frequent buyer who knows the process
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 40
+stt_noise: low
+entities:
+  order_id: '22337'
+  amount: 2499
+  product: bedsheet set
+  callback_time: aaj raat 8 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0121
+  name: Aditya Rao
+  phone_masked: XXXXXX7502
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '22337'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '22337'
+    topic: replacement
+- tool: schedule_callback
+  key_args:
+    callback_time: aaj raat 8 baje

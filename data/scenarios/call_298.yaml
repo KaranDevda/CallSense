@@ -1,0 +1,30 @@
+scenario_id: call_298
+intent: cancellation
+secondary_intent: null
+persona: frequent buyer who knows the process
+mood: anxious
+language: hinglish
+rules_broken:
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 34
+stt_noise: high
+entities:
+  order_id: '28856'
+  amount: 499
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0298
+  name: Meera Bose
+  phone_masked: XXXXXX5538
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '28856'
+    topic: cancellation

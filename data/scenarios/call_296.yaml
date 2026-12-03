@@ -1,0 +1,33 @@
+scenario_id: call_296
+intent: damaged_product
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 53
+stt_noise: low
+entities:
+  order_id: '44625'
+  amount: 299
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0296
+  name: Priya Nair
+  phone_masked: XXXXXX9134
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '44625'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '44625'
+    topic: replacement

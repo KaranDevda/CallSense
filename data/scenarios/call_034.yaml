@@ -1,0 +1,33 @@
+scenario_id: call_034
+intent: delivery_delay
+secondary_intent: refund_status
+persona: homemaker, polite but persistent
+mood: polite
+language: english
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 39
+stt_noise: medium
+entities:
+  order_id: '56371'
+  amount: 2499
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0034
+  name: Isha Malhotra
+  phone_masked: XXXXXX2532
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '56371'
+    topic: delivery_delay
+- tool: create_task
+  key_args:
+    order_id: '56371'
+    topic: refund_status

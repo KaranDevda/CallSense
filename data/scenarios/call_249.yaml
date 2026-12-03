@@ -1,0 +1,28 @@
+scenario_id: call_249
+intent: delivery_delay
+secondary_intent: null
+persona: college student, casual tone
+mood: frustrated
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 48
+stt_noise: medium
+entities:
+  order_id: '11868'
+  amount: 2499
+  product: cotton kurta
+  callback_time: today at 8 pm
+  refund_promise_days: null
+customer:
+  customer_id: C0249
+  name: Imran Sheikh
+  phone_masked: XXXXXX0120
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1248
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: today at 8 pm

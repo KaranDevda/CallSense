@@ -1,0 +1,32 @@
+scenario_id: call_118
+intent: cancellation
+secondary_intent: null
+persona: elderly customer calling for a relative
+mood: polite
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 23
+stt_noise: medium
+entities:
+  order_id: '27990'
+  amount: 499
+  product: backpack
+  callback_time: day after tomorrow at 10 am
+  refund_promise_days: null
+customer:
+  customer_id: C0118
+  name: Imran Sheikh
+  phone_masked: XXXXXX4841
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '27990'
+    topic: cancellation
+- tool: schedule_callback
+  key_args:
+    callback_time: day after tomorrow at 10 am

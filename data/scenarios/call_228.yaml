@@ -1,0 +1,32 @@
+scenario_id: call_228
+intent: refund_status
+secondary_intent: null
+persona: working professional in a hurry
+mood: angry
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 50
+stt_noise: low
+entities:
+  order_id: '68596'
+  amount: 649
+  product: backpack
+  callback_time: day after tomorrow at 10 am
+  refund_promise_days: null
+customer:
+  customer_id: C0228
+  name: Sneha Iyer
+  phone_masked: XXXXXX9132
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '68596'
+    topic: refund_status
+- tool: schedule_callback
+  key_args:
+    callback_time: day after tomorrow at 10 am

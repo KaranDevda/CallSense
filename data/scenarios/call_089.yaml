@@ -1,0 +1,33 @@
+scenario_id: call_089
+intent: refund_status
+secondary_intent: delivery_delay
+persona: working professional in a hurry
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 36
+stt_noise: low
+entities:
+  order_id: '72657'
+  amount: 899
+  product: bluetooth speaker
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0089
+  name: Neha Kulkarni
+  phone_masked: XXXXXX9579
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '72657'
+    topic: refund_status
+- tool: create_task
+  key_args:
+    order_id: '72657'
+    topic: delivery_delay

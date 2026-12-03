@@ -1,0 +1,28 @@
+scenario_id: call_085
+intent: refund_status
+secondary_intent: null
+persona: working professional in a hurry
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 56
+stt_noise: low
+entities:
+  order_id: '46331'
+  amount: 899
+  product: cotton kurta
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0085
+  name: Aarav Mehta
+  phone_masked: XXXXXX0152
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1084
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

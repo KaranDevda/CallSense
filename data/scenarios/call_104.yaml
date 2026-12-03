@@ -1,0 +1,29 @@
+scenario_id: call_104
+intent: cancellation
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 31
+stt_noise: low
+entities:
+  order_id: '97969'
+  amount: 649
+  product: steel water bottle
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0104
+  name: Priya Nair
+  phone_masked: XXXXXX6700
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '97969'
+    topic: cancellation

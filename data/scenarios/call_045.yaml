@@ -1,0 +1,29 @@
+scenario_id: call_045
+intent: refund_status
+secondary_intent: null
+persona: working professional in a hurry
+mood: angry
+language: english
+rules_broken:
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 53
+stt_noise: low
+entities:
+  order_id: '76918'
+  amount: 3999
+  product: phone cover
+  callback_time: tomorrow at 6 pm
+  refund_promise_days: null
+customer:
+  customer_id: C0045
+  name: Rahul Khanna
+  phone_masked: XXXXXX6086
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1044
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: tomorrow at 6 pm

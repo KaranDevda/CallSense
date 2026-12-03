@@ -1,0 +1,33 @@
+scenario_id: call_281
+intent: cancellation
+secondary_intent: null
+persona: working professional in a hurry
+mood: anxious
+language: hinglish
+rules_broken:
+- R1
+tricky: null
+near_violation_note: null
+target_turns: 50
+stt_noise: medium
+entities:
+  order_id: '56738'
+  amount: 3999
+  product: phone cover
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0281
+  name: Deepak Yadav
+  phone_masked: XXXXXX4217
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '56738'
+    topic: cancellation
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1

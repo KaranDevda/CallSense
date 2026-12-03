@@ -1,0 +1,37 @@
+scenario_id: call_218
+intent: complaint_about_agent
+secondary_intent: null
+persona: college student, casual tone
+mood: frustrated
+language: hinglish
+rules_broken:
+- R1
+- R7
+tricky: null
+near_violation_note: null
+target_turns: 32
+stt_noise: high
+entities:
+  order_id: '42826'
+  amount: 649
+  product: steel water bottle
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0218
+  name: Meera Bose
+  phone_masked: XXXXXX6670
+other_customer_name: Sanjay Verma
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '42826'
+    topic: complaint_about_agent
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R7

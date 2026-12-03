@@ -1,0 +1,29 @@
+scenario_id: call_133
+intent: complaint_about_agent
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 38
+stt_noise: medium
+entities:
+  order_id: '35656'
+  amount: 1599
+  product: bedsheet set
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0133
+  name: Rohan Gupta
+  phone_masked: XXXXXX2019
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '35656'
+    topic: complaint_about_agent

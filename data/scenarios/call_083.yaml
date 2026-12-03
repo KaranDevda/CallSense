@@ -1,0 +1,29 @@
+scenario_id: call_083
+intent: cancellation
+secondary_intent: null
+persona: working professional in a hurry
+mood: sarcastic
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 27
+stt_noise: medium
+entities:
+  order_id: '77130'
+  amount: 299
+  product: bluetooth speaker
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0083
+  name: Meera Bose
+  phone_masked: XXXXXX0561
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '77130'
+    topic: cancellation

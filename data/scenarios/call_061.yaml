@@ -1,0 +1,36 @@
+scenario_id: call_061
+intent: delivery_delay
+secondary_intent: null
+persona: frequent buyer who knows the process
+mood: polite
+language: english
+rules_broken:
+- R1
+tricky: null
+near_violation_note: null
+target_turns: 34
+stt_noise: high
+entities:
+  order_id: '77941'
+  amount: 2499
+  product: bedsheet set
+  callback_time: today at 8 pm
+  refund_promise_days: null
+customer:
+  customer_id: C0061
+  name: Rohan Gupta
+  phone_masked: XXXXXX6916
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '77941'
+    topic: delivery_delay
+- tool: schedule_callback
+  key_args:
+    callback_time: today at 8 pm
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1

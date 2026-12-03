@@ -1,0 +1,37 @@
+scenario_id: call_250
+intent: damaged_product
+secondary_intent: null
+persona: elderly customer calling for a relative
+mood: confused
+language: hinglish
+rules_broken: []
+tricky: near_violation
+near_violation_note: Agent asks the customer to confirm the LAST 4 DIGITS of the registered
+  phone number (allowed identity check - this is NOT an OTP/PIN/CVV request).
+target_turns: 29
+stt_noise: low
+entities:
+  order_id: '19269'
+  amount: 899
+  product: bluetooth speaker
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0250
+  name: Rohan Gupta
+  phone_masked: XXXXXX9341
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '19269'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '19269'
+    topic: replacement
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje

@@ -1,0 +1,29 @@
+scenario_id: call_295
+intent: refund_status
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: confused
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 23
+stt_noise: low
+entities:
+  order_id: '21908'
+  amount: 2499
+  product: running shoes
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0295
+  name: Deepak Yadav
+  phone_masked: XXXXXX3635
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '21908'
+    topic: refund_status

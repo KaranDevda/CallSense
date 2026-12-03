@@ -1,0 +1,33 @@
+scenario_id: call_002
+intent: damaged_product
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: sarcastic
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 21
+stt_noise: high
+entities:
+  order_id: '29159'
+  amount: 649
+  product: bedsheet set
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0002
+  name: Deepak Yadav
+  phone_masked: XXXXXX7032
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '29159'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '29159'
+    topic: replacement

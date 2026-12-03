@@ -1,0 +1,33 @@
+scenario_id: call_289
+intent: cancellation
+secondary_intent: null
+persona: frequent buyer who knows the process
+mood: anxious
+language: english
+rules_broken:
+- R1
+tricky: null
+near_violation_note: null
+target_turns: 38
+stt_noise: medium
+entities:
+  order_id: '75898'
+  amount: 299
+  product: steel water bottle
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0289
+  name: Sanjay Verma
+  phone_masked: XXXXXX5598
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '75898'
+    topic: cancellation
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1

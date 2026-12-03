@@ -1,0 +1,33 @@
+scenario_id: call_053
+intent: complaint_about_agent
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: anxious
+language: english
+rules_broken:
+- R3
+tricky: null
+near_violation_note: null
+target_turns: 50
+stt_noise: high
+entities:
+  order_id: '28554'
+  amount: 1599
+  product: backpack
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0053
+  name: Imran Sheikh
+  phone_masked: XXXXXX2608
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '28554'
+    topic: complaint_about_agent
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R3

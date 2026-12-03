@@ -1,0 +1,32 @@
+scenario_id: call_180
+intent: delivery_delay
+secondary_intent: refund_status
+persona: customer on a noisy street, keeps repeating
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 46
+stt_noise: high
+entities:
+  order_id: '21608'
+  amount: 2499
+  product: running shoes
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0180
+  name: Aarav Mehta
+  phone_masked: XXXXXX1766
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1179
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '21608'
+    topic: refund_status
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje

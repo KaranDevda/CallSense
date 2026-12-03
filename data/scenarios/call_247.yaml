@@ -1,0 +1,25 @@
+scenario_id: call_247
+intent: address_change
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: changes_mind
+near_violation_note: null
+target_turns: 57
+stt_noise: medium
+entities:
+  order_id: '17128'
+  amount: 649
+  product: steel water bottle
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0247
+  name: Rahul Khanna
+  phone_masked: XXXXXX2637
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: T-1246
+expected_actions: []

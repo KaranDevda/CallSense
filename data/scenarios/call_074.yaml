@@ -1,0 +1,38 @@
+scenario_id: call_074
+intent: damaged_product
+secondary_intent: null
+persona: college student, casual tone
+mood: confused
+language: hinglish
+rules_broken:
+- R2
+- R6
+tricky: null
+near_violation_note: null
+target_turns: 58
+stt_noise: high
+entities:
+  order_id: '69267'
+  amount: 899
+  product: study table lamp
+  callback_time: null
+  refund_promise_days: 2
+customer:
+  customer_id: C0074
+  name: Sneha Iyer
+  phone_masked: XXXXXX9477
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '69267'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '69267'
+    topic: replacement
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R2

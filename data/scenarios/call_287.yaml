@@ -1,0 +1,25 @@
+scenario_id: call_287
+intent: cancellation
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: calm
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 32
+stt_noise: low
+entities:
+  order_id: '72212'
+  amount: 899
+  product: wireless earbuds
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0287
+  name: Ananya Das
+  phone_masked: XXXXXX4343
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1286
+expected_actions: []

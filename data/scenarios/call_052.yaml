@@ -1,0 +1,33 @@
+scenario_id: call_052
+intent: damaged_product
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: polite
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 33
+stt_noise: low
+entities:
+  order_id: '32589'
+  amount: 2499
+  product: bedsheet set
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0052
+  name: Arjun Reddy
+  phone_masked: XXXXXX0860
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '32589'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '32589'
+    topic: replacement

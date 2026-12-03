@@ -1,0 +1,33 @@
+scenario_id: call_091
+intent: complaint_about_agent
+secondary_intent: payment_failure
+persona: frequent buyer who knows the process
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 54
+stt_noise: low
+entities:
+  order_id: '42460'
+  amount: 1299
+  product: backpack
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0091
+  name: Lakshmi Menon
+  phone_masked: XXXXXX0943
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '42460'
+    topic: complaint_about_agent
+- tool: create_task
+  key_args:
+    order_id: '42460'
+    topic: payment_failure

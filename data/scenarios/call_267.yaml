@@ -1,0 +1,33 @@
+scenario_id: call_267
+intent: refund_status
+secondary_intent: null
+persona: college student, casual tone
+mood: frustrated
+language: hinglish
+rules_broken:
+- R2
+tricky: null
+near_violation_note: null
+target_turns: 43
+stt_noise: high
+entities:
+  order_id: '34294'
+  amount: 1599
+  product: running shoes
+  callback_time: null
+  refund_promise_days: 1
+customer:
+  customer_id: C0267
+  name: Priya Nair
+  phone_masked: XXXXXX1061
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '34294'
+    topic: refund_status
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R2

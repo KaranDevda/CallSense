@@ -1,0 +1,33 @@
+scenario_id: call_020
+intent: payment_failure
+secondary_intent: null
+persona: working professional in a hurry
+mood: polite
+language: hinglish
+rules_broken:
+- R6
+tricky: null
+near_violation_note: null
+target_turns: 41
+stt_noise: medium
+entities:
+  order_id: '37661'
+  amount: 2499
+  product: running shoes
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0020
+  name: Imran Sheikh
+  phone_masked: XXXXXX8164
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '37661'
+    topic: payment_failure
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

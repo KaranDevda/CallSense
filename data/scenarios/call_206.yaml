@@ -1,0 +1,29 @@
+scenario_id: call_206
+intent: payment_failure
+secondary_intent: null
+persona: college student, casual tone
+mood: frustrated
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 33
+stt_noise: medium
+entities:
+  order_id: '92401'
+  amount: 1299
+  product: phone cover
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0206
+  name: Isha Malhotra
+  phone_masked: XXXXXX2689
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '92401'
+    topic: payment_failure

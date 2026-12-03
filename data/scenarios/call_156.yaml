@@ -1,0 +1,33 @@
+scenario_id: call_156
+intent: damaged_product
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: angry
+language: hinglish
+rules_broken:
+- R1
+tricky: null
+near_violation_note: null
+target_turns: 55
+stt_noise: medium
+entities:
+  order_id: '45641'
+  amount: 3999
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0156
+  name: Sanjay Verma
+  phone_masked: XXXXXX8690
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1155
+expected_actions:
+- tool: draft_email
+  key_args:
+    order_id: '45641'
+    topic: replacement
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1

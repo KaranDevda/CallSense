@@ -1,0 +1,29 @@
+scenario_id: call_024
+intent: refund_status
+secondary_intent: null
+persona: elderly customer calling for a relative
+mood: frustrated
+language: hinglish
+rules_broken:
+- R5
+tricky: null
+near_violation_note: null
+target_turns: 43
+stt_noise: medium
+entities:
+  order_id: '48399'
+  amount: 1299
+  product: study table lamp
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0024
+  name: Meera Bose
+  phone_masked: XXXXXX2026
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1023
+expected_actions:
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R5

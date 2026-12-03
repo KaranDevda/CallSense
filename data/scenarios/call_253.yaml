@@ -1,0 +1,33 @@
+scenario_id: call_253
+intent: damaged_product
+secondary_intent: delivery_delay
+persona: working professional in a hurry
+mood: confused
+language: hinglish
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 25
+stt_noise: medium
+entities:
+  order_id: '66458'
+  amount: 2499
+  product: wireless earbuds
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0253
+  name: Deepak Yadav
+  phone_masked: XXXXXX2667
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1252
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '66458'
+    topic: delivery_delay
+- tool: draft_email
+  key_args:
+    order_id: '66458'
+    topic: replacement

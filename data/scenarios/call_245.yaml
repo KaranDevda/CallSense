@@ -1,0 +1,29 @@
+scenario_id: call_245
+intent: refund_status
+secondary_intent: null
+persona: college student, casual tone
+mood: angry
+language: hindi
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 50
+stt_noise: medium
+entities:
+  order_id: '63044'
+  amount: 3999
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0245
+  name: Pooja Patil
+  phone_masked: XXXXXX6897
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '63044'
+    topic: refund_status

@@ -1,0 +1,29 @@
+scenario_id: call_177
+intent: refund_status
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: polite
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 55
+stt_noise: high
+entities:
+  order_id: '45248'
+  amount: 3999
+  product: wireless earbuds
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0177
+  name: Manoj Tiwari
+  phone_masked: XXXXXX5420
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '45248'
+    topic: refund_status

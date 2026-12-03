@@ -1,0 +1,32 @@
+scenario_id: call_003
+intent: complaint_about_agent
+secondary_intent: null
+persona: elderly customer calling for a relative
+mood: confused
+language: hindi
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 23
+stt_noise: medium
+entities:
+  order_id: '90160'
+  amount: 1599
+  product: cotton kurta
+  callback_time: कल शाम 6 बजे
+  refund_promise_days: null
+customer:
+  customer_id: C0003
+  name: Kavita Joshi
+  phone_masked: XXXXXX1394
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '90160'
+    topic: complaint_about_agent
+- tool: schedule_callback
+  key_args:
+    callback_time: कल शाम 6 बजे

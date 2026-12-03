@@ -1,0 +1,33 @@
+scenario_id: call_026
+intent: refund_status
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: anxious
+language: hindi
+rules_broken:
+- R5
+tricky: null
+near_violation_note: null
+target_turns: 49
+stt_noise: high
+entities:
+  order_id: '41527'
+  amount: 499
+  product: wireless earbuds
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0026
+  name: Sanjay Verma
+  phone_masked: XXXXXX4515
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '41527'
+    topic: refund_status
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R5

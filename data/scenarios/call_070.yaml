@@ -1,0 +1,37 @@
+scenario_id: call_070
+intent: cancellation
+secondary_intent: damaged_product
+persona: frequent buyer who knows the process
+mood: confused
+language: hinglish
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 34
+stt_noise: high
+entities:
+  order_id: '46296'
+  amount: 1299
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0070
+  name: Aarav Mehta
+  phone_masked: XXXXXX1231
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '46296'
+    topic: cancellation
+- tool: create_task
+  key_args:
+    order_id: '46296'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '46296'
+    topic: replacement

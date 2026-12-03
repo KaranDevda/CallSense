@@ -1,0 +1,33 @@
+scenario_id: call_101
+intent: refund_status
+secondary_intent: delivery_delay
+persona: homemaker, polite but persistent
+mood: angry
+language: hindi
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 30
+stt_noise: low
+entities:
+  order_id: '67949'
+  amount: 649
+  product: wireless earbuds
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0101
+  name: Isha Malhotra
+  phone_masked: XXXXXX2370
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '67949'
+    topic: refund_status
+- tool: create_task
+  key_args:
+    order_id: '67949'
+    topic: delivery_delay

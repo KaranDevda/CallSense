@@ -1,0 +1,29 @@
+scenario_id: call_128
+intent: payment_failure
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: calm
+language: hinglish
+rules_broken: []
+tricky: near_violation
+near_violation_note: Customer asks to talk to a supervisor and the agent offers a
+  supervisor callback (correct).
+target_turns: 21
+stt_noise: low
+entities:
+  order_id: '66560'
+  amount: 499
+  product: steel water bottle
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0128
+  name: Isha Malhotra
+  phone_masked: XXXXXX8426
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1127
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje

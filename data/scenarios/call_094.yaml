@@ -1,0 +1,32 @@
+scenario_id: call_094
+intent: payment_failure
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: frustrated
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 36
+stt_noise: high
+entities:
+  order_id: '83336'
+  amount: 899
+  product: backpack
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0094
+  name: Deepak Yadav
+  phone_masked: XXXXXX9947
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '83336'
+    topic: payment_failure
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

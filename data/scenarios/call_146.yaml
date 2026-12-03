@@ -1,0 +1,36 @@
+scenario_id: call_146
+intent: damaged_product
+secondary_intent: null
+persona: college student, casual tone
+mood: polite
+language: hindi
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 29
+stt_noise: medium
+entities:
+  order_id: '77821'
+  amount: 499
+  product: bedsheet set
+  callback_time: परसों सुबह 10 बजे
+  refund_promise_days: null
+customer:
+  customer_id: C0146
+  name: Vikram Singh
+  phone_masked: XXXXXX2324
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '77821'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '77821'
+    topic: replacement
+- tool: schedule_callback
+  key_args:
+    callback_time: परसों सुबह 10 बजे

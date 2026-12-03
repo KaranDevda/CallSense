@@ -1,0 +1,33 @@
+scenario_id: call_044
+intent: refund_status
+secondary_intent: damaged_product
+persona: first-time online shopper, confused by the app
+mood: sarcastic
+language: hinglish
+rules_broken: []
+tricky: two_intents
+near_violation_note: null
+target_turns: 48
+stt_noise: medium
+entities:
+  order_id: '78617'
+  amount: 499
+  product: bedsheet set
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0044
+  name: Ananya Das
+  phone_masked: XXXXXX4557
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1043
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '78617'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '78617'
+    topic: replacement

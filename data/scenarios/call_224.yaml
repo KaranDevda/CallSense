@@ -1,0 +1,32 @@
+scenario_id: call_224
+intent: payment_failure
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: frustrated
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 60
+stt_noise: low
+entities:
+  order_id: '34832'
+  amount: 2499
+  product: bedsheet set
+  callback_time: aaj raat 8 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0224
+  name: Rohan Gupta
+  phone_masked: XXXXXX4440
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '34832'
+    topic: payment_failure
+- tool: schedule_callback
+  key_args:
+    callback_time: aaj raat 8 baje

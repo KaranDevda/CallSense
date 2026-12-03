@@ -1,0 +1,29 @@
+scenario_id: call_248
+intent: address_change
+secondary_intent: null
+persona: retired schoolteacher, speaks slowly
+mood: sarcastic
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 40
+stt_noise: medium
+entities:
+  order_id: '27015'
+  amount: 899
+  product: backpack
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0248
+  name: Rohan Gupta
+  phone_masked: XXXXXX7597
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '27015'
+    topic: address_change

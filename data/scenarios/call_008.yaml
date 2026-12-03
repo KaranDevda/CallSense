@@ -1,0 +1,28 @@
+scenario_id: call_008
+intent: cancellation
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 27
+stt_noise: medium
+entities:
+  order_id: '30435'
+  amount: 1299
+  product: running shoes
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0008
+  name: Imran Sheikh
+  phone_masked: XXXXXX1222
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1007
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje

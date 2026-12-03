@@ -1,0 +1,32 @@
+scenario_id: call_214
+intent: refund_status
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: confused
+language: hindi
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 27
+stt_noise: low
+entities:
+  order_id: '33317'
+  amount: 499
+  product: steel water bottle
+  callback_time: कल शाम 6 बजे
+  refund_promise_days: null
+customer:
+  customer_id: C0214
+  name: Fatima Khan
+  phone_masked: XXXXXX4970
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '33317'
+    topic: refund_status
+- tool: schedule_callback
+  key_args:
+    callback_time: कल शाम 6 बजे

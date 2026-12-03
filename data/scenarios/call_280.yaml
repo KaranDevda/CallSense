@@ -1,0 +1,29 @@
+scenario_id: call_280
+intent: refund_status
+secondary_intent: null
+persona: homemaker, polite but persistent
+mood: confused
+language: hinglish
+rules_broken:
+- R2
+tricky: null
+near_violation_note: null
+target_turns: 44
+stt_noise: low
+entities:
+  order_id: '38556'
+  amount: 899
+  product: study table lamp
+  callback_time: null
+  refund_promise_days: 3
+customer:
+  customer_id: C0280
+  name: Deepak Yadav
+  phone_masked: XXXXXX9605
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1279
+expected_actions:
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R2

@@ -1,0 +1,32 @@
+scenario_id: call_233
+intent: delivery_delay
+secondary_intent: null
+persona: frequent buyer who knows the process
+mood: sarcastic
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 24
+stt_noise: low
+entities:
+  order_id: '96050'
+  amount: 3999
+  product: bedsheet set
+  callback_time: today at 8 pm
+  refund_promise_days: null
+customer:
+  customer_id: C0233
+  name: Ananya Das
+  phone_masked: XXXXXX5156
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '96050'
+    topic: delivery_delay
+- tool: schedule_callback
+  key_args:
+    callback_time: today at 8 pm

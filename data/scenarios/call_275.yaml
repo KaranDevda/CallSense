@@ -1,0 +1,37 @@
+scenario_id: call_275
+intent: address_change
+secondary_intent: null
+persona: elderly customer calling for a relative
+mood: polite
+language: hinglish
+rules_broken:
+- R1
+- R3
+tricky: null
+near_violation_note: null
+target_turns: 33
+stt_noise: medium
+entities:
+  order_id: '81706'
+  amount: 499
+  product: bluetooth speaker
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0275
+  name: Sanjay Verma
+  phone_masked: XXXXXX9556
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '81706'
+    topic: address_change
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R3

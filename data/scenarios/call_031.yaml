@@ -1,0 +1,29 @@
+scenario_id: call_031
+intent: refund_status
+secondary_intent: null
+persona: small shop owner ordering for business
+mood: sarcastic
+language: hinglish
+rules_broken:
+- R5
+tricky: null
+near_violation_note: null
+target_turns: 48
+stt_noise: high
+entities:
+  order_id: '64920'
+  amount: 299
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0031
+  name: Kavita Joshi
+  phone_masked: XXXXXX8312
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: T-1030
+expected_actions:
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R5

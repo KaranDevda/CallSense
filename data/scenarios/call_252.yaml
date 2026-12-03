@@ -1,0 +1,25 @@
+scenario_id: call_252
+intent: cancellation
+secondary_intent: null
+persona: elderly customer calling for a relative
+mood: calm
+language: english
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 50
+stt_noise: medium
+entities:
+  order_id: '43501'
+  amount: 2499
+  product: mixer grinder
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0252
+  name: Kavita Joshi
+  phone_masked: XXXXXX0724
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1251
+expected_actions: []

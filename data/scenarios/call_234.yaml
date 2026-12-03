@@ -1,0 +1,32 @@
+scenario_id: call_234
+intent: complaint_about_agent
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 42
+stt_noise: medium
+entities:
+  order_id: '74880'
+  amount: 299
+  product: bedsheet set
+  callback_time: kal shaam 6 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0234
+  name: Neha Kulkarni
+  phone_masked: XXXXXX1984
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '74880'
+    topic: complaint_about_agent
+- tool: schedule_callback
+  key_args:
+    callback_time: kal shaam 6 baje

@@ -1,0 +1,30 @@
+scenario_id: call_204
+intent: damaged_product
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: sarcastic
+language: hinglish
+rules_broken:
+- R6
+tricky: null
+near_violation_note: null
+target_turns: 40
+stt_noise: low
+entities:
+  order_id: '36446'
+  amount: 299
+  product: bedsheet set
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0204
+  name: Sanjay Verma
+  phone_masked: XXXXXX3281
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1203
+expected_actions:
+- tool: draft_email
+  key_args:
+    order_id: '36446'
+    topic: replacement

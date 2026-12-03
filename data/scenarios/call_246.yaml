@@ -1,0 +1,29 @@
+scenario_id: call_246
+intent: delivery_delay
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: angry
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 21
+stt_noise: high
+entities:
+  order_id: '55554'
+  amount: 1299
+  product: bedsheet set
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0246
+  name: Vikram Singh
+  phone_masked: XXXXXX1783
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '55554'
+    topic: delivery_delay

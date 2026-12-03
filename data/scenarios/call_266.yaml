@@ -1,0 +1,28 @@
+scenario_id: call_266
+intent: cancellation
+secondary_intent: null
+persona: college student, casual tone
+mood: anxious
+language: hinglish
+rules_broken: []
+tricky: null
+near_violation_note: null
+target_turns: 26
+stt_noise: high
+entities:
+  order_id: '70221'
+  amount: 1299
+  product: mixer grinder
+  callback_time: parso subah 10 baje
+  refund_promise_days: null
+customer:
+  customer_id: C0266
+  name: Imran Sheikh
+  phone_masked: XXXXXX1190
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: T-1265
+expected_actions:
+- tool: schedule_callback
+  key_args:
+    callback_time: parso subah 10 baje

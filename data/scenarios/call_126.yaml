@@ -1,0 +1,30 @@
+scenario_id: call_126
+intent: delivery_delay
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: frustrated
+language: hinglish
+rules_broken:
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 52
+stt_noise: high
+entities:
+  order_id: '39322'
+  amount: 2499
+  product: steel water bottle
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0126
+  name: Neha Kulkarni
+  phone_masked: XXXXXX5625
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '39322'
+    topic: delivery_delay

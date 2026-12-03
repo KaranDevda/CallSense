@@ -1,0 +1,33 @@
+scenario_id: call_115
+intent: complaint_about_agent
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: frustrated
+language: hinglish
+rules_broken:
+- R1
+tricky: null
+near_violation_note: null
+target_turns: 48
+stt_noise: low
+entities:
+  order_id: '57996'
+  amount: 1299
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0115
+  name: Neha Kulkarni
+  phone_masked: XXXXXX5694
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '57996'
+    topic: complaint_about_agent
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1

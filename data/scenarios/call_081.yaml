@@ -1,0 +1,29 @@
+scenario_id: call_081
+intent: refund_status
+secondary_intent: null
+persona: customer on a noisy street, keeps repeating
+mood: polite
+language: english
+rules_broken:
+- R1
+tricky: null
+near_violation_note: null
+target_turns: 25
+stt_noise: low
+entities:
+  order_id: '76263'
+  amount: 2499
+  product: backpack
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0081
+  name: Fatima Khan
+  phone_masked: XXXXXX9972
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: T-1080
+expected_actions:
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R1

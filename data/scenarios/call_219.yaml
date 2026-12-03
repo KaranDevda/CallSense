@@ -1,0 +1,33 @@
+scenario_id: call_219
+intent: refund_status
+secondary_intent: null
+persona: working professional in a hurry
+mood: sarcastic
+language: english
+rules_broken:
+- R2
+tricky: null
+near_violation_note: null
+target_turns: 43
+stt_noise: high
+entities:
+  order_id: '14843'
+  amount: 499
+  product: phone cover
+  callback_time: null
+  refund_promise_days: 1
+customer:
+  customer_id: C0219
+  name: Priya Nair
+  phone_masked: XXXXXX8148
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '14843'
+    topic: refund_status
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R2

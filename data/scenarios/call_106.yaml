@@ -1,0 +1,27 @@
+scenario_id: call_106
+intent: address_change
+secondary_intent: null
+persona: first-time online shopper, confused by the app
+mood: calm
+language: hinglish
+rules_broken:
+- R4
+- R8
+tricky: null
+near_violation_note: null
+target_turns: 30
+stt_noise: medium
+entities:
+  order_id: '66143'
+  amount: 1299
+  product: phone cover
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0106
+  name: Fatima Khan
+  phone_masked: XXXXXX1479
+other_customer_name: null
+customer_asks_supervisor: true
+existing_open_ticket_id: T-1105
+expected_actions: []

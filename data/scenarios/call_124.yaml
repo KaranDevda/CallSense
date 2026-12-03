@@ -1,0 +1,37 @@
+scenario_id: call_124
+intent: damaged_product
+secondary_intent: null
+persona: software engineer, direct and precise
+mood: anxious
+language: hinglish
+rules_broken:
+- R3
+tricky: null
+near_violation_note: null
+target_turns: 55
+stt_noise: high
+entities:
+  order_id: '31337'
+  amount: 899
+  product: cotton kurta
+  callback_time: null
+  refund_promise_days: null
+customer:
+  customer_id: C0124
+  name: Pooja Patil
+  phone_masked: XXXXXX0667
+other_customer_name: null
+customer_asks_supervisor: false
+existing_open_ticket_id: null
+expected_actions:
+- tool: create_task
+  key_args:
+    order_id: '31337'
+    topic: damaged_product
+- tool: draft_email
+  key_args:
+    order_id: '31337'
+    topic: replacement
+- tool: flag_call_for_review
+  key_args:
+    rule_id: R3
