@@ -4,13 +4,13 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { motion } from "framer-motion";
 import { Activity, FlaskConical, Inbox, PhoneCall, ShieldCheck } from "lucide-react";
-import { Provider, useStore } from "@/lib/store";
+import { API, get, type RunStatus } from "@/lib/api";
 import { Avatar } from "./ui";
 
 function Health() {
   const [s, setS] = useState<"checking" | "ok" | "down">("checking");
   useEffect(() => {
-    const check = () => fetch("http://localhost:8000/health").then((r) => r.json()).then((j) => setS(j.status === "ok" ? "ok" : "down")).catch(() => setS("down"));
+    const check = () => fetch(`${API}/health`).then((r) => r.json()).then((j) => setS(j.status === "ok" ? "ok" : "down")).catch(() => setS("down"));
     check();
     const id = setInterval(check, 8000);
     return () => clearInterval(id);
@@ -26,8 +26,13 @@ function Health() {
 
 function Nav() {
   const path = usePathname();
-  const { runs } = useStore();
-  const pending = Object.values(runs).reduce((n, r) => n + Object.values(r.decisions).filter((d) => d.status === "pending").length, 0);
+  const [pending, setPending] = useState(0);
+  useEffect(() => {
+    const poll = () => get<{ run_id: string; status: RunStatus; actions: unknown[] }[]>("/approvals/pending").then((r) => setPending(r.reduce((n, x) => n + x.actions.length, 0))).catch(() => setPending(0));
+    poll();
+    const id = setInterval(poll, 4000);
+    return () => clearInterval(id);
+  }, [path]);
   const items = [
     { href: "/", label: "Calls", icon: PhoneCall, badge: 0 },
     { href: "/queue", label: "Review queue", icon: Inbox, badge: pending },
@@ -53,13 +58,13 @@ function Nav() {
 function Crumb() {
   const path = usePathname();
   const parts = path.split("/").filter(Boolean);
-  const label = parts[0] === "calls" ? ["Calls", parts[1]] : parts[0] === "trace" ? ["Calls", parts[1], "Trace"] : parts[0] === "queue" ? ["Review queue"] : parts[0] === "results" ? ["Evaluation"] : ["Calls"];
+  const label = parts[0] === "calls" ? ["Calls", parts[1]] : parts[0] === "trace" ? ["Calls", "Run " + parts[1], "Trace"] : parts[0] === "queue" ? ["Review queue"] : parts[0] === "results" ? ["Evaluation"] : ["Calls"];
   return <div className="flex items-center gap-2 text-sm text-mute">{label.map((l, i) => <span key={i} className={i === label.length - 1 ? "font-semibold text-fg" : ""}>{i > 0 && <span className="mr-2">/</span>}{l}</span>)}</div>;
 }
 
 export default function Shell({ children }: { children: ReactNode }) {
   return (
-    <Provider>
+    <>
       <div className="flex min-h-screen">
         <aside className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col justify-between border-r border-line bg-surface p-4 md:flex">
           <div>
@@ -77,7 +82,7 @@ export default function Shell({ children }: { children: ReactNode }) {
         <main className="min-w-0 flex-1">
           <div className="flex items-center justify-center gap-2 border-b border-amber-200 bg-amber-50 px-4 py-1.5 text-xs text-amber-800">
             <span className="rounded bg-amber-500 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">Demo</span>
-            Synthetic data · scripted preview of the pipeline. Real agent runs arrive in Phases 4–7; no metrics are shown.
+            Demo with synthetic data · no real customer data is used anywhere in this app.
           </div>
           <header className="sticky top-0 z-10 flex items-center justify-between border-b border-line bg-bg/85 px-6 py-3 backdrop-blur md:px-8">
             <Crumb />
@@ -86,6 +91,6 @@ export default function Shell({ children }: { children: ReactNode }) {
           <div className="mx-auto max-w-[1360px] p-6 md:p-8">{children}</div>
         </main>
       </div>
-    </Provider>
+    </>
   );
 }

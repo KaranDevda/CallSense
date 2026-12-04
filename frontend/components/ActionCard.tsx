@@ -3,12 +3,15 @@ import { Fragment, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Check, Pencil, Quote, X } from "lucide-react";
 import { Chip } from "./ui";
-import { WRITE_TOOLS, type Action } from "@/lib/demo";
-import type { Decision } from "@/lib/store";
+import { WRITE_TOOLS } from "@/lib/steps";
+import { str, type Action } from "@/lib/api";
 
-export default function ActionCard({ a, d, onDecide, onFocus, locked }: { a: Action; d: Decision; onDecide: (d: Decision) => void; onFocus: () => void; locked: boolean }) {
+export type Local = { status: "pending" | "approved" | "rejected"; edited?: boolean; args?: Record<string, string> };
+
+export default function ActionCard({ a, d, onDecide, onFocus, locked }: { a: Action; d: Local; onDecide: (d: Local) => void; onFocus: () => void; locked: boolean }) {
   const [editing, setEditing] = useState(false);
-  const [args, setArgs] = useState(a.args);
+  const original = Object.fromEntries(Object.entries(a.args).map(([k, v]) => [k, str(v)]));
+  const [args, setArgs] = useState<Record<string, string>>(original);
   const tone = d.status === "approved" ? "border-green-300 bg-ok-soft/50" : d.status === "rejected" ? "border-red-200 bg-crit-soft/40 opacity-70" : "border-line bg-surface";
   return (
     <motion.div layout initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className={`rounded-xl border p-3.5 shadow-sm transition-colors ${tone}`}>
@@ -27,15 +30,15 @@ export default function ActionCard({ a, d, onDecide, onFocus, locked }: { a: Act
           ))}
           <div className="flex gap-2 pt-1">
             <button onClick={() => { onDecide({ status: "approved", edited: true, args }); setEditing(false); }} className="rounded-lg bg-brand px-3 py-1.5 text-xs font-semibold text-white">Save &amp; approve</button>
-            <button onClick={() => { setArgs(a.args); setEditing(false); }} className="rounded-lg border border-line px-3 py-1.5 text-xs text-mute">Cancel</button>
+            <button onClick={() => { setArgs(original); setEditing(false); }} className="rounded-lg border border-line px-3 py-1.5 text-xs text-mute">Cancel</button>
           </div>
         </div>
       ) : (
         <dl className="mt-2.5 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 rounded-lg bg-surface2 px-3 py-2 font-mono text-[11.5px]">
-          {Object.entries(d.args ?? a.args).map(([k, v]) => (<Fragment key={k}><dt className="text-mute">{k}</dt><dd className="text-fg">{v}</dd></Fragment>))}
+          {Object.entries(d.args ?? original).map(([k, v]) => (<Fragment key={k}><dt className="text-mute">{k}</dt><dd className="break-all text-fg">{v}</dd></Fragment>))}
         </dl>
       )}
-      <button onClick={onFocus} className="mt-2.5 flex items-start gap-1.5 text-left text-[12px] text-brand hover:underline"><Quote size={12} className="mt-0.5 shrink-0" />“{a.evidence}” <span className="text-mute">· turn {a.evidenceTurn}</span></button>
+      <button onClick={onFocus} className="mt-2.5 flex items-start gap-1.5 text-left text-[12px] text-brand hover:underline"><Quote size={12} className="mt-0.5 shrink-0" />“{a.evidence_quote}” <span className="text-mute">· turn {a.turn_index}</span></button>
       <AnimatePresence>
         {!locked && !editing && (
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="mt-3 flex gap-2">
