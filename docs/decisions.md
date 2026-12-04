@@ -34,3 +34,8 @@
 32. **Latency = LLM time on the critical path** (triage + slowest specialist + planner) using the ORIGINAL call latencies stored in the cache, so re-scoring is honest. It ignores DB time and the human wait. Cost = sum of node costs from traces (judge cost excluded: it is eval overhead).
 33. **E3 ablation only switches off the compliance agent's evidence verification** (as the SOP says); the planner's evidence check in guardrails stays on. Evidence validity is measured on the final flags against the cited turn.
 34. **Test split is guarded three ways**: needs `--final`, `split.check()` must pass (hash), and `--yes` is required to start anything that costs money. `--cache-only` refuses to write partial results if any call was not cached.
+35. **Run state is also in a plain `runs` table** (status, result JSON) next to the LangGraph checkpoint – the dashboard lists and filters runs with one SQL query instead of opening checkpoints. The checkpoint stays the source of truth for resuming.
+36. **Checkpoint deserialisation uses an explicit allowlist** of the Pydantic classes in `app/schemas` (LangGraph warns the default will be blocked); a tampered checkpoint cannot make it import arbitrary classes.
+37. **SSE endpoint polls the traces table** (0.4 s) instead of an in-process event bus – works the same for a finished run (replays) and a live one, and survives the API restarting.
+38. **Public demo = flags, not a fork** – `PUBLIC_DEMO` disables uploads and limits runs to bundled samples; per-IP rate limit is in memory (single process, documented); daily cap counts `runs` rows.
+39. **Docker files are written but were not built here** (Docker is not installed on the dev machine) – first build may need small fixes.
