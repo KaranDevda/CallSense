@@ -70,13 +70,56 @@ def cache_key(model: str, system: str, messages: list[dict], schema: type[BaseMo
     return hashlib.sha256(blob.encode()).hexdigest()
 
 
+class OpenAICompatClient:
+    """Minimal client for any OpenAI-compatible chat API (Gemini, Groq, OpenRouter...).
+
+    Uses httpx directly (no extra dependency). Retries 429/5xx with backoff because free tiers
+    rate-limit aggressively.
+    """
+
+    def __init__(self, base_url: str, api_key: str, max_retries: int = 6):
+        self.base_url = base_url.rstrip("/")
+        self.api_key = api_key
+        self.max_retries = max_retries
+
+    def chat(self, model, system, messages) -> tuple[str, int, int]:
+        import httpx
+
+        body = {
+            "model": model,
+            "max_tokens": 4096,
+            "messages": [{"role": "system", "content": system}, *messages],
+        }
+        headers = {"Authorization": f"Bearer {self.api_key}"}
+        for attempt in range(self.max_retries):
+            r = httpx.post(
+                f"{self.base_url}/chat/completions", json=body, headers=headers, timeout=120
+            )
+            if r.status_code in (429, 500, 502, 503) and attempt < self.max_retries - 1:
+                time.sleep(min(2**attempt * 2, 60))
+                continue
+            r.raise_for_status()
+            data = r.json()
+            usage = data.get("usage") or {}
+            return (
+                data["choices"][0]["message"]["content"] or "",
+                usage.get("prompt_tokens", 0),
+                usage.get("completion_tokens", 0),
+            )
+        raise RuntimeError("unreachable")
+
+
 def _default_client():
+    if settings.llm_provider == "openai_compat":
+        return OpenAICompatClient(settings.llm_base_url, settings.llm_api_key)
     import anthropic
 
     return anthropic.Anthropic(api_key=settings.anthropic_api_key)
 
 
 def _send(client, model, system, messages) -> tuple[str, int, int]:
+    if isinstance(client, OpenAICompatClient):
+        return client.chat(model, system, messages)
     resp = client.messages.create(model=model, max_tokens=4096, system=system, messages=messages)
     text = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
     return text, resp.usage.input_tokens, resp.usage.output_tokens
