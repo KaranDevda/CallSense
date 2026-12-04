@@ -1,0 +1,131 @@
+{
+  "call_id": "call_007",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart customer care, my name is Amit, how can I help you today?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh hello Amit. You sell things, right? Wireless earbuds to be precise. Order 55928.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maam, main aapka order check kar raha hoon. 3 9 9 9 rupaye ka wireless earbuds hai na?",
+      "start": 19.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, very good, you can read numbers. Now listen carefully to my problem.",
+      "start": 27.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji maam, please bataiye kya issue hai?",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I need to change the delivery address for that order. Can you do that, or is it too high-tech for you?",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye maam, main system mein check karta hoon address update ho sakta hai kya.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time. I am retired, I have all the patience in the world for inefficiency.",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maam, aapka order already dispatch ho gaya hai aur courier facility ke paas hai.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dispatched? Oh wow. So fast? Just when I wanted it sent to my daughter's house instead.",
+      "start": 76.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maam dispatched hone ke baad system mein address change karna possible nahi hota hai.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Amazing. Truly state of the art technology you have there at ShopKart.",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maam main aapke liye ek request raise kar deta hoon delivery executive ko call karne ke liye.",
+      "start": 99.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Will that executive actually call, or is it just for decoration?",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji nahi maam, delivery partner aapko contact karega jab wo delivery ke liye niklenge.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And what if they reach my old house where nobody lives right now because I am visiting my daughter?",
+      "start": 123.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Wo aapko call karenge maam, aap unhe naya address bata dena, wo wahan deliver kar denge.",
+      "start": 131.0
+    },
+    {
+      "speaker": "customer",
+      "text": "So I have to rely on a delivery boy reading notes correctly. Marvellous plan.",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir-- sorry maam, main ensure karunga ki delivery partner ko proper note mil jaye.",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I certainly hope so. Can you give me a ticket number for this conversation?",
+      "start": 155.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul maam, aapka ticket number hai T-8942.",
+      "start": 162.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8942. Got it. I will keep this framed on my wall.",
+      "start": 170.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur madad kar sakta hoon iske alawa?",
+      "start": 177.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No Amit, you have done quite enough damage for one afternoon. Goodbye.",
+      "start": 185.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a nice day maam.",
+      "start": 192.0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "call_id": "call_037",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "86460",
+    "amount": 899,
+    "product": "mixer grinder",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 19 far from target 40"
+  ]
+}

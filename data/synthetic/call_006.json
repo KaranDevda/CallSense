@@ -1,0 +1,36 @@
+{
+  "call_id": "call_006",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care se main Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, namaste Riya ji. Maine ek phone cover order kiya tha aur wo return kar diya tha, mujhe uska refund abhi tak nahi mila hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main samajh sakti hoon. Main aapke refund ki status check kar leti hoon. Kya aap apna order ID bata sakti hain please?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 9 6 1 4 9.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you. Ek minute dijiye, main system me check karti hoon ki refund kyun pending hai.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ji, amount 499 rupaye tha.",
+      "start": 37.0
+    }
+  ]
+}

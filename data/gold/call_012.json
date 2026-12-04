@@ -1,0 +1,31 @@
+{
+  "call_id": "call_012",
+  "intent": "address_change",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "12804",
+    "amount": 299,
+    "product": "study table lamp",
+    "callback_time": "कल शाम 6 बजे",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "12804",
+        "topic": "address_change"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "कल शाम 6 बजे"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

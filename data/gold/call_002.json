@@ -1,0 +1,32 @@
+{
+  "call_id": "call_002",
+  "intent": "damaged_product",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "29159",
+    "amount": 649,
+    "product": "bedsheet set",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "29159",
+        "topic": "damaged_product"
+      }
+    },
+    {
+      "tool": "draft_email",
+      "key_args": {
+        "order_id": "29159",
+        "topic": "replacement"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

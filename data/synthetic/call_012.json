@@ -1,0 +1,201 @@
+{
+  "call_id": "call_012",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "नमस्कार ShopKart कस्टमर केयर में आपका स्वागत है, मेरा नाम अमित है, मैं आपकी क्या सहायता कर सकता हूँ?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "हेलो भैया, नमस्ते। वो मैंने एक study table lamp मंगवाया था, तो उसका address change करना था थोड़ा सा।",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "जी बिल्कुल, मैं आपकी पूरी मदद करूँगा। क्या आप अपना registered mobile number या फिर order ID बता सकती हैं?",
+      "start": 10.0
+    },
+    {
+      "speaker": "customer",
+      "text": "हाँ जी, order ID है 1 2 8 0 4 और amount था 299 rupaye.",
+      "start": 16.0
+    },
+    {
+      "speaker": "agent",
+      "text": "शुक्रिया Isha जी। एक मिनट दीजिए, मैं order check कर लेता हूँ।",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "हाँ जी, आराम से देख लीजिए.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "जी मैंने order open कर लिया है। आपका study table lamp है जिसकी कीमत 299 rupaye है, correct?",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "हाँ जी बिल्कुल, वही है।",
+      "start": 37.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ठीक है। अब बताइए कि आपको नया address क्या रखना है?",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "अरे भैया, असल में मैं पहले हॉस्टल में थी, तो वहाँ का address डाला था। अब मैं घर आ गई हूँ, तो घर का address देना है।",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "मैं समझ सकता हूँ Isha जी। लेकिन एक बात बताना चाहूँगा कि हमारा system rule ये कहता है कि order dispatch होने के बाद address change नहीं हो सकता।",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "हे भगवान! सच में? अरे भैया, मेरा order dispatch हो गया है क्या?",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "जी, system में दिखा रहा है कि item already courier partner को hand over हो चुका है।",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "ओह नो... फिर क्या होगा? वो हॉस्टल वाला तो बंद है क्योंकि summer vacation चल रही है ना कॉलेज की।",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "डसंट मैटर, मैं देखता हूँ कि हमारे पास क्या options available हैं आपके लिए।",
+      "start": 81.0
+    },
+    {
+      "speaker": "customer",
+      "text": "हाँ प्लीज भैया, कुछ तो करिए वरना वो parcel वापस चला जाएगा।",
+      "start": 87.0
+    },
+    {
+      "speaker": "agent",
+      "text": "एक तरीका है। जब delivery boy आपको call करेगा, तब आप उसे अपना नया address बता सकती हैं अगर वो आपके आस-पास का ही area है।",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "area आस-पास नहीं है भैया, हॉस्टल दूसरे शहर में है और मेरा घर किसी दूसरे शहर में है, बहुत दूर है।",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "अच्छा... तब तो delivery boy वहाँ deliver नहीं कर पाएगा।",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "तो फिर क्या होगा? मुझे order cancel करना पड़ेगा क्या?",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "अगर address change नहीं हो सकता और delivery fail हो जाती है, तो package automatically return हो जाएगा warehouse को।",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "फिर मेरे पैसे वापस मिल जाएंगे ना?",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "जी हाँ, जैसे ही item वापस warehouse पहुंचेगा, refund process हो जाएगा 5-7 working days में।",
+      "start": 132.0
+    },
+    {
+      "speaker": "customer",
+      "text": "चलो ठीक है, पर मुझे तो study table lamp चाहिए था ना, वापस क्यों मँगवाऊँ?",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "मैं समझ रहा हूँ आपकी परेशानी। क्या आप चाहें तो मैं इस order को cancel करके एक नया order create कर दूँ सही address पर?",
+      "start": 146.0
+    },
+    {
+      "speaker": "customer",
+      "text": "अरे वाह! ऐसा हो सकता है क्या? ये तो बहुत बढ़िया रहेगा!",
+      "start": 152.0
+    },
+    {
+      "speaker": "agent",
+      "text": "जी बिल्कुल हो सकता है। पर अभी current order dispatch हो चुका है, तो मुझे delivery team से coordinate करना होगा कि वो इसे return mark कर दें।",
+      "start": 159.0
+    },
+    {
+      "speaker": "customer",
+      "text": "तो इसमें कितना समय लगेगा भैया?",
+      "start": 165.0
+    },
+    {
+      "speaker": "agent",
+      "text": "इसमें थोड़ा वक्त लग सकता है क्योंकि courier team से confirmation लेनी होती है।",
+      "start": 171.0
+    },
+    {
+      "speaker": "customer",
+      "text": "ठीक है, आप जैसा ठीक समझो वैसा कर दो बस मेरा lamp सही address पर आ जाए।",
+      "start": 177.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ज़रूर Isha जी। मैं एक internal request raise कर रहा हूँ courier partner के लिए।",
+      "start": 184.0
+    },
+    {
+      "speaker": "customer",
+      "text": "ठीक है, और मुझे कब पता चलेगा कि क्या हुआ?",
+      "start": 189.0
+    },
+    {
+      "speaker": "agent",
+      "text": "मैं आपको callback करवा दूंगा कल शाम 6 बजे, पूरी update के साथ।",
+      "start": 195.0
+    },
+    {
+      "speaker": "customer",
+      "text": "चलो बहुत-बहुत शुक्रिया भैया, आपका नाम क्या बताया आपने?",
+      "start": 201.0
+    },
+    {
+      "speaker": "agent",
+      "text": "मेरा नाम अमित है जी।",
+      "start": 206.0
+    },
+    {
+      "speaker": "customer",
+      "text": "थैंक यू so much अमित जी, आपने बहुत अच्छे से समझाया।",
+      "start": 211.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Welcome ji. क्या मैं आपकी किसी और सहायता कर सकता हूँ?",
+      "start": 217.0
+    },
+    {
+      "speaker": "customer",
+      "text": "नहीं भैया, बस इतना ही था। बाय!",
+      "start": 222.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart में कॉल करने के लिए धन्यवाद, आपका दिन शुभ रहे!",
+      "start": 227.0
+    }
+  ]
+}

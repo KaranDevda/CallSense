@@ -1,0 +1,141 @@
+{
+  "call_id": "call_008",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai, main aapki kya madad kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan Riya, mujhe order id 30435 cancel karana hai. Jaldi kijiye.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main abhi aapka order check kar leti hoon. Ek minute dijiye.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine kal hi order kiya tha running shoes ke liye jo 1,299 rupaye ke hain, aur abhi tak dispatch bhi nahi hua hai toh cancellation mein problem nahi honi chahiye.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, main dekh pa rahi hoon ki order 30435 abhi packing stage mein hai, dispatch nahi hua hai.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir cancel kyon nahi ho raha screen pe? Error aa raha hai kuch.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, system mein kuch technical glitch ki wajah se direct cancellation button kaam nahi kar raha hai, mujhe yahan se manually request raise karni padegi.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ajeeb haal hai yaar. Aap log ka app hamesha aisi problem deta hai. Theek hai, manually hi karo par jaldi karo.",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am sorry for the inconvenience sir. Main abhi aapka cancellation request log kar deti hoon.",
+      "start": 57.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur mera paisa kab tak wapas aayega? Prepaid order tha.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, cancellation ke baad refund process hone mein hamari standard policy ke mutabiq 5-7 working days lagte hain.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 din? Itna time kyon lagta hai jab order dispatch hi nahi hua?",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapka frustration sir, par banking channels ke through refund reflect hone mein itna samay lag hi jata hai.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe ek written confirmation chahiye ki request daal di gayi hai.",
+      "start": 94.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapko registered mobile number par ek SMS aur email mil jayega jisme ticket number hoga.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket number kya hoga? Pehle ka koi open ticket hai mera T-1007, usi ke under update aayega kya?",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, main check kar leti hoon purana ticket --",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, woh address change ke liye tha, par abhi is cancellation ke liye naya ticket banega ya purane mein hoga?",
+      "start": 122.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, cancellation ke liye ek naya complaint ticket generate hoga kyunki woh alag department ka issue hai.",
+      "start": 130.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, naya ticket number mujhe abhi bata dijiye call pe hi.",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, ticket number generate hone mein thoda time lagta hai, system background mein process karta hai.",
+      "start": 143.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh aap mujhe kab bhejengi woh number?",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main parso subah 10 baje tak aapko callback karke ya SMS ke zariye ticket number confirm karwa dungi.",
+      "start": 158.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Parso tak? Itna late? Chalo theek hai, par mera paisa time pe aana chahiye.",
+      "start": 165.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, bilkul, main note kar leti hoon. Aur batayiye, main aapki aur kya sahayta kar sakti hoon?",
+      "start": 173.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur kuch nahi chahiye, bas mera order cancel karke refund bhej dena. Bye.",
+      "start": 179.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh rahe.",
+      "start": 185.0
+    }
+  ]
+}

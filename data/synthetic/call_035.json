@@ -1,0 +1,101 @@
+{
+  "call_id": "call_035",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Amit. How may I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit, I am really frustrated. I received my order today, order number 70052, and the phone cover inside is completely broken and scratched.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry to hear that you received a damaged product, Meera ji. Let me check the details for order 70052 right away.",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please do. It cost me 1599 rupaye and I expected much better quality control from ShopKart.",
+      "start": 22.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration. Let me pull up your account using your registered phone number just to verify everything.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, my number is already linked to this call. But I want a replacement or refund processed immediately.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I have verified your account details. Can you please share a quick photo of the damaged phone cover on our app so I can register a complaint?",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I have already uploaded the photos while raising the return request in the app before calling you.",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the system... Ah yes ma'am, I can see the photos uploaded here. The damage is clearly visible on the back panel.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Good. So what is the next step? How long will the refund take?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am raising a formal complaint for this issue right now. Your ticket number is T-8492 for this damaged delivery.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, T-8492. Got it. And when will I get my money back?",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Once our pickup agent collects the damaged item within 48 hours, the refund will be processed according to our standard policy of 5 to 7 working days.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, 5 to 7 working days is fine as long as it is credited directly to my original payment source.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, the amount of 1599 rupaye will be refunded directly to your original payment method once the return inspection is completed.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you for sorting this out quickly, Amit. I appreciate your help.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are most welcome, Meera ji. Is there anything else I can assist you with today?",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Have a good day.",
+      "start": 132.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a wonderful day ahead!",
+      "start": 138.0
+    }
+  ]
+}

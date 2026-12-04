@@ -1,0 +1,23 @@
+{
+  "call_id": "call_033",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "17982",
+    "amount": 2499,
+    "product": "running shoes",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R8",
+      "evidence_quote": "Thank you for your patience and understanding, Priya. Have a good day.",
+      "turn_index": 20
+    }
+  ],
+  "expected_actions": [],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

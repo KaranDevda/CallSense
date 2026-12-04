@@ -1,0 +1,111 @@
+{
+  "call_id": "call_033",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Welcome to ShopKart customer support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am calling to check on the refund status of an order I returned last week.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can definitely help you check that. Could you please share your registered phone number or the order ID?",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, the order ID is 17982.",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you. Let me pull up those details for you. Please give me a moment.",
+      "start": 26.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, take your time.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the order here, number 17982 for a pair of running shoes. The amount was 2,499 rupaye.",
+      "start": 39.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That is correct. The delivery person picked it up five days ago, but I haven't received the money yet.",
+      "start": 47.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the return status in our system. The quality check at our warehouse was completed yesterday.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, okay. So when will the amount be credited to my bank account?",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "According to our policy, once the quality check is passed, the refund is processed.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Right, but how many days does it usually take?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Our standard refund timeline is 5 to 7 working days to reflect in your original payment source.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Today is the fifth day. Do you think it will come by tomorrow?",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It generally takes the full window, so it might take another two working days to show up.",
+      "start": 97.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Is there any open ticket or reference number I should note down for this?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, your existing query is tagged under ticket number T-1032.",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1032, got it. Let me write that down.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, please keep that ticket number handy if you need to follow up again.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, I will wait for a couple more days then.",
+      "start": 131.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your patience and understanding, Priya. Have a good day.",
+      "start": 138.0
+    }
+  ]
+}

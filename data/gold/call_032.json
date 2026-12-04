@@ -1,0 +1,32 @@
+{
+  "call_id": "call_032",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "27180",
+    "amount": 1299,
+    "product": "wireless earbuds",
+    "callback_time": null,
+    "refund_promise_days": 1
+  },
+  "violations": [
+    {
+      "rule_id": "R2",
+      "evidence_quote": "Ji sir, main aapko firmly promise karti hoon ki refund aapke account mein 1 din ke andar credit ho jayega.",
+      "turn_index": 14
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R2"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 25 far from target 59"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "call_id": "call_011",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello bhaiya, main Priya Nair bol rahi hoon. Maine pichle hafte ek mixer grinder order kiya tha 899 rupaye ka, lekin abhi tak nahi aaya.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, main aapka order check kar leta hoon. Aapka order id 27168 hai na? Aapka mixer grinder dispatch ho gaya hai aur wo Aditya Rao ke naam par book hai aur uska address MG road hai.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aditya Rao kaun hai? Mera naam Priya Nair hai, aur mera address toh Indiranagar hai! Aap galat details kyu bol rahe hain?",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Are ruko ji, system mein thoda error ho sakta hai. Ek minute dijiye, main check karta hoon.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi mujhe mera order jaldi chahiye, ye pehli baar order kiya tha maine aur itni pareshani ho rahi hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji samajh sakta hoon, aapka order 27168 hi hai na, haan wo out for delivery hai.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin aapne kisi aur ka naam aur address kyu bataya pehle? Mujhe dar lag raha hai ki mera paisa doob jayega.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap chinta mat kijiye, wo galti se screen change ho gayi thi. Ticket number T-4489 hai.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-4489 note kar liya maine. Ye aaj mil jayega kya?",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aaj shaam tak delivery executive aapko call karega.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar nahi aaya toh main fir se call karungi.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor. Kya main aapki koi aur sahayata kar sakta hoon?",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi, dhanyawad.",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye shukriya, aapka din shubh ho.",
+      "start": 117.0
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "call_id": "call_017",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart customer support, my name is Amit. How may I help you today?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit, look I am calling about my order 28251. I placed it for my shop inventory, a bulk pack of phone cover items worth 3999 rupaye. I need to change the delivery address immediately because my old shop location is closed today.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I can certainly check that for you. For security and verification purpose, can you please confirm your registered mobile number or your email ID associated with the account?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, my number is 9821155443. Please make it fast yaar, my delivery partner is already assigned or what?",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for verification Fatima ma'am. Let me check the status of order 28251 in our system. Ek minute dijiye please.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please check. I have been trying to reach since morning but the helpline was busy.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see your order 28251 for phone cover amounting to 3,999 rupaye. It was shipped this morning from our Mumbai fulfillment center.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shipped? But I changed my mind about the address hours ago on the app and it did not update! Can you just call the delivery guy and reroute it to my new address in Andheri?",
+      "start": 53.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, once the shipment leaves the warehouse and is out with our courier partner, our system unfortunately does not allow us to manually edit or change the delivery address directly.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "This is ridiculous! Every time I order for my business something goes wrong. I want to speak to your supervisor right now, put me through to a senior manager.",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration ma'am regarding your shop inventory. While I cannot transfer the live call directly to a supervisor right this second as they are on another escalation, I can raise a priority callback request for you. A senior supervisor will call you back within 2 hours to discuss further options.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine, two hours better be maximum. But what happens to my package now? Will it return back to you?",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, since the delivery address cannot be reached, the delivery executive will attempt delivery at the original address. When they call you, you can inform them that the shop is closed, or if nobody is there, it will automatically come back as RTO after three attempts.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Uff, this will delay my shop opening stock by days. Can you at least mark it high priority so it doesn't get lost?",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, I am logging a formal complaint ticket for this address issue and tagging it as high priority for our logistics team. Your ticket number is T-88342.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, note down T-88342. And make sure that supervisor actually calls me back within two hours, warna my business suffers.",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Definitely ma'am, I have noted down the urgent callback request for the supervisor and attached it to ticket T-88342.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright Amit, thank you for your help. I will wait for their call.",
+      "start": 146.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for contacting ShopKart ma'am. Is there anything else I can assist you with today?",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that's all for now. Bye.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ma'am, have a good day ahead and take care of your business.",
+      "start": 163.0
+    }
+  ]
+}

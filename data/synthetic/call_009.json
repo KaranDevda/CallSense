@@ -1,0 +1,131 @@
+{
+  "call_id": "call_009",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care se main Riya baat kar rahi hu. Main aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello ma'am, mujhe na ek bahut badi problem ho gayi hai. Mera ek order tha, study table lamp, order ID 81913, aur amount 3999 rupaye tha.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Aarav ji, main aapki details check kar leti hu ek minute dijiye.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, jaldi karo please. Pata nahi kya hua, maine jo pehle call kiya tha na, wo agent itni rudely baat kiya mujhse!",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajh sakti hu ki aap pareshan hain. Main check kar rahi hu system me.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wo agent ne beech me hi phone kaat diya aur bola ki aapka kuch nahi ho sakta. Mera 3999 rupaye fas gaya hai bhai!",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa bilkul nahi hona chahiye tha sir, I am so sorry ki aapko aisi experience mili hamare pehle call pe.",
+      "start": 36.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wohi toh main keh raha hu! College student hu, 3999 rupaye bahut hote hain mere liye. Bohot anxiety ho rahi hai mujhe.",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bilkul chinta mat kijiye Aarav ji, main aapki complaint note down kar leti hu is baare me.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please. Mera order ID 81913 hai, study table lamp ka. Delivery boy ne bhi galat status update kar diya hai.",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maine order ID 81913 open kar liya hai. Study table lamp, amount 3999 rupaye, right?",
+      "start": 61.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, exactly. Aur wo pehle wale agent ka naam toh nahi pata mujhe, par uska baat karne ka tarika bahut kharab tha.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki ye complaint agent ke against raise kar deti hu. Ek ticket number generate ho raha hai, T-4489.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, T-4489 note kar liya maine. Par mujhe ye batao ki mere paise ka kya hoga?",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ye jo issue hai, isko main senior team ko forward kar rahi hu. Aapki call back aayegi aaj raat 8 baje.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pakka aaj raat 8 baje callback aa jayega na? Phir se wo log ignore toh nahi karenge?",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ji, bilkul nahi. Main khud note dal rahi hu isme, aapko aaj raat 8 baje call aayega.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalega phir. Aur wo table lamp ka refund ya replacement ka kuch update milega us call pe?",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, wo senior officer aapko detail me bata denge ki refund hoga ya replacement.",
+      "start": 114.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji. Thank you aapne acche se baat ki. Pehle wale ne toh mood hi kharab kar diya tha.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Welcome Aarav ji, aapka pareshan hona lazmi tha. Main aapki ye complaint register kar chuki hu.",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, bas wo call time pe aa jaye aaj raat 8 baje, yahi ummeed hai.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul time pe call aayegi. Kya main kuch aur sahayata kar sakti hu aapki?",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas aur kuch nahi chahiye abhi ke liye. Thank you.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Aarav ji, ShopKart me call karne ke liye dhanyavad. Aapka din shubh ho!",
+      "start": 151.0
+    }
+  ]
+}

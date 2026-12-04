@@ -1,0 +1,111 @@
+{
+  "call_id": "call_002",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Riya hai, mai aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Ha Riya ji, sunai de raha hai? Badi mushkil se connect hua hai call, raste me hu.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, voice thodi low aa rahi hai background me traffic lag raha hai. Aapko order ID bata sakte hain please?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan order ID suno -- 29159 -- ye hai mera order ID. Bedsheet set mangwaya tha, matlab 'gift' samajh lo tabahi ka.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, 29159. Mai details check kar leti hu. Ek minute dijiye please.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Check karo check karo, tabahi hi dikhegi waha. Pure packet me cut laga hua hai, jaise kisi ne chaku se faad diya ho.",
+      "start": 34.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Deepak ji, maine aapka order dekh liya hai, 649 rupaye ka bedsheet set tha. Aap bol rahe hain ki package cut hai aur product damaged hai?",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah! Kya observation hai. Cut nahi hoga toh kya birthday cake katega usme? Pura fata hua cloth nikla hai andar se.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry for this experience sir. Aap please ShopKart app ke help section se damaged product ki ek photo upload kar dijiye.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Photo upload karu? Bhai wah. Matlab pehle raddi maal bhejo, phir customer se bolo ki modern art ki exhibition ki photo khich ke bhejo.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mai samajh sakti hu aapka gussa sir, par policy ke anusar photo mandatory hoti hai return pick-up ke liye.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thik hai, thik hai, kar dunga upload. Par ye batao, ye 649 rupaye kab tak wapas aayenge account me? Koi nayi scheme hai ki zindagi bhar intezaar karna padega?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, jaise hi hamara delivery executive pick-up karke laayega aur warehouse me quality check clear hoga, aapka refund 5 se 7 working days me process ho jayega.",
+      "start": 83.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 working days... matlab agle janam tak. Chalo koi nahi, ticket number toh de do kam se kam.",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, mai aapka complaint register kar rahi hu. Aapka ticket number hai T-8841.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8841. Note kar liya maine. Ab jaldi se ye pick-up schedule karwa dena warna mai agali baar kuch aur hi mangwa lunga.",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapka pick-up kal subah tak schedule ho jayega aur app par notification aa jayega.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, thank you. Baaki raste ki awaaz aa rahi hogi toh maaf karna.",
+      "start": 116.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir. Kya mai iske alawa aapki koi aur sahayata kar sakti hu?",
+      "start": 122.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas, itna kafi hai mere blood pressure ke liye aaj.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho.",
+      "start": 134.0
+    }
+  ]
+}

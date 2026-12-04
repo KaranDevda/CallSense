@@ -1,0 +1,101 @@
+{
+  "call_id": "call_019",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Riya. How can I help you today sir?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, my name is Imran Sheikh. I run a small catering shop and I am really stressed because I accidentally placed an order for a heavy duty mixer grinder and I need to cancel it immediately before it ships.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, don't worry at all, I can definitely help you with the cancellation. May I please have your order ID to check the details?",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, the order ID is 35533 and the amount was 3,999 rupaye. Please cancel it fast, my capital is stuck.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, 35533 for a mixer grinder worth 3,999 rupaye. Just give me one minute while I pull up your account on my screen.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please check quickly, as a shop owner every single rupee matters to me and I cannot afford a wrong delivery.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, I have your file open. Let me verify some details. By the way, before you, I was just looking at another customer's file, Arjun Reddy from Mumbai, who also ordered the same mixer grinder for his restaurant.",
+      "start": 39.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, why are you telling me about Arjun Reddy? That is someone else's personal information! Is my data also being shared with others?",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, sorry sir, I didn't mean any harm, I was just making conversation. Let's come back to your order 35533.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is completely unprofessional. I want to speak to your supervisor right now regarding this privacy breach.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, I sincerely apologize for mentioning that name. I can certainly connect you to my supervisor, but before that, let me process your cancellation so your 3,999 rupaye is saved.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "First cancel the order, yes, and then transfer my call to your supervisor because sharing customer names is a serious matter.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, I am initiating the cancellation for order 35533 right now. It is successfully cancelled in our system.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, cancellation is done. Now please give me my complaint ticket number for the privacy violation and transfer the call to your supervisor.",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Your complaint ticket number for this issue is T-9482. Please hold on the line for a few seconds while I transfer your call to the supervisor.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, I am holding. Please make sure the supervisor connects.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your patience sir. Is there anything else regarding your cancelled order that I can assist you with today?",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, just transfer me to the supervisor as promised.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sure sir, transferring now. Have a good day ahead.",
+      "start": 127.0
+    }
+  ]
+}

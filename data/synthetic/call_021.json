@@ -1,0 +1,161 @@
+{
+  "call_id": "call_021",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart customer support me aapka swagat hai, mera naam Riya hai, main aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste ji, main Deepak Yadav bol raha hu. Maine ek bluetooth speaker order kiya tha, jiska order id 13669 hai, aur uske 899 rupaye maine online pay kiye the.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Deepak ji, main aapka order details check kar leti hu. Ek minute dijiye please.",
+      "start": 15.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, mujhe order number mil gaya hai, 13669. Yeh aapka bluetooth speaker ka order hai jo ki deliver ho chuka hai, right?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi ji, deliver nahi hua, maine wo product return kar diya tha kyunki wo defective nikla tha, aur delivery boy le gaya tha waapas.",
+      "start": 28.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Achha achha, return pickup ho gaya hai. To aapko kya janna hai iske baare me?",
+      "start": 34.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi mai puch raha hu ki mera refund abhi tak mere account me kyu nahi aaya? Do din ho gaye hain pickup huye.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Deepak ji, main samajh sakti hu aapka pareshani. Main system me check karti hu ki return warehouse pahucha hai ya nahi.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, please check kijiye jaldi se kyunki paise faste hain to fir mushkil hoti hai ghar ke kharch me.",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, system update hone me thoda time lagta hai. Aapka return item abhi transit me dikha raha hai warehouse ke liye.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Transit me hai? Delivery boy ne toh paanch din pehle hi le liya tha bhai sahab, matlab behen ji.",
+      "start": 69.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Riya naam hai mera, aur haan kabhi kabhi warehouse tak pahuchne me thoda time lag jata hai remote areas se.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hum koi remote area me nahi rehte hain, city ke andar hi hain. Fir bhi chaliye, kitna din lagega total refund aane me?",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ka standard policy hai ji, jaise hi item warehouse me quality check clear kar leta hai, uske baad 5-7 working days lagte hain account me paise credit hone ke liye.",
+      "start": 93.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 working days? Itna lamba time kyu lagta hai aajkal toh sab digital hota hai.",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ye policy ka part hai, humein quality check bhi karna padta hai na ki product wahi hai ya nahi jo bheja tha.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wo toh thik hai par mera product toh kharab tha, maine use bhi nahi kiya dhang se.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Wahi mai keh rahi hu ki quality check me wo verify ho jayega aur fir aapka paisa seedhe aapke source account me transfer ho jayega.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Source account matlab wahiupi ya bank account jisse diya tha?",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, jis bhi payment method se aapne 899 rupaye pay kiye the, usi me refund aayega.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar usme nahi aaya toh fir kisko contact karna padega?",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko kisi aur ko contact nahi karna padega, aap direct ShopKart app se ya humein call karke status puch sakte hain.",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, kya aap iska ek ticket number de sakti hain reference ke liye?",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, mai aapke liye ek complaint ticket generate kar deti hu. Ek second dijiye.",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-54892. Isko aap note kar lijiye.",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-54892, theek hai maine note kar liya hai.",
+      "start": 173.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achha. Kya mai kuch aur jaanna chahti hu-- mera matlab hai main aapki aur koi sahayata kar sakti hu?",
+      "start": 180.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi janna tha ki refund kab tak aayega. Aapne bata diya ki 5 se 7 din lagenge warehouse pahuchne ke baad.",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, jaise hi warehouse pahuchega, aapko message bhi aa jayega phone par.",
+      "start": 194.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, dhanyawad aapka information dene ke liye.",
+      "start": 200.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, bye.",
+      "start": 205.0
+    }
+  ]
+}

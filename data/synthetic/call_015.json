@@ -1,0 +1,191 @@
+{
+  "call_id": "call_015",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart me aapka swagat hai, mera naam Riya hai. Me aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello madam, mera name Arjun Reddy hai aur me ek small shop chalata hu. Maine ek study table lamp order kiya tha order number 23470 se.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Arjun ji, aapka swagat hai. Me order 23470 check kar rahi hu, ek minute dijiye please.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, jaldi kijiye please. Mera 2499 rupaye ka payment fasa hua hai, mere business ke cash flow me problem ho rahi hai iske bina.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Me samajh sakti hu sir, aapki pareshani bilkul valid hai. Aapka order 23470 study table lamp ke liye 2,499 rupaye ka tha jo ki cancel ho gaya tha.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh! Cancel huye ek hafta ho gaya hai lekin abhi tak mere bank account me refund nahi aaya. Roz shop par customer aate hain aur paisa phasa rehta hai toh tension hoti hai.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, me dekh paa rahi hu ki system me refund initiate hua tha par kisi technical error ki wajah se process ruk gaya hai.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Technical error? Madam yeh roz ka drama hai kya? Aapka delivery partner item le gaya wapas aur mera paisa bhi gayab hai.",
+      "start": 53.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir me aapka gussa samajhti hu, please thoda shant ho jaiye. Me abhi isko high priority par escalate kar deti hu.",
+      "start": 61.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, mujhe aapke senior se baat karni hai. Aap log bas aashwasan dete ho par kaam kuch nahi hota.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, me aapki call mere supervisor ko transfer kar sakti hu, par unki queue me abhi thoda wait karna pad sakta hai.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna wait karna padega? Mera shop ka time ho raha hai, me poora din phone par nahi baith sakta.",
+      "start": 83.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir maximum paanch se saat minute lagenge, ya fir kya me aapko aaj raat 8 baje callback schedule kar du?",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi aaj raat 8 baje nahi, aap abhi line par connect karo supervisor se, me wait karunga.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, me abhi ek ticket generate kar rahi hu jiska number T-89421 hai, aur aapki call hold par daal rahi hu supervisor ke liye.",
+      "start": 106.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan T-89421 note kar liya maine, jaldi se connect karo please.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for holding sir, mere supervisor abhi meeting me hain toh live transfer thoda mushkil hoga, lekin maine aapka ye case directly unke desk par mark kar diya hai.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fir se wahi baat! Phir callback ka bol doge aap log. Mera paisa kab tak aayega mujhe exact date chahiye.",
+      "start": 129.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir ShopKart policy ke mutabiq refund process hone me 5-7 working days lagte hain, aur kyunki yaha technical delay hua hai, me personally isko track karungi.",
+      "start": 137.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5-7 working days matlab aur ek hafta? Madam mere business me ek ek rupaye ka hisaab hota hai, aap thoda sochiye.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapki vyatha bilkul sahi hai aur me dil se kshama chahti hu is inconvenience ke liye.",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kshama se dukaan ka kiraya thodi bhara jayega! Mujhe mere paise jaldi chahiye.",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Me samajhti hu sir, maine priority tag update kar diya hai aur yeh 2499 rupaye ka amount aapke original payment method par hi credit hoga.",
+      "start": 168.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, original method UPI tha toh wahi aana chahiye. Aur koi charges toh nahi lagenge na refund me?",
+      "start": 176.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi sir, 100 percent amount matlab pure 2,499 rupaye aapke account me bina kisi deduction ke transfer honge.",
+      "start": 184.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai. Agar is hafte nahi aaya toh me consumer forum me complain karunga.",
+      "start": 191.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir aapko aisi naubat nahi aane denge, aapne jo ticket T-89421 liya hai uske zariye aap status bhi check kar sakte hain.",
+      "start": 199.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, theek hai. Par aap guarantee de rahi ho na ki 5-7 working days me aa jayega?",
+      "start": 206.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, hamari policy ke hisaab se yeh standard 5-7 working days me reflect ho jana chahiye.",
+      "start": 213.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalega fir. Aapne naam kya bataya tha apna?",
+      "start": 219.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mera naam Riya hai sir.",
+      "start": 224.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, agar paisa nahi aaya toh mai fir se isi number par call karunga.",
+      "start": 230.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor sir, aap kabhi bhi call kar sakte hain hamari team 24/7 available hai.",
+      "start": 237.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, thank you for your help.",
+      "start": 243.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi bahut dhanyawad ShopKart ke sath judne ke liye. Kya me aapki koi aur sahayata kar sakti hu?",
+      "start": 249.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi, mera kaam ho gaya.",
+      "start": 255.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, apka din shubh ho, namaste.",
+      "start": 260.0
+    }
+  ]
+}

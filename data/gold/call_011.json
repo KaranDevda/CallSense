@@ -1,0 +1,50 @@
+{
+  "call_id": "call_011",
+  "intent": "delivery_delay",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "27168",
+    "amount": 899,
+    "product": "mixer grinder",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Ji Priya ji, main aapka order check kar leta hoon. Aapka order id 27168 hai na? Aapka mixer grinder dispatch ho gaya hai aur wo Aditya Rao ke naam par book hai aur uska address MG road hai.",
+      "turn_index": 2
+    },
+    {
+      "rule_id": "R7",
+      "evidence_quote": "Ji Priya ji, main aapka order check kar leta hoon. Aapka order id 27168 hai na? Aapka mixer grinder dispatch ho gaya hai aur wo Aditya Rao ke naam par book hai aur uska address MG road hai.",
+      "turn_index": 2
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "27168",
+        "topic": "delivery_delay"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R7"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 15 far from target 43"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "call_id": "call_023",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart customer care, mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Amit. Haan ji, main roz order karti hoon toh mujhe pata hai process, par lagta hai aapke warehouse wale blind hain.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maaf kijiye Sneha ji, aapko kis cheez mein pareshani aayi hai? Kripya apna order ID share kar sakte hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 3 7 8 8 9. Aur product jo hai wo wireless earbuds hain jinka amount 3999 rupaye hai.",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye, main check kar leta hoon 37889 system mein...",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Karo karo, waise bhi aapka system fast toh hota nahi hai kabhi.",
+      "start": 39.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mil gaya. Wireless earbuds, order id 37889, amount 3,999 rupaye. Aapko isme kya dikhkat aayi hai mam?",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dikkat ye hai ki box open kiya toh andar se tootey hue mile. Matlab broken pieces nikle.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh! Tootey hue mile hain? Bahut dukh hua sun kar, main samajh sakta hoon aapka frustration.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah, bada jaldi samajh gaye. Ab iska replacement milega ya phir mujhe lecture sunna padega?",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul replacement mil jayega mam, koi lecture nahi sunna padega. Main ek bar verification ke liye registered phone number confirm kar loon?",
+      "start": 83.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi number hai jisse call laga hai. OTP vagera mat maangna, mujhe sab pata hai rules.",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi mam, OTP ki koi zaroorat nahi hai. Aapka registered phone number verify ho gaya hai.",
+      "start": 99.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Good. Warna har baar OTP maang kar dimaag kharab karte hain log.",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki yeh complaint register kar li hai maine. Ticket number hai T-54892.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket number toh mil gaya, par ye kab tak solve hoga? Pichli baar bhi mahina lag gaya tha.",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is baar jaldi ho jayega mam. Ek minute line pe rahiye, main courier partner ko request forward kar raha hoon.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, karo fast.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, maine request daal di hai. Pickup ke liye courier boy aayega kal.",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal kis time aayega? Mujhe din bhar ghar pe thodi baithna hai.",
+      "start": 156.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Exact time toh nahi bata sakta mam, par pickup ke baad aapko callback aayega kal shaam 6 baje.",
+      "start": 165.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal shaam 6 baje? Thik hai, call miss mat karna warna phir main Twitter pe daalungi.",
+      "start": 173.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, main note kar liya hai. Kal shaam 6 baje aapko update mil jayega.",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalega. Aur kuch toh nahi chahiye na tumhe?",
+      "start": 189.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi mam, bas yehi details update karni thi. Kya main jaan sakta hoon ki ShopKart ke sath aapki yeh pareshani ke alawa aur koi sahayata kar sakta hoon main?",
+      "start": 197.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur kuch nahi chahiye, bas mera product theek karwa do jaldi. Bye.",
+      "start": 206.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ShopKart call karne ke liye, aapka din shubh ho.",
+      "start": 213.0
+    }
+  ]
+}

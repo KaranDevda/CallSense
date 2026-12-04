@@ -1,0 +1,161 @@
+{
+  "call_id": "call_014",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart mein aapka swagat hai, mera naam Riya hai. Aaj main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. Maine ek bluetooth speaker order kiya tha order ID 95154, aur woh aaj deliver hua hai. But the product is completely damaged.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arey, mujhe yeh sunkar bahut dukh hua ki aapko damaged product mila hai sir. Ek minute dijiye main details check kar leti hoon.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure. Box ke upar bhi dent tha, and speaker ki grill andar ki taraf bendi hui hai. Yeh unacceptable hai.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Deepak ji, main samajh sakti hoon aapka frustration. Aapke order 95154 ka amount 1599 rupaye hai, correct?",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, 1599 rupaye prepaid order tha. Mujhe iska replacement nahi chahiye, mujhe direct refund chahiye.",
+      "start": 31.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aap refund ke liye eligible hain. Kya aap mujhe bata sakte hain ki package ka outer box bhi damaged tha ya sirf andar ka product?",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine bataya na, outer box par bhi heavy impact ka mark hai. Courier partner ki galti lagti hai yeh.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. Kya aap iska ek photo hamare app ke through upload kar sakte hain? Return request raise karne ke liye photos ki zaroorat padti hai.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "App mein kahan option hai? Main abhi dekhta hoon. Ek second...",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapko app ke My Orders section mein jaakar 'Return or Replace' par click karna hoga, wahan photo upload ka option aa jayega.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, mil gaya. Main abhi photo click karke upload kar raha hoon. Dekho, do photos attach kar di hain maine.",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, main system refresh karke check karti hoon ki photos receive hui hain ya nahi.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, check kar lo. Ho gayi hongi upload, meri taraf se green tick aa gaya hai.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, photos successfully update ho gayi hain system mein. Main aapka return request create kar rahi hoon.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Pickup kab schedule hoga? Main kal subah ghar par nahi rahunga, toh kal ke baad ka rakhna.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No problem sir, main pickup date parso yaani day after tomorrow ke liye set kar deti hoon. Timings morning 10 AM to 1 PM rahengi.",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, day after tomorrow chalega. Aur pickup ke baad refund kab tak aayega account mein?",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jaise hi item pickup ho jayega aur hamare warehouse mein quality check clear ho jayega, uske baad refund 5-7 working days ke andar aapke original payment source par credit ho jayega.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Original source matlab UPI ID par na? Kyunki maine Google Pay se kiya tha payment.",
+      "start": 123.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan sir, jis UPI ID se aapne 1599 rupaye pay kiye the, usi UPI account mein refund jayega.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Perfect. Iske liye koi ticket number milega mujhe reference ke liye?",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, aapka complaint ticket number hai T-88421. Main ise SMS par bhi bhej rahi hoon.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Got it, T-88421. Thank you for the quick resolution Riya.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai sir, ShopKart choose karne ke liye shukriya.",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, bas yeh jaldi process ho jaye toh accha rahega.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Definitely sir, hamari team isko priority par handle karegi.",
+      "start": 163.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, aur kuch nahi chahiye mujhe.",
+      "start": 169.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main kuch aur sahayata kar sakti hoon aapki aaj?",
+      "start": 174.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi tha. Bye.",
+      "start": 179.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho, namaste.",
+      "start": 184.0
+    }
+  ]
+}

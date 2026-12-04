@@ -1,0 +1,32 @@
+{
+  "call_id": "call_024",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "48399",
+    "amount": 1299,
+    "product": "study table lamp",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R5",
+      "evidence_quote": "Mata ji thoda sabr rakhiye na, aapko itna gussa karne ki zaroorat nahi hai. Roz roz check karne se paisa thodi na jaldi aa jayega.",
+      "turn_index": 6
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R5"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 15 far from target 43"
+  ]
+}

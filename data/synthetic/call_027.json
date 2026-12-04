@@ -1,0 +1,111 @@
+{
+  "call_id": "call_027",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah bhai wah, kitni der baad phone uthaya aapne. Mujhe laga main retirement ke baad hi baat kar paungi aapse.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, inconvenience ke liye humein khed hai. Boliye main aapki kaise help kar sakti hoon?",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Help? Mereko order cancel karna tha bhai. Mujhe samajh hi nahi aa raha yeh ShopKart app kaunse planet ka hai, itna confusing hai.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon ma'am. Main turant aapka order cancel kar deti hoon. Kya aap mujhe apna registered phone number ya order id de sakti hain?",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id hai 8 6 8 6 5 aur product hai ek steel water bottle, 1299 rupaye ka.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ma'am. Main check kar leti hoon order id 86865... steel water bottle, 1,299 rupaye. Ji order visible hai.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wala. Pata nahi maine galti se order kaise place kar diya, bas screen dab gayi aur order ho gaya jaise koi jaadu ho.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa hota hai ma'am, app mein 1-click buy ka option hota hai na, toh shayad wahi click ho gaya hoga. Don't worry, main abhi cancellation request daal deti hoon.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo accha hai. Aur haan, mera paisa kab tak wapas aayega? Koi hidden charges toh nahi katenge na?",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ma'am, koi hidden charges nahi katenge. ShopKart ki policy ke anusar refund 5 se 7 working days mein aapke original payment source par credit ho jayega.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, 5 se 7 din. Par agar paise nahi aaye na, toh main firse phone karungi aur is baar gaaliyan doongi.",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haha, ji ma'am zaroor kariye agar koi issue ho toh. Main aapki yeh cancellation request process kar rahi hoon.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek minute, mujhe ek aur baat puchni thi. Yeh jo app hai na, iska font itna chhota kyun hai? Chashma lagakar bhi nahi dikhta.",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, aap app ke settings mein jaakar font size large kar sakti hain, wahan option mil jayega.",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha settings mein? Mujhe laga wahan bas account delete karne ka option hoga. Theek hai main dekh lungi.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul. Aapka order id 86865 successfully cancel ho gaya hai ma'am. Aapko ek SMS bhi aa gaya hoga check kar lijiye.",
+      "start": 143.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan message toh aa gaya. Phone pe notification baj gaya abhi. Itni fast service thi toh pehle phone uthate na!",
+      "start": 152.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Uske liye maafi chahti hoon ma'am. Kya main aapke liye koi aur sahayata kar sakti hoon?",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur kuch nahi chahiye bhai, bas mera paisa time pe wapas bhej dena. Main chali app delete karne.",
+      "start": 168.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am, aapka din shubh ho. ShopKart mein call karne ke liye dhanyawad.",
+      "start": 176.0
+    }
+  ]
+}

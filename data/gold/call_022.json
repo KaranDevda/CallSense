@@ -1,0 +1,26 @@
+{
+  "call_id": "call_022",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "43008",
+    "amount": 299,
+    "product": "backpack",
+    "callback_time": "kal shaam 6 baje",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "kal shaam 6 baje"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "callback_time phrase not found verbatim"
+  ]
+}

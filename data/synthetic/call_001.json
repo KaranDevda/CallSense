@@ -1,0 +1,81 @@
+{
+  "call_id": "call_001",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support me aapka swagat hai. Mera naam Riya hai, main aapki kya madad kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello mam. Woh maine ek backpack order kiya tha app se, par mujhe samajh nahi aa raha ki mera refund ka kya status hai.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapka refund status check kar deti hu Neha ji. Kya aap mujhe apna order id bata sakti hai?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order id hai 95964.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you. Ek minute dijiye, main system me check kar rahi hu... Ji 649 rupaye ka backpack order tha jo ki aapne cancel kiya tha.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wala. Mujhe app me dikh nahi raha ki paise wapas kab tak aayenge.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main dekh sakti hu ki aapka refund process ho chuka hai hamari taraf se.",
+      "start": 45.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, toh kitne din lagenge account me aane me?",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ke refund policy ke mutabiq, yeh amount aapke original payment method me 5 se 7 working days ke andar credit ho jayega.",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai mam, mujhe bas yahi confirm karna tha. Main pehli baar online shopping ki hu toh thoda darr lag raha tha.",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bilkul chinta mat kijiye, 5 se 7 working days me aapka paisa safely aapke account me aa jayega.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut bahut shukriya aapka.",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi ji. Kya main aapki kuch aur sahayata kar sakti hu?",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi mam, aur kuch nahi chahiye. Thank you.",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Aapka din shubh ho!",
+      "start": 99.0
+    }
+  ]
+}

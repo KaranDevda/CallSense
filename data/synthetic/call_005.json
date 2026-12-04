@@ -1,0 +1,116 @@
+{
+  "call_id": "call_005",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support me aapka swagat hai. Mera naam Pooja hai, main aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan namaste Pooja ji. Maine ek 499 rupaye ka bluetooth speaker order kiya tha, order ID 72174 hai. Uska address thoda change karna hai.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, main aapka address change karne me help kar deti hu. Ek minute dijiye main system me order check kar leti hu.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre wah, itni jaldi? Mujhe laga tha ki 10 baar hold pe rakhoge jaise baaki log karte hain.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, hum puri koshish karte hain ki aapka kaam jaldi ho jaye. Aapka order id 72174 hai na, aur registered mobile number same rahega?",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ji number toh wahi hai jo screen par dikh raha hai. Abhi address me building name aur landmark add karna hai, kyuki delivery boy ko pichli baar rasta nahi mila tha.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Samajh gayi sir. Aap naya address mujhe bata dijiye, mai turant yaha system me update kar deti hu.",
+      "start": 45.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Note kijiye: Flat 302, Palm Heights, Near City Mall, MG Road.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, Flat 302, Palm Heights, Near City Mall, MG Road. Maine address update kar diya hai.",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah matlab sach me ho gaya? Koi OTP ya email verification nahi chahiye iske liye?",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, kyunki aapne registered number se call kiya hai aur order details match ho gayi hain, toh hum direct update kar sakte hain security checks ke baad.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye yeh toh achhi baat hai. Varna aajkal toh ek choti si cheez ke liye bhi pachaas sawal puchte hain log.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, customer convenience hamari priority hai. Kya aapko naya address system me reflect ho raha hai, agar aap check karna chahe toh?",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Abhi toh call par hu, baad me app me dekh lunga. Waise delivery kab tak ho jayegi fir is address par?",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Address change hone ki wajah se delivery me ek din ka extra time lag sakta hai sir, tentative date abhi day after tomorrow dikha raha hai.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, par please ensure karna ki is baar delivery boy confuse na ho.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, maine delivery notes me landmark clear mention kar diya hai, boy ko koi problem nahi hogi.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut bahut shukriya Pooja ji. Aapne mera kaam bada aasaan kar diya.",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai sir, ShopKart call karne ke liye thank you.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bas yahi chahiye tha. Bye.",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, kya mai aapki koi aur sahayata kar sakti hu?",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas aur kuch nahi chahiye, shukriya!",
+      "start": 151.0
+    }
+  ]
+}

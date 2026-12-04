@@ -1,0 +1,201 @@
+{
+  "call_id": "call_031",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support me aapka swagat hai, mera naam Riya hai, mai aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre wah Riya ji, itni jaldi phone utha liya? Aisa laga tha ki chai peene gaye honge sab log. Mera refund ka kya status hai bhai, 64920 order tha?",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, mai check kar rahi hu. 64920 order ID hai na? Ek minute dijiye mujhe.",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, cotton kurta mangwaya tha dukan ke liye, lekin nikla raddhi maal. Phir return kiya toh paisa gayab ho gaya hawa me.",
+      "start": 31.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji order toh return ho gaya hai warehouse me, aur amount 299 rupaye hai na, wo aapke source account me initiate hona hai.",
+      "start": 40.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Initiate hona hai matlab? Kab se initiate hi ho raha hai? Dukan chalati hu mai, roz aese time pass nahi kar sakti yahan.",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket pehle se bana hua hai T-1030, usme likha hai ki process ho jayega.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah re system! Ticket number T-1030 de diya aur bolte ho wait karo. Aapke boss ya supervisor se baat karao abhi ke abhi, in harkato se kuch nahi hone wala.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko itni choti si 299 rupaye ki rashi ke liye itna drama karne ki zaroorat nahi hai, dimag mat kharab karo mera.",
+      "start": 85.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya bola aapne?! Yeh kya badtameezi hai? Mera dimaag kharab hai ya aapka? Supervisor ko connect karo jaldi!",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mai supervisor se connect karwa deti hu, line pe rahiye.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan karao, abhi complaint note karwaungi tumhari.",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thik hai, transfer kar rahi hu, tab tak hold kijiye.",
+      "start": 119.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Jaldi karo.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hello, mai Riya hu, kya mai kuch aur madat kar sakti hu?",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Tumne abhi kya bola tha mujhko? Raukho, supervisor ko phone do bola na.",
+      "start": 142.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bolye, mai hi baat kar rahi hu.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Abhi toh bola ki supervisor se kara rahi hu, ab khud hi ban gayi? Gazab natak hai.",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ma'am, line busy hai supervisor ki, aapko bataya toh.",
+      "start": 168.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Jhooth mat bolo. Main yeh call record kar rahi hu, samajh me aaya?",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji, aapko jo karna hai kariye, 299 ke liye itna rona dhona.",
+      "start": 188.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapne fir se wahi language use ki! Rona dhona kisko bol rahi ho? Business owner hu mai.",
+      "start": 198.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji business owner hai toh apna kaam kijiye na, yahan kyu pareshaan ho rahi hai.",
+      "start": 208.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Tumhari aukaat pata chal gayi mujhe ShopKart ki. Mera refund dilwao pehle.",
+      "start": 218.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Refund mil jayega 5 se 7 working days me, system update ho raha hai.",
+      "start": 227.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehle bhi yahi bola tha. Ticket T-1030 ka kya status hai fir?",
+      "start": 236.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Wo open hai abhi.",
+      "start": 242.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe written me chahiye ki kab tak aayega paisa.",
+      "start": 251.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Email chala jayega aapke registered id par.",
+      "start": 259.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab tak aayega email?",
+      "start": 265.0
+    },
+    {
+      "speaker": "agent",
+      "text": "24 ghante ke andar.",
+      "start": 272.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, agar nahi aaya na kal tak, toh consumer forum me dalungi case.",
+      "start": 282.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji theek hai ma'am.",
+      "start": 288.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur us Riya ka naam note karo jo pehle baat kar rahi thi --",
+      "start": 298.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mai hi Riya hu, naam yaad rakhne ki zaroorat nahi hai.",
+      "start": 305.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha matlab tum hi ho wo? Wah.",
+      "start": 313.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, aur kuch madat chahiye kya?",
+      "start": 320.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, tumse baat karke dimaag aur kharab ho gaya mera.",
+      "start": 329.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai fir, ShopKart call karne ke liye dhanyawad, apka din shubh ho.",
+      "start": 338.0
+    }
+  ]
+}

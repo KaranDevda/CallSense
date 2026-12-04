@@ -1,0 +1,25 @@
+{
+  "call_id": "call_010",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "81864",
+    "amount": 299,
+    "product": "mixer grinder",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "81864",
+        "topic": "cancellation"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}
