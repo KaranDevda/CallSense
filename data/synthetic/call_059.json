@@ -1,0 +1,141 @@
+{
+  "call_id": "call_059",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support me aapka swagat hai, mera naam Riya hai, main aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, my order id is 52727 and maine ek bluetooth speaker order kiya tha 649 rupaye ka, mujhe uska delivery address change karna hai abhi ke abhi.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam, main aapka address update karne ki koshish karti hu, ek minute dijiye mujhe check karne ke liye.",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please jaldi karo, kyunki dispatch hone wala hai wo order aur mujhe wo dusre location pe chahiye.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam, main dekh pa rahi hu ki order 52727 already dispatch facility par reach ho chuka hai aur packing bhi complete ho gayi hai.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dispatch ho gaya matlab? Maine order abhi do ghante pehle hi place kiya tha itni jaldi dispatch kaise ho gaya?",
+      "start": 34.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam hamare warehouse me automated sorting hoti hai isliye order fast process ho jate hain.",
+      "start": 40.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh ab iska koi solution nahi hai kya? Main office address ke badle home address pe mangwana chahti hu.",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mam agar order ship ho chuka hai system se toh address change directly nahi ho sakta hai dispatch ke baad.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ye kaisa system hai aapka? Thoda sa flexibility hona chahiye na customer ke liye.",
+      "start": 59.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am extremely sorry mam, policy ke mutabik ek baar dispatch hone ke baad courier partner ka hub lock ho jata hai.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh phir delivery boy jab call karega toh main usko bol dungi ki dusre address pe de de, chalega kya?",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mam delivery executive usually same pin code ke andar hi deliver karte hain, agar pin code change hoga toh wo shayad return mark kar de.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pin code same hai, bas locality aur apartment number change hua hai, kya ye chalega?",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar same pin code hai mam toh delivery boy ko aap call karke guide kar sakti hain jab wo aapko reach karega.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sachi me? Fir toh koi bada issue nahi hona chahiye agar delivery boy maan jaye toh.",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji mam, delivery agent ko aap call kar lena jab wo out for delivery status dikhaye.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai phir main wahi kar lungi, aap ek baar mera registered phone number verify kar lo ki system me sahi hai ya nahi.",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam, security check ke liye aap apna registered mobile number bata sakti hain?",
+      "start": 117.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera number hai 98234XXXXX.",
+      "start": 123.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you mam, number match ho gaya hai aur details bhi same hain.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, aur agar delivery me koi problem aayi toh main kab call karu?",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap parso subah 10 baje ke baad kabhi bhi hume contact kar sakti hain agar koi bhi issue ho.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya, thank you for your help on this.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bahut-bahut shukriya ShopKart me call karne ke liye. Kya main aapki koi aur sahayata kar sakti hu?",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha, have a good day.",
+      "start": 159.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you mam, aapka bhi din shubh rahe. Namaste.",
+      "start": 165.0
+    }
+  ]
+}

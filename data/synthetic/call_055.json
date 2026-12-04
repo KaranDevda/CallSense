@@ -1,0 +1,121 @@
+{
+  "call_id": "call_055",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Amit. How can I help you today?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Amit. Oh, you speak English? That is a pleasant surprise. I am Pooja Patil.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I am here to help you. Could you please share your registered phone number or order ID for verification?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID is 9 1 1 4 6. It is for a cotton kurta that I returned many many days ago.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ma'am. Let me check the details for order 91146 in my system. Please give me one minute.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time, Amit. I am retired, I have nothing but free time while my pension gets delayed.",
+      "start": 37.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see your order 91146 here for the cotton kurta of 299 rupaye. The return was picked up last week.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Last week? Oh wonderful. And when do I get my 299 rupaye back? Next Diwali?",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, our standard refund policy takes five to seven working days after quality check at the warehouse.",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven working days. Wow. In my teaching days, we graded exam papers faster than ShopKart processes a return.",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration ma'am, and I apologize for the delay. Let me check the warehouse status.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please do. I am sitting right here on my rocking chair waiting for my royal fortune of 299 rupaye.",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The quality check was completed yesterday ma'am. The refund has been initiated from our end.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh praised be. Initiated. Does that mean it is in my bank account or floating somewhere in cyberspace?",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It takes two to three banking days to reflect in your original payment method, ma'am.",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Two to three banking days. Of course it does. Because banking systems are so complex in the twenty first century.",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I apologize again for the inconvenience caused to you ma'am. I can raise a priority ticket if you wish.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Priority ticket? Will that make the money arrive by magic, Amit? Or is it just another fancy number?",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It ensures our finance team tracks it specially. Your ticket number is T-8834.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8834. How reassuring. I shall frame it on my living room wall next to my retirement certificate.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I appreciate your patience ma'am. Is there anything else I can assist you with today?",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No Amit, you have given me enough entertainment for the afternoon. Just make sure my 299 rupaye comes.",
+      "start": 156.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, it will definitely reach your account soon. Thank you for calling ShopKart and have a wonderful day.",
+      "start": 164.0
+    }
+  ]
+}

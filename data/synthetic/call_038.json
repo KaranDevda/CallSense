@@ -1,0 +1,61 @@
+{
+  "call_id": "call_038",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support me aapka swagat hai. Main Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "नमस्ते रिया जी। मैं Ananya Das बोल रही हूँ। मेरा आर्डर 77732 था, एक backpack जिसके लिए मैंने 649 rupaye pay किया था।",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, aapki order ID 77732 confirm ho gayi hai. Bataiye backpack ke baare me kya samasya hai?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Samasya backpack se zyada aapke pichle agent se hai jo subah mujhse baat kar raha tha. Wo itna rude tha aur meri baat sun hi nahi raha tha.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Acha, pichle agent ki baat hai. Toh isme hum kya kar sakte hain, ab humse baat ho rahi hai na aapki?",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka ye kya tarika hai baat karne ka? Main ek complaint darj karwana chahti hoon us agent ke khilaf, aur aap khud bhi kitni dismissive ho rahi hain!",
+      "start": 59.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Madam dekhiye, faltu ki baatein mat kijiye, agar itni hi problem hai toh aapka jo mann kare wo kijiye, humare paas aur bhi calls hain.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "What?! Aapne mujhe abhi kya bola? Ye kitni gandi language hai! Main abhi iski bhi complaint karungi. Mera ticket number dijiye aur supervisor se baat karwayiye.",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main maafi chahti hoon, gusse me thoda galat bol diya. Aapki complaint ke liye ticket number T-9821 hai.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-9821, theek hai. Aur supervisor ko transfer kijiye call, mujhe aapse baat nahi karni.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki call ko supervisor ke paas transfer kar rahi hoon, ek minute hold kijiye.",
+      "start": 125.0
+    }
+  ]
+}

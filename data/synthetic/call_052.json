@@ -1,0 +1,171 @@
+{
+  "call_id": "call_052",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Pooja hai, mai aapki kya sahayata kar sakti hu?",
+      "start": 2.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste ji. Maine ek bedsheet set order kiya tha, jiska order id 32589 hai, aur woh 2499 rupaye ka tha.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, order id 32589 aur amount 2,499 rupaye. Details check karne ke liye kya mai aapka registered mobile number jaan sakti hu?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, mera number 9876543210 hai.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir. Ek minute dijiye, mai system me order details open kar rahi hu.",
+      "start": 26.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aaram se kijiye.",
+      "start": 31.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, details mil gayi hain. Yeh bedsheet set kal hi deliver hua hai na?",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, kal hi parcel mila tha, par jab maine box khola toh andar se bedsheet phati hui nikli.",
+      "start": 45.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, mujhe yeh sunkar bahut dukh hua sir ki aapko damaged product mila. Aapko pareshani ke liye khed hai.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Koi baat nahi beta, mistake ho sakti hai, par mujhe iska replacement ya refund chahiye.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, aapko replacement ya refund dono me se jo theek lage, hum woh kar sakte hain.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe refund hi chahiye kyuki ab mujhe dusre brand ka lena hai.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, refund process karne ke liye mujhe damaged product ki ek photo chahiye hogi app par upload karne ke liye.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Photo maine already click karke rakhi hai. App me kahan upload karni padegi?",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, aap ShopKart app open karke My Orders me jayenge, wahan order id 32589 par click karke Return/Exchange ka option milega.",
+      "start": 99.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha, wahan return ka button hai, theek hai.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, wahan reason me 'Damaged product received' select karna hai aur photo upload karke request submit karni hai.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek minute, mai abhi app me check kar raha hu... haan, mil gaya option.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut acha sir. Jaise hi aap wahan request submit karenge, hamara ek ticket bhi generate ho jayega.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine request submit kar di hai ji.",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Great sir, mai check kar rahi hu system me... haan, aapki complaint successfully register ho gayi hai aur aapka ticket number hai T-88921.",
+      "start": 144.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-88921, theek hai maine note kar liya hai.",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Iske baad hamara delivery executive 2 se 3 din me pickup ke liye aayega bedsheet collect karne.",
+      "start": 158.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pickup ke time mujhe kuch dena padega kya?",
+      "start": 164.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, bas original packaging me bedsheet wapas rakh dijiye ga.",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, original packaging me hi hai.",
+      "start": 175.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aur jaise hi pickup complete hoga, hamari policy ke mutabik 5 se 7 working days me aapka amount aapke original payment source me refund ho jayega.",
+      "start": 185.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 working days, theek hai. Aur kuch karna hai mujhe?",
+      "start": 192.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, aapko aur kuch nahi karna hai. Humne sari process start kar di hai.",
+      "start": 199.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut-bahut shukriya Pooja ji, aapne achhe se samjhaya.",
+      "start": 205.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai sir, yeh hamari duty hai.",
+      "start": 210.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bas yahi puchna tha, aur koi madad nahi chahiye.",
+      "start": 216.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. ShopKart me call karne ke liye dhanyawad, kya mai aapki aur koi sahayata kar sakti hu?",
+      "start": 223.0
+    }
+  ]
+}

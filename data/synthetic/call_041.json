@@ -1,0 +1,101 @@
+{
+  "call_id": "call_041",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care se Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta namaste. Mera naam Pooja Patil hai. Maine ek order kiya tha kuch din pehle, wireless earbuds ka, toh wahi puchna tha ki wo kab tak aayega.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Pooja ji, main bilkul check kar leti hoon. Kya aap apna registered mobile number ya phir order ID bata sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 2 7 1 3 9 aur amount tha 2 9 9 rupaye.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut-bahut dhanyawad, Pooja ji. Ek minute dijiye main system mein aapka order ID 27139 check karti hoon.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, aaram se dekhiye. Koi jaldi nahi hai.",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh paa rahi hoon, wireless earbuds ka order tha aapka. Lekin thoda sa delivery mein delay ho gaya hai courier partner ki taraf se.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre beta, wahi toh main keh rahi hoon. Mere grand son ka birthday tha, usko gift dena tha, par abhi tak aaya hi nahi.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon Pooja ji, birthday ke liye gift dena tha aur delay hone se aapko pareshani hui hai. Iske liye main khed chahti hoon.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Koi baat nahi beta, aap bataiye ab ye kab tak pahunchega ghar par?",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main abhi local hub mein baat karti hoon ki isko priority par dispatch karein. Aapko ek ticket number de deti hoon taaki aap track kar sakein, T-9842.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, T-9842 maine note kar liya hai. Par kya ye aaj ya kal tak aa jayega?",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Madam, local delivery boy se baat karke main confirm kar lungi ki wo kitne din mein laayega. Kya main aapko aaj raat 8 baje callback kar sakti hoon update ke sath?",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, aaj raat 8 baje aap zaroor phone kariye aur bataiye mujhe.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Pooja ji, main khud aapko aaj raat 8 baje call karungi aur exact status bata dungi.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut shukriya beta, aapne itni achhi tarah se baat ki.",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ye toh mera farz hai. Kya main iske alawa aapki koi aur sahayata kar sakti hoon?",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur koi baat nahi puchni hai. Bas wahi pata karna tha.",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Pooja ji. ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho.",
+      "start": 160.0
+    }
+  ]
+}

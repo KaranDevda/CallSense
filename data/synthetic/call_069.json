@@ -1,0 +1,301 @@
+{
+  "call_id": "call_069",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support me aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. Mera naam Sanjay Verma hai. Maine ek order kiya tha kuch din pehle.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sanjay ji, namaste. Aapko order details ke liye apna registered mobile number ya order ID bata sakte hain?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 3 5 0 7 4, aur maine ek study table lamp mangwaya tha 649 rupaye ka.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye Sanjay ji, main order check kar rahi hu system me... Ji order 35074 mil gaya hai, study table lamp.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta baat yeh hai ki kal hi humara transfer ho gaya hai, purane address pe delivery nahi chahiye.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Achha, aapko delivery address change karwana hai? Main check karti hu ki order abhi kis stage me hai.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, naya address likh lijiye please. Sector 12 Panchkula ka hai.",
+      "start": 53.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main dekh pa rahi hu ki order already dispatch ho chuka hai aur courier partner ke paas hai, toh dispatch ke baad address change karna thoda mushkil hota hai.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin beta hum waha se chale gaye hain, purane ghar pe koi nahi hai. Agar courier wapas chala gaya toh bada problem ho jayega.",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hu aapki problem Sanjay ji, par system me dispatch ke baad direct address edit ka option nahi aa raha hai.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh kya koi rasta nahi hai? Kya delivery boy ko phone nahi kiya ja sakta?",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hum delivery partner ko request raise kar sakte hain ki woh naye address pe deliver karne ki koshish kare, but uska koi 100 percent guarantee nahi hota.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap request raise kar dijiye na beta, koshish toh kariye kam se kam.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main abhi ek priority note daal deti hu delivery executive ke liye naye address ke sath.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai. Lekin agar delivery boy ne mana kar diya ya galat jagah de diya, toh mujhe kisi senior officer se baat karni padegi. Aap apne supervisor ko line par le lijiye.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sanjay ji, aap please pareshan mat hoiye, maine note daal diya hai toh umeed hai delivery ho jayegi.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main pareshan nahi ho raha beta, par mujhe aapke supervisor se baat karni hai taaki yeh pakka ho sake ki address theek jagah update ho gaya hai.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main samajhti hu aapki chinta, par abhi iske liye koi alag se team nahi baithi hai, aapko mera bataya hua request hi maan na padega.",
+      "start": 154.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeh kya baat hui? Customer ko jab supervisor se baat karni ho toh aap mana nahi kar sakte. Mujhe supervisor se hi baat karni hai.",
+      "start": 164.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sanjay ji, main khud aapki puri sahayata kar rahi hu aur maine aapka address note karke ticket T-98765 generate kar diya hai.",
+      "start": 173.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket theek hai beta, par aap please call transfer kariye apne senior ko.",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine aapko bataya na ki abhi mere paas direct transfer ki suvidha nahi hai, aapka request note ho gaya hai.",
+      "start": 189.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aise kaise suvidha nahi hai? Har company me senior se baat karwayi jaati hai. Aap rules ke khilaf ja rahi hain.",
+      "start": 198.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisi baat nahi hai Sanjay ji, humari taraf se puri koshish ki gayi hai ki aapka address update ho jaye delivery partner ke through.",
+      "start": 207.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta aap meri baat sun nahi rahi hain. Mujhe mere naye address par hi lamp chahiye aur bina supervisor se baat kiye main call nahi cut karunga.",
+      "start": 218.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main fir se bol rahi hu Sanjay ji, ticket T-98765 ke madhyam se aapka update ho chuka hai aur 24 ghante me status pata chal jayega.",
+      "start": 228.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapki yeh baat mujhe bilkul theek nahi lagi. Mujhe abhi senior se connect karke dijiye.",
+      "start": 236.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki yeh baat samajh sakti hu, par aapka ticket number T-98765 hai jisse aap baad me bhi status check kar sakte hain.",
+      "start": 245.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket number apne paas rakhiye, mujhe supervisor se baat karwayiye jaldi.",
+      "start": 252.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sanjay ji, abhi ke liye system me koi aur option available nahi hai escalation ka.",
+      "start": 260.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeh bohot galat tarika hai aapka. Main iski shikayat karunga.",
+      "start": 267.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main khed chahti hu ki aap asantusht hain, par maine aapka address update request system me darj kar diya hai.",
+      "start": 276.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar mera saman galat address gaya toh iski zimmedari aapki hogi. Aur abhi bhi bol raha hu, supervisor ko bulao.",
+      "start": 286.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main aapka yeh feedback note kar leti hu.",
+      "start": 292.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Feedback nahi chahiye, call transfer karo.",
+      "start": 298.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main call transfer nahi kar paungi Sanjay ji, kyunki yeh mere adhikar kshetra me nahi hai abhi.",
+      "start": 307.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha ji! Matlab customer ki sunoge bhi nahi aur senior se bhi baat nahi karwaoge.",
+      "start": 315.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa bilkul nahi hai, humne aapki poori baat suni hai aur ticket T-98765 bana diya hai.",
+      "start": 323.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket se mera pet nahi bharega, mujhe bharosa chahiye ki mera lamp sahi jagah pahunchega.",
+      "start": 331.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Delivery executive ko naya address forward kar diya gaya hai, unki taraf se poori koshish ki jayegi.",
+      "start": 339.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhte hain kitni koshish hoti hai. Par agar aapne supervisor se baat nahi karwayi toh yeh theek nahi hai.",
+      "start": 348.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main aapki narazgi samajh sakti hu.",
+      "start": 354.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi samajh rahi hain aap. Bulao apne senior ko.",
+      "start": 361.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sanjay ji, maine aapko bata diya hai ki abhi direct line connect nahi ho sakti.",
+      "start": 368.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main line par hoon, wait kar raha hoon, baat karwao.",
+      "start": 374.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Wait karne se bhi connect nahi hoga sir, kyunki queue me koi aur available nahi hai.",
+      "start": 381.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeh toh ajeeb company hai aapki.",
+      "start": 387.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka yeh dukh samajh sakti hu.",
+      "start": 393.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bas dukh samajhne se kaam nahi chalega beta.",
+      "start": 399.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main aapko aur kya sahayata de sakti hu is vishay me?",
+      "start": 405.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe aur kuch nahi chahiye, bas supervisor se baat karni thi jo aap kar nahi rahi hain.",
+      "start": 413.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main iske liye khed jatati hu ki main aapki yeh maang puri nahi kar paayi.",
+      "start": 421.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ab kya hi bolu main aapko. Rakh raha hu phone.",
+      "start": 428.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye dhanyawad Sanjay ji, aapka din shubh ho.",
+      "start": 435.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste.",
+      "start": 439.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Namaste ji, kya main aapki kuch aur sahayata kar sakti hu?",
+      "start": 445.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, kuch nahi.",
+      "start": 449.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, ShopKart me contact karne ke liye shukriya, aapka din mangalmay ho.",
+      "start": 456.0
+    }
+  ]
+}

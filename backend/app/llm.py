@@ -77,7 +77,7 @@ class OpenAICompatClient:
     rate-limit aggressively.
     """
 
-    def __init__(self, base_url: str, api_key: str, max_retries: int = 6):
+    def __init__(self, base_url: str, api_key: str, max_retries: int = 8):
         self.base_url = base_url.rstrip("/")
         self.api_key = api_key
         self.max_retries = max_retries
@@ -92,9 +92,15 @@ class OpenAICompatClient:
         }
         headers = {"Authorization": f"Bearer {self.api_key}"}
         for attempt in range(self.max_retries):
-            r = httpx.post(
-                f"{self.base_url}/chat/completions", json=body, headers=headers, timeout=120
-            )
+            try:
+                r = httpx.post(
+                    f"{self.base_url}/chat/completions", json=body, headers=headers, timeout=120
+                )
+            except httpx.TransportError:  # DNS / connection drop / timeout: wait and retry
+                if attempt < self.max_retries - 1:
+                    time.sleep(min(2**attempt * 2, 60))
+                    continue
+                raise
             if r.status_code in (429, 500, 502, 503) and attempt < self.max_retries - 1:
                 time.sleep(min(2**attempt * 2, 60))
                 continue

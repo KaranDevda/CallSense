@@ -1,0 +1,221 @@
+{
+  "call_id": "call_039",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya. I received my order today, but there is a big issue with it.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry to hear that you are facing an issue. Could you please share your registered phone number or order ID so I can check the details?",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "My order ID is 65132.",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing that. Let me open the details for order 65132 on my screen. Please give me just a moment.",
+      "start": 26.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, take your time.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the order here. It is for a bedsheet set amounting to 3,999 rupaye. Am I correct?",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, exactly. That is the one.",
+      "start": 45.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Okay Priya ji, could you tell me what exactly went wrong with the bedsheet set?",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "When I opened the package, I found that the fabric has a large tear right in the middle, and one pillow cover has a grease stain.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh goodness, that is definitely not the quality we want to deliver. I sincerely apologize for the damaged product delivered to you.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you. I was really looking forward to using this set for guests visiting this weekend, so I am quite disappointed.",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration, Priya ji. Receiving damaged items right before guests arrive is very stressful.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it is. Can something be done urgently? Like a replacement or a return?",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, absolutely. We can arrange a return and refund for this item since it arrived damaged.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "How long will the refund take once the pickup is done?",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Our standard ShopKart refund policy is 5 to 7 working days after the item is picked up and inspected at our warehouse.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, that sounds fair. When can the pickup be scheduled?",
+      "start": 123.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can schedule the pickup for tomorrow between 10 AM and 1 PM. Would that work for you?",
+      "start": 130.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Tomorrow morning is perfect. Will the delivery executive call before coming?",
+      "start": 138.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, the pickup agent will call you thirty minutes before reaching your address.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That is very helpful. Do I need to keep it in the original packaging?",
+      "start": 152.0
+    },
+    {
+      "speaker": "agent",
+      "text": "If you have the original packaging, please use it. Otherwise, any secure bag will do as long as all items are inside.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, I have the original bag, so I will put it back in that.",
+      "start": 168.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Wonderful. Now, let me process this return request in our system right now.",
+      "start": 175.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please do. Let me know if you need any more details from my side.",
+      "start": 182.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have all the details needed. The return pickup is noted for tomorrow.",
+      "start": 190.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Will I get a confirmation message on my phone?",
+      "start": 197.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, you will receive an SMS and an email confirmation shortly with all the pickup details.",
+      "start": 204.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, great. Is there anything else I need to do from my end?",
+      "start": 211.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Just keep the bedsheet set ready with the invoice if possible, and hand it over to our pickup executive tomorrow.",
+      "start": 219.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Got it. I will keep the invoice inside too.",
+      "start": 226.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you so much for your cooperation and understanding in this matter, Priya ji.",
+      "start": 233.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you for sorting it out quickly Riya.",
+      "start": 240.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are most welcome. Just to ensure everything is on track, I will arrange a callback from our senior team today at 8 pm.",
+      "start": 248.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, is that necessary? You already resolved it.",
+      "start": 256.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It is just a follow-up courtesy call to ensure you are completely satisfied with the resolution.",
+      "start": 263.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, that is fine then.",
+      "start": 270.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Perfect. We appreciate your patience with ShopKart.",
+      "start": 277.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you, have a good day.",
+      "start": 283.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can assist you with today?",
+      "start": 289.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all for now.",
+      "start": 295.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, and have a wonderful rest of your day!",
+      "start": 301.0
+    }
+  ]
+}

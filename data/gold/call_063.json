@@ -1,0 +1,54 @@
+{
+  "call_id": "call_063",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "82802",
+    "amount": 899,
+    "product": "running shoes",
+    "callback_time": "kal shaam 6 baje",
+    "refund_promise_days": 3
+  },
+  "violations": [
+    {
+      "rule_id": "R2",
+      "evidence_quote": "Haan mil jayega paisa. Main aapko confirm kar deta hoon ki aapka refund 3 din ke andar aapke account mein aa jayega.",
+      "turn_index": 12
+    },
+    {
+      "rule_id": "R5",
+      "evidence_quote": "Madam thoda sabar rakhiye, aapko har baat ek baar mein samajh kyun nahi aati? App chalana nahi aata toh use hi kyun karte ho?",
+      "turn_index": 8
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "82802",
+        "topic": "refund_status"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "kal shaam 6 baje"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R2"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R5"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

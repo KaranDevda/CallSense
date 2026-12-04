@@ -1,0 +1,32 @@
+{
+  "call_id": "call_034",
+  "intent": "delivery_delay",
+  "secondary_intent": "refund_status",
+  "entities": {
+    "order_id": "56371",
+    "amount": 2499,
+    "product": "mixer grinder",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "56371",
+        "topic": "delivery_delay"
+      }
+    },
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "56371",
+        "topic": "refund_status"
+      }
+    }
+  ],
+  "tricky": "two_intents",
+  "verified": false,
+  "warnings": []
+}

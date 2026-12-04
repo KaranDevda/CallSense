@@ -1,0 +1,121 @@
+{
+  "call_id": "call_063",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Amit hai, main aapki kya madad kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello bhaiya, main Kavita Joshi bol rahi hoon. Mujhe samajh hi nahi aa raha ye app kaise chalta hai, aur mera paisa fas gaya hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Kavita ji, pareshan mat hoiye. Aap mujhe apna order ID bata sakte hain kya please?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ek minute, order ID... haan ye screen par dikh raha hai 82802.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Kavita ji, main check kar raha hoon... 82802. Ye running shoes ka order hai 899 rupaye ka, sahi hai na?",
+      "start": 31.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi running shoes hain. Maine cancel kar diya tha kyunki size galat ho gaya tha, par mera refund abhi tak nahi aaya!",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka cancellation successful ho gaya hai, system mein dikh raha hai.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir refund kyun nahi aaya abhi tak? Main teen din se pareshan ho rahi hoon is app ke chakkar mein.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Madam thoda sabar rakhiye, aapko har baat ek baar mein samajh kyun nahi aati? App chalana nahi aata toh use hi kyun karte ho?",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya? Aap mujhse aise baat kaise kar rahe hain? Main pehli baar use kar rahi hoon toh kya hua, aapka tone aisa kyun hai?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sorry Kavita ji, mera wo matlab nahi tha. Thoda kaam ka pressure hai. Main refund process check kar leta hoon.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aise rude baat nahi karni chahiye customer se. Mujhe mera paisa wapas chahiye jaldi se.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan mil jayega paisa. Main aapko confirm kar deta hoon ki aapka refund 3 din ke andar aapke account mein aa jayega.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sach mein 3 din mein aa jayega na? Kuch problem toh nahi hogi na?",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, bilkul pakka, 3 din ke andar refund aapke original payment method par credit ho jayega.",
+      "start": 117.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar 3 din mein nahi aaya na toh main dobara call karungi.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar koi aur dikkat ho toh aap kal shaam 6 baje callback le sakte hain, main khud call karunga.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, abhi ke liye bas yehi janna tha ki refund kab tak aayega.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Kavita ji. Aapke is feedback ke liye main ek ticket number generate kar deta hoon, T-9876 hai aapka ticket ID.",
+      "start": 149.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, note kar liya maine T-9876.",
+      "start": 157.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakta hoon aaj?",
+      "start": 164.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bhaiya, aur kuch nahi chahiye. Thank you.",
+      "start": 170.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho.",
+      "start": 177.0
+    }
+  ]
+}

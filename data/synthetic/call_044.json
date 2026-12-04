@@ -1,0 +1,141 @@
+{
+  "call_id": "call_044",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji. Pata nahi yeh app kisne design kiya hai, itna confusing hai ki mujhe toh lag raha hai main maze mein phas gayi hoon.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon Ananya ji ki aapko app use karne mein thodi pareshani ho rahi hai. Main poori koshish karungi ki aapki help kar saku.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapki meherbani hogi. Mujhe do alag alag cheezein puchni thi, ek toh mera refund abhi tak kyu nahi aaya, aur dusra jo bedsheet set mujhe mila woh pura fada hua hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main dono baatein check kar leti hoon. Sabse pehle, kya aap mujhe apna registered phone number ya order id bata sakti hain?",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id hai 78617. Aur yeh mera pehla online order tha, mujhe toh lag raha hai aakhri bhi ban jayega.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Ananya ji, order id 78617 mil gaya hai mujhe. Ek second dijiye main details check karti hoon.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan aaram se check kariye. 499 rupaye ka bedsheet set tha, itna shauk se mangwaya tha aur mila kya-- ekdam kachra.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main dekh pa rahi hoon ki order 78617 ke liye aapne damaged product ki complaint pehle hi raise ki thi, jiska ticket number T-1043 hai.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket number T-1043 toh mil gaya tha, par uske baad aage kya hua? Na refund aaya, na kisi ne phone kiya.",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main check kar rahi hu ki aapka refund kahan tak pahucha hai. Aapka jo refund status hai woh abhi processing mein hai.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Processing mein toh pichle teen din se hai. Yeh processing kab khatam hogi, koi mahurat nikalwana padega kya?",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon ki aapka experience thoda frustrating raha hai Ananya ji, khas taur par pehli baar order karne par.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thoda nahi, bohot frustrating hai. Mera 499 rupaye atak gaya hai aur upar se fadi hui bedsheet mere paas padi hai.",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, hamari policy ke mutabik jab pickup complete ho jata hai, uske baad 5 to 7 working days mein refund aapke original payment source par credit ho jata hai.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pickup toh kal hi ho gaya tha bhai. Toh ab yahan se 5-7 din aur wait karna padega? Wah!",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, jaise hi pickup ka confirmation system mein update hota hai, wahan se 5-7 working days lagte hain amount reflect hone mein.",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur agar is beech kuch aur gadbad ho gayi toh aap log fir naya ticket de doge bas.",
+      "start": 156.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi Ananya ji, aapka ticket T-1043 active hai aur main khud isko track kar rahi hoon ki jaldi process ho jaye.",
+      "start": 164.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, aap keh rahi hain toh maan leti hoon. Par sach mein, yeh app kaafi confusing hai, isko thoda simple banao.",
+      "start": 173.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka feedback humne note kar liya hai, main ise hamari tech team tak zaroor pahuncha dungi taaki app ko aur easy banaya ja sake.",
+      "start": 182.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, bas mera paisa time pe wapas aa jaye, wahi sabse badi khushi hogi.",
+      "start": 191.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Ananya ji, aapka paisa secure hai aur 5-7 working days mein aapke account mein transfer ho jayega.",
+      "start": 199.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan umeed toh yahi hai. Aur toh koi sawaal nahi hai mera, aapne bata diya toh shukriya.",
+      "start": 208.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya ShopKart me call karne ke liye. Kya main kuch aur help kar sakti hoon aapki?",
+      "start": 216.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha. Bye.",
+      "start": 223.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, have a good day ahead!",
+      "start": 228.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "call_id": "call_053",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart customer support, my name is Riya. How can I help you today sir?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi, I am calling to register a formal complaint against one of your rude support agents I spoke with earlier today.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, I am really sorry to hear that you had a bad experience. Let me just pull up your recent order 28554 for the backpack worth 1,599 rupaye to see what happened.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, you just gave me my order details and amount without asking for my phone number or verifying who I am. That is a huge security lapse.",
+      "start": 28.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I truly apologize for that mistake from my side sir. Let me make sure I note down your complaint properly.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have raised a complaint ticket number T-9842 regarding the agent's behavior. Is there anything else I can assist you with today?",
+      "start": 48.0
+    }
+  ]
+}

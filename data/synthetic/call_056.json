@@ -1,0 +1,101 @@
+{
+  "call_id": "call_056",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Riya hai, mai aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello ma'am, maine na ek mixer grinder order karne ki koshish kari thi, par mera payment kat gaya aur order place nahi hua.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, mai samajh sakti hu ki yeh pareshani wali baat hai. Kya aap mujhe apna registered mobile number ya order ID bata sakte hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ji, order ID hai 2 5 7 7 2 aur amount tha 499 rupaye.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye Rahul ji, mai system me check karti hu.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, check kariye please. Paisa toh turant account se debit ho gaya tha.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine details dekh li hain. Aapka order ID 25772 hai aur product mixer grinder hai. Payment gateway par error ki wajah se transaction fail ho gaya tha, jisse order confirm nahi hua.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir mere paise ka kya hoga? Doob toh nahi jayenge na?",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi Rahul ji, paise bilkul safe hain. Failed transactions ka amount automatically original payment source me wapas bhej diya jata hai.",
+      "start": 66.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitne din lagenge isme waise? Kuch pata chal sakta hai?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ke refund policy ke mutabiq, refunds normally 5-7 working days me process hote hain, aur bank kabhi kabhi ise thoda pehle bhi reflect kar deta hai.",
+      "start": 83.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, theek hai. Lekin agar 7 din ke andar nahi aaya toh mai kya karunga?",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa mauka nahi aayega, par agar koi dikkat ho toh hum aapko kal sham 6 baje callback kar denge.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, callback kar lenge toh badhiya rahega. Waise iske liye koi ticket number milega mujhe?",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, aapke is payment issue ke liye mai ek complaint ticket generate kar deti hu. Aapka ticket number hai T-98421.",
+      "start": 117.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, T-98421 note kar liya maine.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achha. Kya mai aapki koi aur sahayata kar sakti hu?",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi ma'am, filhal aur kuch nahi chahiye. Thank you so much.",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart se judne ke liye dhanyavad, aapka din shubh ho!",
+      "start": 147.0
+    }
+  ]
+}

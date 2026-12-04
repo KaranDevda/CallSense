@@ -1,0 +1,111 @@
+{
+  "call_id": "call_064",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart, mera naam Riya hai. Main aapki kya help kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. Main Sneha Iyer bol rahi hoon. Maine ek mixer grinder order kiya tha, order 73240. Aur woh total 2,499 rupaye ka tha.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sneha ji, main check kar leti hoon. 73240 order id hai na? Ek minute dijiye.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji. Aur beta aaj jab parcel khola, toh mainshock ho gayi. Usska jar bilkul crack ho gaya hai. Poora plastic toota hua nikla.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arre, I am really sorry for this inconvenience, Sneha ji. Main samajh sakti hoon aapka gussa.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap sorry bol dengi toh mera kaam ho jayega kya? Hum senior citizens hain, humare liye yeh sab problems kitni pareshani ki hoti hain, aapko andaza hai?",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul theek keh rahi hain aap, main aapki baat se agree karti hoon. Aapka yeh feedback hamare liye bahut important hai.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe ye kharab item bilkul nahi chahiye. Mera paisa mujhe turant wapas chahiye, warna main consumer forum mein complaint karungi.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap gussa mat hoiye, Sneha ji. Main aapki yeh complaint register kar deti hoon. Aapke liye ek naya ticket number generate kar diya hai T-1063.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1063? Theek hai, note kar liya hai maine. Lekin yeh paisa mere account mein kab tak aayega?",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sneha ji, hamari policy ke hisaab se refund 5 se 7 working days mein aapke original payment mode par credit ho jata hai.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 din? Itna time lagega? Main pehle hi bata rahi hoon, agar ek bhi din upar hua na toh main isko escalate karungi.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon, main ensure karungi ki yeh jaldi se jaldi process ho jaye.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur haan, woh toota hua mixer grinder pick up karne ke liye kab aayega koi? Main ghar pe hi rahungi kal.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Pickup ke liye hamari delivery executive kal subah 10 baje se 1 baje ke beech mein aapke ghar aayega, Sneha ji.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main tab tak wait karungi. Usse pehle mere paas call aa jana chahiye ki banda aa raha hai.",
+      "start": 144.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, main delivery team ko note likha deti hoon ki woh aane se pehle aapko phone karein.",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai. Aur kuch karne ki zaroorat hai kya mujhe?",
+      "start": 162.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi Sneha ji, aur kuch nahi karna hai. Bas aap product aur uska box ready rakhiyega.",
+      "start": 171.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay beta, dhanyawad. Mera kaam theek se karwa dena bas.",
+      "start": 179.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a good day.",
+      "start": 188.0
+    }
+  ]
+}

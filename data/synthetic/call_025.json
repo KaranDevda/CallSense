@@ -1,0 +1,156 @@
+{
+  "call_id": "call_025",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Riya hai, mai aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, namaste. Mera naam Meera Bose hai. Maine ek... mixer grinder mangvaya tha, par woh toota hua nikla hai.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Meera ji, mai samajh sakti hu ki aap pareshan hain. Aapko ashuvidha ke liye khed hai. Kya aap apna order ID bata sakti hain?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID... ek minute beta, mere paas ye raseed rakhi hai. Haa, number hai 7 5 6 8 8.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Meera ji, order ID 75688 hai. Ye mixer grinder ke liye tha jo ki 299 rupaye ka hai, sahi hai na?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, 299 nahi... 2999 rupaye ka tha. Pata nahi aapke computer me kya dikh raha hai.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh achha, sorry ji, 2999 rupaye hai. Mai thoda confuse ho gayi thi. Product me kya nuksan hai, thoda batayengi?",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, jab maine dabba khola, to jo jar hota hai na, upar ka dhakkan pura tuta hua tha aur andar se aawaz bhi aa rahi thi.",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arey baap re, tuta hua jar mila hai aapko? Ye to bahut galat baat hai. Aapko photo click karke upload karni padegi app par.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, hum budhe log hain. Smartphone chalana itna achhe se nahi aata. Mere pote ne kiya tha order, wo abhi college gaya hai.",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi Meera ji, aap pareshan mat hoiye. Mai yahi se aapki request note kar leti hu, aapko photo upload karne ki jarurat nahi padegi.",
+      "start": 122.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bada shukriya beta. Main bas chahti hu ki ye badal jaye ya mera paisa wapas mil jaye.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka refund ya replacement ho jayega. Hamari policy ke hisab se 5 se 7 working days lagte hain process hone me.",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta. Par kya koi mujhe ghar par lene aayega is toote huye saman ko?",
+      "start": 159.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, hamara delivery executive aayega pickup karne ke liye, 2 din ke andar.",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Accha, aur wo aane se pehle phone karenge na? Kyunki main kabhi kabhi dhoop sekne baahar chali jati hu.",
+      "start": 182.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, delivery boy aane se pehle aapko call jarur karega, aap befikar rahiye.",
+      "start": 194.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut achhi bachi ho tum. Suno, mere paas na pehle ka bhi ek ticket number tha, T-1024, kya wo bhi isse juda hai?",
+      "start": 207.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi Meera ji, T-1024 toh kisi aur purane enquiry ka hoga. Ye wala naya case banega is damaged product ke liye.",
+      "start": 220.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha achha, theek hai. Toh abhi mujhe kya karna hoga? Kuch aur document chahiye kya?",
+      "start": 232.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi Meera ji, aur kuch nahi chahiye. Maine yahan se aapki complaint darj kar di hai.",
+      "start": 243.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh mujhe koi number nahi doge kya? Jaise pehle T-1024 diya tha, iska bhi toh kuch number hona chahiye na.",
+      "start": 255.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki baat sahi hai, par abhi system thoda slow chal raha hai, to message aapke registered mobile number par aa jayega thodi der me.",
+      "start": 268.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, agar message nahi aaya toh main kal phir se phone kar lungi.",
+      "start": 280.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko dobara phone karne ki jarurat nahi padegi Meera ji, main khud kal shaam 6 baje aapko phone karke update de dungi.",
+      "start": 292.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre wah, ye toh badi achhi baat hai. Mujhe ye sunkar khushi hui ki aap itna dhyan rakh rahi hain.",
+      "start": 305.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mera kaam hi hai aapki madad karna. Kya mai kuch aur sahayata kar sakti hu aapki?",
+      "start": 317.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur kuch nahi chahiye. Bas mera ye kaam thik se ho jaye.",
+      "start": 328.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul ho jayega ji. ShopKart par call karne ke liye dhanyavad, aapka din shubh ho.",
+      "start": 339.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, namaste.",
+      "start": 349.0
+    }
+  ]
+}

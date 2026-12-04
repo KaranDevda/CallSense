@@ -1,0 +1,156 @@
+{
+  "call_id": "call_067",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart me aapka swagat hai, mera naam Riya hai, mai aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, mujhe ek complaint raise karni hai apne pehle ke call ke baare me, kal jo agent tha na usne mera baat theek se nahi suna.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, mai samajh sakti hu aapko asuvidha hui. Aap apna registered phone number ya order id bata sakte hain please?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan mera order id hai 1 7 4 4 7, aur product bluetooth speaker tha jo 3999 rupaye ka tha.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, order 17447 verify ho gaya hai. Aapko jo pichle agent se problem aayi uske liye hume khed hai.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh, wo agent bahut rude tha aur beech me hi phone cut kar diya jab mai apna issue explain kar raha tha.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, ye bilkul galat baat hai. ShopKart me hum apne customers ko acha service dene ka try karte hain. Mai ye feedback note kar leti hu.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya mai jaan sakta hu -- oh sorry, kya mai jaan sakti hu ki wo call kis baare me tha?",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wo call refund ke baare me tha. Mera T-1066 ticket pehle se open hai jiska update mujhe nahi mil raha hai.",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, mai T-1066 ticket check kar leti hu system me.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan aaram se check karo, mujhe bas yehi confusion hai ki mera issue kyu resolve nahi ho raha hai.",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maine check kiya, aapka ticket T-1066 abhi under investigation hai quality team ke paas.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin kal wala agent bol raha tha ki close ho gaya hai, isliye mai confused hu ki sach kya hai.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, wo agent shayad confuse ho gaya hoga. Ticket abhi open hai aur pending hai.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir mera pichla complaint ka kya hoga? Us agent ke against kya action loge aap?",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, us agent ke call recording ko review kiya jayega aur internal team action legi.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe ek naya ticket number chahiye is nayi complaint ke liye.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aapke pichle ticket T-1066 ke sath hi is agent behavior ki complaint bhi link kar rahi hu.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin alag se ticket number do na taaki track kar saku.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, aapka naya complaint ticket number T-4890 generate ho gaya hai.",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Aur jo mera original refund wala issue hai, uska update kab tak milega?",
+      "start": 156.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Usi ke liye mai bol rahi thi ki hamari senior team aapko callback karegi.",
+      "start": 163.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab tak callback aayega?",
+      "start": 170.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, aapko callback aaj raat 8 baje tak mil jayega.",
+      "start": 177.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, raat ko 8 baje call expect kar raha hu mai.",
+      "start": 184.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji pakka sir, team aapko call karegi.",
+      "start": 191.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, mujhe aur kuch nahi puchna abhi.",
+      "start": 198.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. Kya mai jaan sakti hu ki kya aapki is call se sahayata ho gayi hai aur kuch aur madad chahiye?",
+      "start": 206.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan bas itna hi tha, thank you Riya.",
+      "start": 213.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh rahe!",
+      "start": 220.0
+    }
+  ]
+}

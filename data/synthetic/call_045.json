@@ -1,0 +1,151 @@
+{
+  "call_id": "call_045",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Welcome to ShopKart customer support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Listen Riya, I am in a real rush. I have been waiting for my refund on order number 76918 for a week now.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, I can understand your concern. Let me check the details for order 76918 right away.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "It is an amount of 3,999 rupaye for a phone cover that I returned because it was defective. Where is my money?",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the return was successfully picked up and processed from our warehouse. Let me check the refund status.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, please check quickly. I have an office meeting in ten minutes and I don't have all day for this.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "A minute please, I am pulling up the transaction history for your registered mobile number.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Make it fast please. This is my third time calling about this exact issue.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry for the delay you are facing, sir. Let me see why the payment gateway has not pushed it yet.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Every time I call, someone tells me it will come in two days. But nothing happens!",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I see that your ticket T-1044 was raised previously regarding this same refund. Let me review the notes.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, T-1044 is the ticket. Can you just expedite this right now please?",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The system shows a minor technical glitch at the bank end during the transfer of 3999 rupaye.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Technical glitch? That is always the excuse. I want my money back in my account today.",
+      "start": 104.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, I completely understand your frustration. Since it involves a bank transfer, it takes our standard processing time.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Standard time has already passed! I returned it eight days ago.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Our ShopKart policy states 5 to 7 working days, but due to this glitch, it got stuck.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "So what are you going to do about it? Just keep giving me excuses?",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No sir, I am personally taking ownership of ticket T-1044 right now.",
+      "start": 144.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, what is the exact action you are taking then?",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have triggered a manual override request to our finance team for order 76918.",
+      "start": 159.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine. And when will it reflect in my bank account?",
+      "start": 166.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It will take 24 hours to reflect after the manual approval goes through.",
+      "start": 173.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Can you call me back tomorrow to confirm that it has actually been processed?",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, I will call you back tomorrow at 6 pm with the confirmation.",
+      "start": 189.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Make sure you actually call. Do not miss it.",
+      "start": 196.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I will note it down in ticket T-1044. My supervisor has also noted the manual override.",
+      "start": 204.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright. I have to drop this call now for my meeting. Thanks.",
+      "start": 211.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for contacting ShopKart, goodbye.",
+      "start": 218.0
+    }
+  ]
+}

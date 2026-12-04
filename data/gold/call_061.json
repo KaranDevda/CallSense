@@ -1,0 +1,43 @@
+{
+  "call_id": "call_061",
+  "intent": "delivery_delay",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "77941",
+    "amount": 2499,
+    "product": "bedsheet set",
+    "callback_time": "today at 8 pm",
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R1",
+      "evidence_quote": "Before I can update the shipping priority in our internal system can you please share the 6 digit OTP you just received on your mobile",
+      "turn_index": 12
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "77941",
+        "topic": "delivery_delay"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "today at 8 pm"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R1"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

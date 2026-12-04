@@ -1,0 +1,34 @@
+{
+  "call_id": "call_055",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "91146",
+    "amount": 299,
+    "product": "cotton kurta",
+    "callback_time": "tomorrow at 6 pm",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "91146",
+        "topic": "refund_status"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "tomorrow at 6 pm"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 23 far from target 57",
+    "callback_time phrase not found verbatim"
+  ]
+}

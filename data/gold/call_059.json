@@ -1,0 +1,33 @@
+{
+  "call_id": "call_059",
+  "intent": "address_change",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "52727",
+    "amount": 649,
+    "product": "bluetooth speaker",
+    "callback_time": "parso subah 10 baje",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "52727",
+        "topic": "address_change"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "parso subah 10 baje"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 27 far from target 56"
+  ]
+}

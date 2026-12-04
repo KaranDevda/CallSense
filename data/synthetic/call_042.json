@@ -1,0 +1,121 @@
+{
+  "call_id": "call_042",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Pooja hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta suno, main Rahul Khanna bol raha hoon. Mere nephew ne ek phone cover order kiya tha, usko 499 rupaye abhi tak wapas nahi mile!",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Namaskar Rahul ji, main samajh sakti hoon aap pareshan hain. Main check kar leti hoon. Kya aap mujhe order id bata sakte hain please?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id hai 7 9 7 0 7. Jaldi se check karke batao refund kahan hai, mera dimag kharab ho gaya hai roz call karke.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji 79707, thank you Rahul ji. Main system mein dekh rahi hoon... ji ye phone cover ka order tha jo ki cancel ho gaya tha.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan cancel ho gaya tha kyunki tumhare delivery boy ne bol diya ki stock nahi hai. Par paisa kahan hai mera? 10 din ho gaye!",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh paa rahi hoon ki iska pehle se ek complaint ticket bhi bana hua hai, T-1041 number hai uska.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe ticket number se matlab nahi hai, mujhe mera paisa chahiye! Tum log humesha aise hi karte ho, poor service bilkul.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka gussa samajh sakti hoon Rahul ji, main abhi iski priority badha deti hoon.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Priority mat badhao, mujhe aaj hi refund transfer karo bank account mein nahi toh main consumer forum mein complaint karunga.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir main poori koshish kar rahi hoon, lekin ye finance team ka process hota hai jo ki thoda time leta hai.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Time leta hai? Jab order lete ho tab toh ek second mein paisa cut jata hai credit card se, wapas karte waqt time kyu lagta hai?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki baat bilkul theek hai sir, main apke liye isko escalate kar rahi hoon senior department ko.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Karo karo, sabko escalate karo. Mujhe ek ghante ke andar phone aana chahiye ki paisa bhej diya hai.",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek ghante mein call toh nahi ho payega sir, kyunki verification mein thoda samay lagta hai.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh kitna samay lagega? Phir se 10 din bolne mat aana.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji nahi sir, main parso subah 10 baje aapko khud callback karungi aur status update doongi.",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, parso subah 10 baje tumhara phone aana chahiye, agar nahi aaya na toh dekhna phir.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor sir, mainnote kar liya hai. Parso subah 10 baje main aapko khud call kar lungi.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai, abhi rakhta hoon, mera BP mat badhao aur jaldi paisa bhejo.",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, kripya apna dhyan rakhiye. Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi aur kuch nahi chahiye, bas paisa wapas aa jaye wahi bahut hai.",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Rahul ji, ShopKart me call karne ke liye dhanyavaad, aapka din shubh ho.",
+      "start": 145.0
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "call_id": "call_065",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, thank you for calling ShopKart. My name is Pooja. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Pooja, I am calling about my wireless earbuds order number 23907.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hello ma'am, I can certainly help you with order 23907. Could you please confirm your registered mobile number for verification?",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, my number is 9876543210. Sorry, there is a lot of traffic noise here on the street.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "That is completely fine, Meera ji. I have verified your account with your registered phone number.",
+      "start": 24.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. I returned those wireless earbuds last week because they were defective, and I want to know the refund status.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the details for the wireless earbuds. Ah, I see your return was picked up and processed.",
+      "start": 37.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it was picked up last Tuesday. Can you tell me when I will get my money back?",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The refund amount of 3999 rupaye has already been initiated from our end.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, it has been initiated? But I haven't received anything in my bank account yet.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry, according to our policy, refunds take 5-7 working days to reflect in your original payment method.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ah, okay. 5 to 7 working days. Let me note that down because of this street noise.",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Take your time, Meera ji. Is there an existing ticket regarding this that you already have?",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, someone gave me ticket number T-1064 when I called earlier.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Perfect, I can see ticket T-1064 right here on my screen linked to your return.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wonderful. So it will automatically credit within the 5-7 working days window?",
+      "start": 97.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, exactly. It will credit to your account within 5-7 working days.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you so much for checking that for me, Pooja.",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are very welcome, Meera ji.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sorry, what was the timeframe again? The traffic horn just blew loudly.",
+      "start": 122.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No problem at all! The timeframe is 5-7 working days.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Got it. 5-7 working days. Perfect.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today regarding ShopKart?",
+      "start": 140.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that's all I wanted to know. Thanks for your help.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, and have a wonderful day ahead!",
+      "start": 153.0
+    }
+  ]
+}

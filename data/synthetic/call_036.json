@@ -1,0 +1,181 @@
+{
+  "call_id": "call_036",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello bhaiya, namaste. Woh main na pehli baar yeh ShopKart app use kar rahi hoon, toh mujhe thoda samajh nahi aa raha hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji madam, koi baat nahi. Pehli baar thoda confusing lag sakta hai. Aap bataiye, kaunse order ya product ke baare mein janna hai?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine ek backpack mangwaya tha, 499 rupaye ka. Uska order number 96831 hai.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Pooja ji, 96831 order ID note kar liya hai maine. Backpack ke liye aapko refund status check karna hai, hai na?",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, maine return daal diya tha kyunki zip kharab nikli thi uski. Mujhe jaan na hai ki mera paisa kab tak aayega.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul, main check kar leta hoon system mein. Ek chhota sa verification lagega madam, kya aap mujhe apna debit card ka CVV bata sakti hain?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "CVV? Woh card ke peeche jo teen number hote hain woh? Woh toh kisi ko nahi batate na?",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji madam, system verification ke liye zaroori hota hai refund process complete karne ke liye.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, theek hai fir. Ek minute do, card nikal leti hoon wallet se...",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan haan, aaram se dekhiye. Number note karwa dijiye fir aage badhte hain.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Woh number hai 482...",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan aage boliye, sun raha hoon.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "...aur expiry date bhi chahiye kya?",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi, bas CVV aur card number confirm karne ko bola tha, par rukiye... main order details khol chuka hoon. Refund ke baare mein batata hoon aapko.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oho, mujhe thoda darr lag raha tha ye sab share karne mein. Next time mat maangna please.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul Pooja ji, sorry for the inconvenience. Aapka item pickup ho gaya tha warehouse ke liye kal subah.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, boy aaya tha leke gaya box ke sath. Abhi status kya dikha raha hai?",
+      "start": 123.0
+    },
+    {
+      "speaker": "agent",
+      "text": "System mein dikh raha hai ki item abhi transit mein hai aur quality check ke liye facility pahunchega.",
+      "start": 130.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh quality check hone ke baad kitne din lagenge account mein paise aane ke liye?",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart policy ke mutabiq, quality check clear hone ke baad 5 se 7 working days lagte hain amount credit hone mein.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha 5 se 7 din. Mera UPI id linked hai app ke sath, toh usi mein aayega na?",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, agar aapne UPI se payment kiya tha toh refund bhi aapke usi UPI linked bank account mein transfer hoga.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Agar beech mein koi dikkat aayi toh main yahan call kar sakti hoon na wapas?",
+      "start": 167.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul madam, aap kabhi bhi call kar sakti hain. Aur main ek ticket number bhi generate kar deta hoon is conversation ke liye.",
+      "start": 175.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket number de dijiye, taaki yaad rahe.",
+      "start": 182.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-8842. Isko aap note kar lijiye.",
+      "start": 189.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8842... theek hai, note kar liya hai.",
+      "start": 196.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achha. Kya main aapko is refund ke regarding callback arrange karwa dun jab QC complete ho jaye?",
+      "start": 203.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan callback karwa dena, sham ko free hoti hoon main.",
+      "start": 210.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai, aapko callback mil jayega aaj raat 8 baje.",
+      "start": 217.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai bhaiya, thank you so much help ke liye.",
+      "start": 224.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai Pooja ji. ShopKart contact karne ke liye dhanyawad. Kya main kuch aur sahayata kar sakta hoon?",
+      "start": 231.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas, aur kuch nahi chahiye. Thank you, bye!",
+      "start": 238.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, aapka din shubh ho!",
+      "start": 245.0
+    }
+  ]
+}

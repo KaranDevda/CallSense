@@ -1,0 +1,121 @@
+{
+  "call_id": "call_049",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai, mera naam Riya hai. Mai aapki kya sahayta kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, jaldi se baat karni hai. Mera 3999 rupaye ka payment kat gaya hai lekin order place nahi hua.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir mai samajh sakti hu ki yeh pareshani wali baat hai. Aapko main pehle verify kar leti hu, kya aap apna registered phone number bata sakte hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan number hai 9821567890 aur order id 89764 hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Pooja ji, details match ho gayi hain. Ek minute dijiye main check karti hu system me.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thik hai jaldi karo please, mujhe office ki meeting me join karna hai.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maine check kiya hai, aapka amount 3999 rupaye bank me fail ho gaya hai, merchant end par nahi aaya.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin mere account se debit ho chuka hai phone cover ke liye, bank statement me dikh raha hai.",
+      "start": 59.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji bank debited dikhata hai par gateway response pending hai. Yeh apne aap 5 se 7 working days me reverse ho jata hai.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 din bahut zyada hote hain, koi aur tarika nahi hai kya jaldi refund ka?",
+      "start": 76.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi policy ke hisab se itna time lagta hai, bank processing standard procedure hota hai.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main itna wait nahi kar sakti, mujhe koi senior ya supervisor se baat karao abhi.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka yeh issue pending status me hai, mai aapke liye ek complaint raise kar deti hu.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine supervisor se baat karne ko bola hai, aap unko line par lo.",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ticket number T-1234 generate ho gaya hai aapka, isse aap status track kar sakti hain.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap meri baat ka jawab nahi de rahi ho, mujhe supervisor se connect karo turant.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "T-1234 par aapko update mil jayega 24 ghante ke andar andar.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapne mere supervisor wale request ko completely ignore kar diya hai.",
+      "start": 142.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa nahi hai, humari taraf se ticket ban gaya hai jo ki best solution hai.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai phir, mai khud consumer forum pe dekh lungi, bye.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute hold kijiye --",
+      "start": 165.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi karni baat, rakh rahi hu phone.",
+      "start": 171.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka din shubh ho, ShopKart me call karne ke liye dhanyawad.",
+      "start": 178.0
+    }
+  ]
+}

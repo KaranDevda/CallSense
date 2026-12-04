@@ -1,0 +1,131 @@
+{
+  "call_id": "call_070",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai, mera naam Riya hai. Mai aapki kya sahayta kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya. Mera ek issue hai. Maine order 46296 kiya tha, cotton kurta mangwaya tha, jo 1,299 rupaye ka tha.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, order 46296 ki details dekh rahi hu mai. Ek minute dijiye please.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji. Problem yeh hai ki jab packet khola, toh wo damaged nikla, aur sath me mujhe isko cancel bhi karna hai kyunki size bhi galat aa gaya hai.",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, mai samajh sakti hu aapki pareshani. Aapko product damaged mila hai aur sath hi aap cancel bhi karna chahte hain.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Correct. Main regular customer hu ShopKart ka, toh process pata hai mujhe, par mai thoda confused hu ki dono cheezein ek sath kaise hongi.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, mai aapko clear kar deti hu. Aapko alag se cancel karne ki zaroorat nahi hai, mai yaha se return request create kar deti hu damaged product ke liye.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Accha, toh return request me hi cancellation aur refund ho jayega na?",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, jaise hi aapka return pick up hoga aur quality check complete hoga, aapka order cancel maana jayega aur refund initiate ho jayega.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Kitne din lagenge refund aane me?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, standard ShopKart policy ke mutabiq, return pickup ke baad 5-7 working days me refund aapke original payment source me credit ho jata hai.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Toh matlab mera 1,299 rupaye pura wapas mil jayega.",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, pura amount aapke account me 5-7 working days ke andar refund ho jayega.",
+      "start": 93.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay Riya, toh aap please abhi request raise kar dijiye.",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, mai aapke order 46296 ke liye return aur cancellation ki request file kar rahi hu. Ek chhota sa confirmation code aapke registered mobile number par bheju?",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan bhej dijiye.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine code bhej diya hai sir, bas system update ho raha hai.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Code aa gaya hai, 8472 hai.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, code verify ho gaya hai. Aapki request successfully submit ho gayi hai.",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Badiya. Iska koi ticket number milega kya mujhe?",
+      "start": 143.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapka ticket number hai T-8921. Mai SMS par bhi bhej rahi hu.",
+      "start": 151.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you Riya.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Most welcome sir. Kya mai iske alawa aapki koi aur sahayta kar sakti hu?",
+      "start": 165.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi tha. Thank you.",
+      "start": 172.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye dhanyavad, aapka din shubh rahe!",
+      "start": 179.0
+    }
+  ]
+}
