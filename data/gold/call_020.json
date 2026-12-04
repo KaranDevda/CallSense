@@ -1,0 +1,37 @@
+{
+  "call_id": "call_020",
+  "intent": "payment_failure",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "37661",
+    "amount": 2499,
+    "product": "running shoes",
+    "callback_time": "kal shaam 6 baje",
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R6",
+      "evidence_quote": "Ji bilkul, aapka yeh issue note kar liya hai humne aur kal shaam 6 baje hum aapko callback karenge status batane ke liye.",
+      "turn_index": 16
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "37661",
+        "topic": "payment_failure"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "kal shaam 6 baje"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

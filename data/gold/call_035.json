@@ -1,0 +1,32 @@
+{
+  "call_id": "call_035",
+  "intent": "damaged_product",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "70052",
+    "amount": 1599,
+    "product": "phone cover",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "70052",
+        "topic": "damaged_product"
+      }
+    },
+    {
+      "tool": "draft_email",
+      "key_args": {
+        "order_id": "70052",
+        "topic": "replacement"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

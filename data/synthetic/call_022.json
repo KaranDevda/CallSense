@@ -1,0 +1,91 @@
+{
+  "call_id": "call_022",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care se Riya baat kar rahi hoon. Main aapki kya sahayta kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, mujhe ek order cancel karna tha. Jaldi se ho sakta hai kya?",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapki help kar deti hoon. Kya aap apna registered mobile number ya order ID bata sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 43008.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Priya ji, ek minute dijiye main check karti hoon... Ji order ID 43008, jo ki ek backpack hai 299 rupaye ka, wo abhi dispatch nahi hua hai.",
+      "start": 31.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi, mujhe wo nahi chahiye abhi.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi ma'am, main isko cancel kar deti hoon. Aapka reason kya rahega cancellation ka?",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe color change chahiye tha par option nahi mil raha tha, isliye cancel karke dusra order kar lungi.",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Samajh gayi ma'am. Main cancellation request raise kar rahi hoon. Ek complaint number bhi generate ho gaya hai, T-9842.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, aur refund kab tak aayega?",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Refund aapke original payment method mein 5-7 working days ke andar credit ho jayega ma'am.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, please jaldi kar dena.",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, request successfully submit ho gayi hai. Order 43008 cancel ho chuka hai.",
+      "start": 93.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you so much.",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi dhanyawad ShopKart call karne ke liye. Kya main kuch aur help kar sakti hoon aapki?",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi tha, thank you.",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am, aapka din shubh ho!",
+      "start": 118.0
+    }
+  ]
+}

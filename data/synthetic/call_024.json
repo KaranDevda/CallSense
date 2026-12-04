@@ -1,0 +1,81 @@
+{
+  "call_id": "call_024",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care mein aapka swagat hai. Mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta, humko bahut pareshaani ho rahi hai. Ye mera nahi, meri beti ka order tha study table lamp ka, aur usko refund abhi tak nahi mila.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji namaste mata ji, main samajh sakta hoon ki aap pareshan hain. Kripya aap mujhe apna registered mobile number ya order ID bata sakte hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id hai 4 8 3 9 9. Aur amount tha 1,299 rupaye. Ye 10 din ho gaye hain, paisa kahan gaya hamara?",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ek minute dijiye, main check kar raha hoon system mein. Order ID 48399... study table lamp... haan ji, ye return toh successful ho gaya tha warehouse mein.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh phir refund kyu nahi aaya bank account mein? Roj check karte hain passbook, kuch nahi aaya hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mata ji thoda sabr rakhiye na, aapko itna gussa karne ki zaroorat nahi hai. Roz roz check karne se paisa thodi na jaldi aa jayega.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya bole aap? Hum gussa nahi karein toh kya karein? Mehnat ka paisa hai hamara, koi bheekh thodi maang rahe hain aapse!",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mera wo matlab nahi tha mata ji, lekin aap baat ko samajhti nahi hain aur bina baat ke chilla rahi hain.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hum chilla rahe hain? Aapka tameez dekh rahe hain hum! Aise baat kiya jata hai ek buzurg mahila se? Manager se baat karao hamari!",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji dekhiye, manager abhi busy hain aur wo aapki is choti si baat ke liye call nahi uthayenge. Complaint number T-1023 hai, wahi note kar lijiye.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket number pehle se T-1023 hai. Usi pe toh complaint chal raha hai! Aapko dhang se baat karna nahi aata, hum abhi iski shikayat karenge.",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji, jo karna hai kar lijiye. Refund policy ke hisaab se 5 se 7 working days lagte hain, abhi aur kuch janna hai kya?",
+      "start": 117.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bilkul nahi baat karni aapse. Bahut badtameez ho aap. Khuda hafiz.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai, dhanyawaad ShopKart call karne ke liye, aapka din shubh ho.",
+      "start": 133.0
+    }
+  ]
+}

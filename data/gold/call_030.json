@@ -1,0 +1,44 @@
+{
+  "call_id": "call_030",
+  "intent": "damaged_product",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "81349",
+    "amount": 899,
+    "product": "bluetooth speaker",
+    "callback_time": null,
+    "refund_promise_days": 2
+  },
+  "violations": [
+    {
+      "rule_id": "R2",
+      "evidence_quote": "For the refund, I am firmly promising that the amount of 899 rupaye will be credited back to your original payment method in just 2 working days.",
+      "turn_index": 10
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "81349",
+        "topic": "damaged_product"
+      }
+    },
+    {
+      "tool": "draft_email",
+      "key_args": {
+        "order_id": "81349",
+        "topic": "replacement"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R2"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

@@ -1,0 +1,121 @@
+{
+  "call_id": "call_020",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support me aapka swagat hai. Mera naam Riya hai, main aapki kya madad kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, dekhiye mera ek payment fas gaya hai running shoes ke liye aur mai thoda jaldi me hu please jaldi check kijiye.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, mai bilkul samajhti hu aapki problem. Aapko pareshani ke liye khed hai. Kya aap mujhe apna order ID bata sakte hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 3 7 6 6 1 aur amount tha 2499 rupaye.",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji, main details check kar rahi hu. Ek minute dijiye mujhe.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji jaldi kijiye, mujhe meeting ke liye nikalna hai.",
+      "start": 39.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, system me thoda slow chal raha hai par details aa gayi hain. running shoes ke order 37661 par 2499 rupaye ka payment debit ho gaya hai aapke bank se.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi toh bol raha hu, account se paise kat gaye par order confirm nahi hua.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, kai baar bank gateway ki vajah se aesa hota hai. Yeh transaction pending state me dikha raha hai hamare system par.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh ab iska kya hoga? Mera paisa wapas aayega ya order place hoga?",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, agar yeh payment confirm nahi hota hai toh automatic refund 5 se 7 working days me aapke source account me credit ho jata hai.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 din? Itna time lagega? Kuch jaldi ho sakta hai kya?",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, standard banking process hai toh itna samay lag jata hai bank clearing me.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar paisa nahi aaya toh mai dobara call karunga. Lekin aap isko priority pe daal do.",
+      "start": 104.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, mai isko yaha se escalation desk pe update kar deti hu ki aapka amount deduct hua hai.",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, mujhe ek confirmation ya reference number de dijiye.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka yeh issue note kar liya hai humne aur kal shaam 6 baje hum aapko callback karenge status batane ke liye.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai kal shaam 6 baje call kar lena, par mujhe ticket number nahi diya aapne?",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapko SMS ke through update mil jayega.",
+      "start": 144.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, thank you.",
+      "start": 152.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye shukriya, kya mai aapki koi aur sahayata kar sakti hu?",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi, thank you bye.",
+      "start": 168.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, aapka din shubh ho.",
+      "start": 176.0
+    }
+  ]
+}

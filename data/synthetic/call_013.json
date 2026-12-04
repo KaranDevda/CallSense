@@ -1,0 +1,221 @@
+{
+  "call_id": "call_013",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya help kar sakti hoon aaj?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. Namaste. Mera ek problem ho gaya hai payment ko leke. Main bohot pareshan hoon.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji namaste ma'am, aap pareshan mat hoiye. Main hoon na yahan aapki help karne ke liye. Bataiye kya hua hai exactly?",
+      "start": 10.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine na ek study table lamp order karne ke liye try kiya tha, aur uska amount 1299 rupaye mere bank account se kat gaya hai, par order place hi nahi hua!",
+      "start": 15.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh achha, main samajh sakti hoon aapka tension. Aapko bilkul chinta karne ki zaroorat nahi hai. Sabse pehle main apna system check kar leti hoon. Aap mujhe apna registered phone number ya order id bata sakti hain kya?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id toh nahi generate hua, par mera registered number hai 9876543210. Aur order id agar pichli baar ka dekhna hai toh 11866 tha jo failed ho gaya.",
+      "start": 28.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji. 9876543210 aur order number 11866, right? Ek minute dijiye mujhe, main check karti hoon system mein.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan aaram se dekhiye. Par yeh bataiye ki mere paise wapas kab tak aayenge? Mera itna hard earned money hai.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajh rahi hoon Meera ji. Aapka naam Meera Bose hai na? Details match ho gayi hain.",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, Meera Bose naam hai mera. Aap jaldi se dekhiye na beta kya status hai.",
+      "start": 53.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh rahi hoon. Yahan system mein show ho raha hai ki aapka transaction bank gateway pe fail ho gaya tha, aur amount hamare paas pending settlement mein hai.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir mera paisa kahan gaya? Mujhe mera 1299 rupaye ya toh refund chahiye ya woh lamp order hona chahiye.",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka paisa kahin nahi jayega ma'am. Agar payment fail hua hai toh yeh automatic reverse ho jata hai bank ke through.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Automatic toh bol dete hain sab, par kai baar hafte bhar latka dete hain log. Mujhe thoda bharosa nahi ho raha.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka darr samajh sakti hoon. Main yahan ek formal complaint register kar deti hoon jisse aapko tracking number bhi mil jayega.",
+      "start": 85.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan complaint number de dijiye, wohi sabse safe rahega mere paas record ke liye.",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul ma'am. Main ticket number generate kar rahi hoon. Ek chota sa code aayega aapke phone pe--",
+      "start": 97.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Code? Kaun sa code? OTP mang rahi hain kya aap?",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arey nahi nahi ma'am! OTP bilkul nahi! Main OTP nahi maang rahi hoon, woh bas mera sentence beech mein cut ho gaya tha.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bach gayi aap! Mujhe laga ki aaj kal frauds bohot ho rahe hain toh darr lagta hai. OTP kisi ko nahi dena chahiye.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bilkul sahi bol rahi hain Meera ji, aapko apna OTP ya pin kisi ke sath bhi share nahi karna chahiye, hum khud kabhi nahi maangte.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye achhi baat hai. Ab bataiye ki is ticket ka kya hoga aur mera paisa kitne din mein aayega?",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine aapka ticket number T-45892 generate kar diya hai. Aap isko note kar lijiye.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-45892, theek hai, maine likh liya hai. Ab aage kya process hoga?",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is ticket ke through hamari technical team aapke bank ke sath coordinate karegi ki payment kahan stuck hai.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna time lagega isme? Kya mujhe dobara call karna padega?",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ma'am, aapko dobara call karne ki zaroorat nahi padegi. Hum khud aapko update denge.",
+      "start": 157.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab tak update milega mujhe? Koi exact time bata sakti hain?",
+      "start": 163.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, hamari team isko priority pe dekh rahi hai. Main khud aapko callback karwa doongi.",
+      "start": 169.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab callback karenge? Main ghar pe hi rahungi aaj.",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapko aaj raat 8 baje callback kar dungi ma'am, status check karke.",
+      "start": 180.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, raat 8 baje aapka phone aana chahiye. Main wait karungi.",
+      "start": 185.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, main note kar liya hai. Aaj raat 8 baje aapko call aa jayega meri taraf se ya team se.",
+      "start": 191.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur woh study table lamp jo mujhe lena tha, uska kya? Kya mujhe dobara order karna padega ya wahi wala order resume ho jayega?",
+      "start": 198.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kyunki payment fail ho gaya tha, isliye woh wala order toh process nahi ho payega. Aapko jab refund mil jaye, ya toh aap tab naya order place kar sakti hain.",
+      "start": 205.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Uff, matlab dobara se sab search karo aur cart mein dalo. Chaliye koi baat nahi, bas mera paisa safe wapas aa jaye wahi badi baat hai.",
+      "start": 213.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Meera ji, ShopKart ka standard refund policy ke mutabiq, agar refund banta hai toh woh 5 se 7 working days mein aapke original payment source mein credit ho jata hai.",
+      "start": 221.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan 5-7 din toh lagte hi hain bank walo ko, main samajhti hoon. Bas aap log thoda dhyan rakhna iska.",
+      "start": 228.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main personal follow-up lungi is ticket T-45892 pe taaki aapko koi pareshani na ho.",
+      "start": 235.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahot shukriya beta, aapne acche se samjha diya. Mujhe thoda sukoon mil gaya hai.",
+      "start": 241.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai Meera ji. Mera kaam hi hai aapki help karna. Suniye, kya main aapki iske alawa aur kisi baat mein madad kar sakti hoon?",
+      "start": 248.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur koi help nahi chahiye. Bas mera paisa wapas dilwa dena aur raat ko 8 baje call kar dena.",
+      "start": 255.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul yaad rakhungi. ShopKart mein call karne ke liye dhanyawad, aapka din shubh rahe!",
+      "start": 261.0
+    }
+  ]
+}

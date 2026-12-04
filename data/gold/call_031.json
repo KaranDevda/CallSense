@@ -1,0 +1,30 @@
+{
+  "call_id": "call_031",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "64920",
+    "amount": 299,
+    "product": "cotton kurta",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R5",
+      "evidence_quote": "Aapko itni choti si 299 rupaye ki rashi ke liye itna drama karne ki zaroorat nahi hai, dimag mat kharab karo mera.",
+      "turn_index": 8
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R5"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

@@ -1,0 +1,31 @@
+{
+  "call_id": "call_021",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "13669",
+    "amount": 899,
+    "product": "bluetooth speaker",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R8",
+      "evidence_quote": "Theek hai sir, bye.",
+      "turn_index": 30
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "13669",
+        "topic": "refund_status"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

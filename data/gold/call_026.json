@@ -1,0 +1,39 @@
+{
+  "call_id": "call_026",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "41527",
+    "amount": 499,
+    "product": "wireless earbuds",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R5",
+      "evidence_quote": "Arre sir, dimag mat kharab kijiye apna aur mera bhi, itna chhota sa amount hai, baar baar kyun pareshan ho rahe hain?",
+      "turn_index": 6
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "41527",
+        "topic": "refund_status"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R5"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 13 far from target 49"
+  ]
+}

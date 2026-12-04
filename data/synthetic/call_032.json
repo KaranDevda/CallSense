@@ -1,0 +1,131 @@
+{
+  "call_id": "call_032",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Hello? Awaz aa rahi hai? Hello Riya ji, sunai de raha hai kya?",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, aapki awaz aa rahi hai thodi background mein shor hai par main sun pa rahi hoon. Bataiye?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Are woh road pe traffic bohot zyada hai na, isliye horn baj rahe hain. Mera na refund aana tha, wireless earbuds return kiye the main--",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, main aapka refund check kar leti hoon. Aap apna registered mobile number ya order ID bata sakte hain?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan order ID likhi hai mere paas, 2 7 1 8 0. Ye hai order ID.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, main 27180 order details check kar rahi hoon system mein.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji haan ji, jaldi se dekhiye na. 1,299 rupaye the total amount, woh abhi tak account mein nahi aaye.",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, 1299 rupaye ka amount tha wireless earbuds ke liye. Aapka return pickup successfully complete ho gaya tha 3 din pehle.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan pickup toh ho gaya tha bhai, par refund kab aayega? Wahi toh puch raha hoon main.",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar pa rahi hoon sir ki pehle se hi ek ticket open hai T-1031 aapke is order ke refund ke regarding.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha T-1031 ticket number hai? Mujhe kisi ne bataya nahi tha pehle, aap confirm kar rahe hain matlab theek hai.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, T-1031 hamare system mein registered hai. Main isko priority pe mark kar deti hoon aapke liye.",
+      "start": 140.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Priority pe toh theek hai, par ek din ke andar refund aa jayega na? Mujhe paise urgent chahiye.",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main aapko firmly promise karti hoon ki refund aapke account mein 1 din ke andar credit ho jayega.",
+      "start": 164.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek din mein pakka aa jayega na? Phir koi problem toh nahi hogi na Riya ji?",
+      "start": 176.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, bilkul 1 din mein refund process ho jayega.",
+      "start": 188.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai. Waise agar nahi aaya toh main kis se baat karunga? Mujhe supervisor se baat karni hai, connect kara do.",
+      "start": 199.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar aap chahte hain toh main aapki call mere supervisor ke sath transfer kar sakti hoon sir.",
+      "start": 211.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi nahi, agar 1 din mein aa raha hai toh theek hai, abhi rehne dijiye supervisor ko. Phir kabhi call kar lenge agar nahi aaya toh.",
+      "start": 223.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, jaise aapko theek lage. Main ye note update kar rahi hoon T-1031 ticket par.",
+      "start": 235.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, shukriya. Aur kuch toh nahi puchna mujhe.",
+      "start": 247.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki kuch aur sahayta kar sakti hoon aaj?",
+      "start": 259.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas ho gaya, thank you ji.",
+      "start": 270.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyavad, aapka din shubh ho!",
+      "start": 281.0
+    }
+  ]
+}

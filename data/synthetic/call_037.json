@@ -1,0 +1,101 @@
+{
+  "call_id": "call_037",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji hello, Riya. Main Rohan Gupta bol raha hoon. Mera order 86460 hai, ek mixer grinder ke liye tha 899 rupaye ka, uska refund abhi tak nahi aaya hai.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Rohan ji, main samajh sakti hoon aap pareshan hain. Main check kar leti hoon. Ek minute dijiye mujhe.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thoda jaldi kijiye please, office ke liye nikalna hai mujhe, meeting hai meri 10 baje.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main fast check kar rahi hoon. Aapka registered phone number confirm kar sakte hain kya verification ke liye?",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Number 9876543210 hai.",
+      "start": 34.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Rohan ji, details match ho gayi hain. Main system mein dekh rahi hoon ki aapka mixer grinder pick up ho gaya tha warehouse pe.",
+      "start": 39.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan pickup toh paanch din pehle ho gaya tha bhai, par mere account mein paise nahi aaye abhi tak.",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar pa rahi hoon ki iska pehle se ek open ticket bhi hai, T-1036 number se.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan T-1036, kal hi mujhe SMS aaya tha ki do din mein refund ho jayega, aaj teesra din hai.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh sakti hoon ki refund processinitiated hai, bank ki taraf se thoda time lagta hai, 5-7 working days ka policy hota hai hamara.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin mujhe urgent chahiye na, itni badi e-commerce company ho aap log aur chote se amount ke liye itna delay.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka frustration samajh sakti hoon Rohan ji. Aapka ye ticket T-1036 priority par mark kar deti hoon main abhi.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab tak aa jayega fir? Kuch exact bataiye na please.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji standard timeline ke hisaab se yeh 5 to 7 working days mein aapke original payment source mein credit ho jayega.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar nahi aaya toh main dobara call karunga. Abhi mujhe nikalna padega.",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main bilkul samajhti hoon sir. Aapka ticket T-1036 updated rahega. Kya main aapki koi aur sahayata kar sakti hoon aaj?",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha, thank you.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad Rohan ji, aapka din shubh ho!",
+      "start": 131.0
+    }
+  ]
+}

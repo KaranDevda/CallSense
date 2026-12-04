@@ -1,0 +1,91 @@
+{
+  "call_id": "call_030",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Amit. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Amit, I am calling from my shop. I ordered a bluetooth speaker order id 81349 for 899 rupaye, and it has arrived completely damaged.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry to hear that your bluetooth speaker arrived damaged. Let me check the details for order 81349 right away.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please check fast, I run a small shop and customers are waiting for stock, this kind of service is very frustrating.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration ma'am. To verify your account quickly, can you please confirm your registered mobile number?",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it is 9821054321.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for confirming, Neha ji. I can see your order 81349 for the bluetooth speaker priced at 899 rupaye right here in our system.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Good. Now tell me what you are going to do about it. Can I get a replacement immediately?",
+      "start": 49.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Since it is damaged upon delivery, I can raise a return request and process a full refund for you.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "How long will this refund take? My money is stuck now.",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am raising a complaint under ticket number T-48210. For the refund, I am firmly promising that the amount of 899 rupaye will be credited back to your original payment method in just 2 working days.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Only 2 days? That is surprisingly fast, but okay, I hope it actually happens.",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, our team will expedite this specific request given that you are a business customer.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, thank you for sorting this out quickly.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today, Neha ji?",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all for now. Thank you.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a wonderful day and best of luck with your shop!",
+      "start": 114.0
+    }
+  ]
+}

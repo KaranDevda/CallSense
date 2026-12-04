@@ -1,0 +1,176 @@
+{
+  "call_id": "call_010",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support me aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta namaste. Mera naam Sanjay Verma hai. Main thoda pareshan hu kyunki maine ek order kiya tha aur mujhe samajh nahi aa raha ki wo cancel kaise hoga.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Verma ji, bilkul pareshan mat hoiye. Main abhi aapka order check kar leti hu. Kya aap mujhe apna order ID bata sakte hain please?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, order ID hai 8 1 8 6 4.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, main system me 81864 check kar rahi hu. Ek minute dijiye mujhe.",
+      "start": 37.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai aaram se dekhiye. Jaldi nahi hai koi.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for waiting sir. Maine order ID 81864 open kar liya hai. Yeh ek mixer grinder hai jiska total amount 299 rupaye hai.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi hai beta. Asal me baat yeh hai ki maine galti se order de diya aur mujhe dusra model chahiye tha.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hu sir. Aapko yeh mixer grinder cancel karwana hai, sahi hai na?",
+      "start": 73.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ji haan beta, mujhe ise cancel karke paisa wapas chahiye.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main abhi aapke is order ko cancel kar deti hu. Kyunki yeh order abhi tak dispatch nahi hua hai, isliye cancellation bilkul aasan hai.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut acchi baat hai beta. Phir toh koi dikkat nahi honi chahiye.",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul nahi. Main yaha se cancellation request daal rahi hu. Ek chota sa confirmation dena hoga sir.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan boliye beta, kya confirmation chahiye?",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bas yahi ki aap is order ko cancel karna chahte hain aur koi dusra item baad me order karenge?",
+      "start": 127.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi karna hai mujhe. Pehle wala cancel ho jaye bas.",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. Maine aapka order number 81864 successfully cancel kar diya hai system me.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre wah, itni jaldi ho gaya? Bahut dhanyawad beta.",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai sir. Ab mai aapko refund ke baare me bata deti hu.",
+      "start": 161.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, wo 299 rupaye kab tak aayenge mere account me?",
+      "start": 169.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir hamari policy ke mutabik, refund 5 se 7 working days me aapke original payment source par credit ho jayega.",
+      "start": 178.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, 5 se 7 din matlab ek hafte ke aas paas.",
+      "start": 187.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, exactly. Bank holidays ko chhod kar 5 se 7 working days lagte hain.",
+      "start": 195.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai mujhe koi jaldi nahi hai, bas paisa safe aana chahiye.",
+      "start": 204.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul safe aayega sir, aap befikar rahiye.",
+      "start": 211.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Accha beta, kya mujhe is cancellation ka koi message ya ticket number milega phone par?",
+      "start": 220.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main aapko ek service request ticket number de deti hu taaki aapke paas record rahe.",
+      "start": 229.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wo de dijiye, accha rehta hai.",
+      "start": 236.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-98765. Main repeat kar deti hu, T-98765.",
+      "start": 245.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine note kar liya beta, T-98765.",
+      "start": 253.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut badiya sir. Kya aapko iske alawa ShopKart par kisi aur cheez me sahayata chahiye?",
+      "start": 261.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur koi kaam nahi hai. Mera kaam ho gaya.",
+      "start": 268.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. ShopKart me call karne ke liye dhanyawad. Aapka din shubh ho!",
+      "start": 276.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shukriya beta, namaste.",
+      "start": 282.0
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "call_id": "call_028",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Pooja hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello mam, mera name Rahul Khanna hai. Maine na first time online shopping try kiya aapke app pe aur mera paisa kat gaya lekin order nahi dikh raha hai.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Rahul ji, main samajh sakti hoon ki yeh thoda pareshani wala ho sakta hai. Don't worry, main check kar leti hoon. Kya aap mujhe apna registered mobile number ya order ID bata sakte hain?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mobile number hai 9 8 7 6 5 4 3 2 1 0. Order ID toh mam mujhe nahi pata kyunki app hang ho gaya tha payment ke time pe.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Rahul ji, main aapka number system mein enter kar rahi hoon. Ek minute dijiye, main details fetch karti hoon.",
+      "start": 45.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi kijiye please. Mera 299 rupaye kaat gaya hai bluetooth speaker ke liye, aur mujhe kuch samajh nahi aa raha hai ki app mein kahan jaana hai.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maine aapka account locate kar liya hai. Aapne 299 rupaye ka bluetooth speaker order karne ka koshish kiya tha. Main dekh paa rahi hoon ki payment gateway par transaction pending dikha raha hai.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pending kyon dikha raha hai? Mere bank account se message aa gaya hai ki paisa debit ho gaya hai. Kya mera paisa doob gaya?",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi Rahul ji, bilkul nahi. Kabhi-kabhi bank aur hamare server ke beech sync hone mein thoda time lag jata hai. Isliye yeh issue aata hai.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin main first time use kar raha hoon na, toh mujhe darr lag raha hai. Aapka app bhi thoda confusing hai, kahan se check karte hain kuch samajh nahi aata.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajhti hoon Rahul ji, aapke liye naya hoga toh thoda difficult lag sakta hai. Agli baar se aap app ke 'My Orders' section mein jaakar sab dekh sakenge.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Abhi iska kya hoga? Mera order confirm hoga ya mujhe refund milega? Please bataiye na.",
+      "start": 132.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, agar payment successfully hamare tak pahunch gayi, toh order khud hi 24 ghante mein confirm ho jayega. Agar transaction fail ho gaya, toh paisa automatically aapke bank account mein credit ho jata hai.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna din lagega isme? Mujhe bluetooth speaker jaldi chahiye tha gift ke liye.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aam taur par agar refund hota hai toh bank ke rules ke mutabiq 5-7 working days lagte hain, lekin agar payment clear ho gayi toh order kal tak dispatch ho jayega.",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh main kya karoon abhi? Kuchh karna padega mujhe ya wait karoon?",
+      "start": 183.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko kuch nahi karna hai Rahul ji. Main yahan se ek ticket generate kar deti hoon taaki hamari technical team isko manually check kar le.",
+      "start": 195.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ticket bana dijiye. Aur mujhe ek call ya message aa jayega na ki kya status hai?",
+      "start": 207.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, bilkul. Aapka ticket number hai T-52728. Main is par note daal deti hoon ki aapko update diya jaye.",
+      "start": 219.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Pooja ji, thank you. Aapne ache se samjha diya kyunki main thoda ghabra gaya tha.",
+      "start": 231.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi Rahul ji, yeh hamari duty hai. Aapki suraksha aur suvidha hamare liye sabse pehle hai. Main aapko kal shaam 6 baje callback karungi yeh confirm karne ke liye ki payment update hui ya nahi.",
+      "start": 243.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, kal shaam 6 baje call kar lijiye ga. Main wait karunga.",
+      "start": 256.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut-bahut shukriya Rahul ji ShopKart par call karne ke liye. Kya main aapki kuch aur sahayta kar sakti hoon?",
+      "start": 268.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi mam, filhal aur kuch nahi chahiye. Thank you.",
+      "start": 280.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, aapka din shubh ho. Namaskar.",
+      "start": 290.0
+    }
+  ]
+}

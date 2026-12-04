@@ -1,0 +1,24 @@
+{
+  "call_id": "call_008",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "30435",
+    "amount": 1299,
+    "product": "running shoes",
+    "callback_time": "parso subah 10 baje",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "parso subah 10 baje"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

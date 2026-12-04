@@ -1,0 +1,81 @@
+{
+  "call_id": "call_029",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart support. Mera naam Riya hai, main aapki kya help kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, main Sneha Iyer bol rahi hoon. Maine ek order place kiya tha aur mujhe usko cancel karna hai urgent basis pe.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sneha ji, main bilkul samajh sakti hoon. Aapka order cancel kar dete hain. Kya aap mujhe apna registered phone number ya order ID bata sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 4 3 9 9 5 aur product hai ek steel water bottle, price 3 9 9 9 rupaye hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Sneha ji. Ek minute dijiye, main system mein check kar leti hoon order 43995 details.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please jaldi karo yaar, mujhe thoda anxiety ho raha hai kyunki ye amount thoda bada hai mere liye aur galti se dusra variant select ho gaya.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry Sneha ji, main dekh pa rahi hoon order 43995 steel water bottle worth 3,999 rupaye. Ye abhi packing stage pe nahi gaya hai, toh cancellation possible hai.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh thank god! Haan please isko cancel kar do aur mera refund initiate kar do.",
+      "start": 59.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main order cancel kar rahi hoon. Aapka refund standard ShopKart policy ke mutabiq 5 se 7 working days mein aapke original payment method mein credit ho jayega.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, thanks a lot Riya. Koi ticket number milega mujhe confirmation ke liye?",
+      "start": 76.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, bilkul. Aapka complaint aur cancellation ticket number hai T-8842.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Awesome. T-8842 note kar liya maine. Bas itna hi kaam tha.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Great! Kya main aapki kisi aur cheez mein help kar sakti hoon aaj?",
+      "start": 99.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur kuch nahi chahiye. Thank you so much, bye!",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a wonderful day ahead!",
+      "start": 111.0
+    }
+  ]
+}

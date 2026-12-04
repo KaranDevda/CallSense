@@ -1,0 +1,48 @@
+{
+  "call_id": "call_018",
+  "intent": "damaged_product",
+  "secondary_intent": "refund_status",
+  "entities": {
+    "order_id": "66860",
+    "amount": 299,
+    "product": "mixer grinder",
+    "callback_time": "परसों सुबह 10 बजे",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "66860",
+        "topic": "damaged_product"
+      }
+    },
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "66860",
+        "topic": "refund_status"
+      }
+    },
+    {
+      "tool": "draft_email",
+      "key_args": {
+        "order_id": "66860",
+        "topic": "replacement"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "परसों सुबह 10 बजे"
+      }
+    }
+  ],
+  "tricky": "two_intents",
+  "verified": false,
+  "warnings": [
+    "turn count 15 far from target 60",
+    "callback_time phrase not found verbatim"
+  ]
+}

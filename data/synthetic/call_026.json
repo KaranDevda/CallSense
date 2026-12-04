@@ -1,0 +1,71 @@
+{
+  "call_id": "call_026",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste beti. Woh mera ek order tha, wireless earbuds ka. Usska refund nahi aaya abhi tak, isiliye thoda pareshan hoon main.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, zaroor check kar lete hain. Aap apna order ID ya registered phone number bata sakte hain kya?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 4 1 5 2 7, aur amount tha 499 rupaye. Pura paisa kat gaya tha.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, main system mein check kar rahi hoon aapka order number 41527.",
+      "start": 34.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, aaram se dekhiye beta. Main retired schoolteacher hoon, thoda dheere hi samajh aata hai mujhe.",
+      "start": 43.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arre sir, dimag mat kharab kijiye apna aur mera bhi, itna chhota sa amount hai, baar baar kyun pareshan ho rahe hain?",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap... aapne kya kaha beta? Main toh bas apna haq puch raha tha, itni badtameezi se kyun baat kar rahi hain?",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Dekhiye sir, jo bol diya so bol diya. Aapka refund process ho jayega 5 se 7 working days mein. Aur kuch?",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, ab aapse kuch nahi sunna mujhe. Yeh bahut galat baat hai.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai phir, kya main jaan sakti hoon ki aapki koi aur sahayata ki ja sakti hai?",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, bas ho gaya.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya ShopKart mein call karne ke liye, aapka din shubh rahe.",
+      "start": 104.0
+    }
+  ]
+}
