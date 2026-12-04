@@ -8,7 +8,7 @@ dev: migrate
 test:
 	cd backend && uv run pytest -q
 lint:
-	cd backend && uv run ruff check . && uv run ruff format --check .
+	cd backend && uv run ruff check . ../eval && uv run ruff format --check . ../eval
 
 # Phase 1 (data)
 specs:
@@ -53,6 +53,16 @@ pending:
 	cd backend && uv run python -m app.graph.cli pending
 approve:        # make approve RUN=<id> ACTION=0|all  (add REJECT=1 to reject)
 	cd backend && uv run python -m app.graph.cli approve $(RUN) $(ACTION) $(if $(REJECT),--reject,)
+
+# Phase 6 (evaluation). Dev split by default; test split needs FINAL=1. All need CONFIG=e2_multi_agent_haiku_mix
+eval:           # make eval CONFIG=e0_single_prompt   (add FINAL=1 for the frozen test set; costs API money)
+	cd backend && uv run python ../eval/run_eval.py ../eval/configs/$(CONFIG).yaml --yes $(if $(FINAL),--split test --final,)
+compare:        # make compare RUNS="e0_single_prompt_test e2_multi_agent_haiku_mix_test"
+	cd backend && uv run python ../eval/compare_runs.py --by-language $(RUNS)
+judge-sheet:    # make judge-sheet RUN=e2_multi_agent_haiku_mix_test  -> grade 30 summaries by hand
+	cd backend && uv run python ../eval/judge.py sheet $(RUN)
+judge-agree:
+	cd backend && uv run python ../eval/judge.py agree $(RUN)
 
 # UI
 web:

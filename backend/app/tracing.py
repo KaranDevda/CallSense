@@ -34,7 +34,13 @@ def _finish(trace_id: int, status: str, t0: float, usage: list[dict], meta: dict
                 sum(u["tokens_out"] for u in usage),
                 sum(u["cost_inr"] for u in usage),
                 len(usage),
-                Jsonb(meta.get("detail") or {}),
+                Jsonb(
+                    {
+                        **(meta.get("detail") or {}),
+                        "llm_latency_s": round(sum(u["latency_s"] for u in usage), 3),
+                        "retries": sum(max(u["attempts"] - 1, 0) for u in usage),
+                    }
+                ),
                 trace_id,
             ),
         )

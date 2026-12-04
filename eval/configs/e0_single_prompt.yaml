@@ -1,0 +1,5 @@
+name: e0_single_prompt
+description: One Sonnet call does everything (baseline the multi-agent system must beat)
+kind: single_prompt
+models: {single: sonnet}
+verify_evidence: true

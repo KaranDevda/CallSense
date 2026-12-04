@@ -1,0 +1,6 @@
+name: e2_multi_agent_haiku_mix
+description: Production mix - Haiku for triage and summary, Sonnet for extractor/compliance/planner
+kind: multi_agent
+models: {triage: haiku, extractor: sonnet, compliance: sonnet, summary: haiku, planner: sonnet}
+verify_evidence: true
+include_examples: true

@@ -44,14 +44,17 @@ def build_message(state: CallState, ctx: dict, today: str) -> str:
     )
 
 
-def run_planner(state: CallState, ctx: dict, *, client=None, cache_dir=None) -> AgentRun:
+def run_planner(
+    state: CallState, ctx: dict, *, client=None, cache_dir=None, model: str | None = None
+) -> AgentRun:
+    model = model or settings.model_sonnet
     today = datetime.now(IST).date().isoformat()
     out = call_llm(
-        settings.model_sonnet,
+        model,
         p_planner.SYSTEM,
         [{"role": "user", "content": build_message(state, ctx, today)}],
         PlannerOutput,
         client=client,
         cache_dir=cache_dir,
     )
-    return AgentRun("planner", out, p_planner.PROMPT_VERSION, settings.model_sonnet)
+    return AgentRun("planner", out, p_planner.PROMPT_VERSION, model)

@@ -1,0 +1,6 @@
+name: e5_haiku_compliance
+description: E2 with Haiku for compliance too
+kind: multi_agent
+models: {triage: haiku, extractor: sonnet, compliance: haiku, summary: haiku, planner: sonnet}
+verify_evidence: true
+include_examples: true
