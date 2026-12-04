@@ -1,8 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
-import { Check, CircleSlash, Cpu, Database, FileText, GitBranch, Hand, Loader2, Scale, Search, ShieldCheck, Wrench, type LucideIcon } from "lucide-react";
-import { STEPS, type StepKey } from "@/lib/demo";
-import type { StepState } from "@/lib/store";
+import { AlertTriangle, Check, CircleSlash, Cpu, Database, FileText, GitBranch, Hand, Loader2, Scale, Search, ShieldCheck, Wrench, type LucideIcon } from "lucide-react";
+import { STEPS, type StepKey, type StepState } from "@/lib/steps";
 
 const ICON: Record<StepKey, LucideIcon> = {
   ingest: FileText, triage: GitBranch, extractor: Search, compliance: Scale, summary: Cpu,
@@ -16,18 +15,19 @@ function Node({ k, state }: { k: StepKey; state: StepState }) {
     state === "running" ? "border-brand bg-brand-soft ring-run" :
     state === "done" ? "border-green-300 bg-surface" :
     state === "paused" ? "border-amber-400 bg-amber-50 ring-wait" :
+    state === "failed" ? "border-red-300 bg-crit-soft/50" :
     state === "skipped" ? "border-line bg-surface2 opacity-50" : "border-line bg-surface";
   const badge =
-    state === "running" ? "bg-brand text-white" : state === "done" ? "bg-green-600 text-white" : state === "paused" ? "bg-amber-500 text-white" : "bg-slate-100 text-mute";
+    state === "running" ? "bg-brand text-white" : state === "done" ? "bg-green-600 text-white" : state === "paused" ? "bg-amber-500 text-white" : state === "failed" ? "bg-crit text-white" : "bg-slate-100 text-mute";
   return (
     <motion.div animate={{ scale: state === "running" || state === "paused" ? 1.04 : 1 }} className={`w-[112px] rounded-xl border px-2.5 py-2 shadow-sm transition-colors ${tone}`}>
       <div className="flex items-center gap-2">
         <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-md ${badge}`}>
-          {state === "running" ? <Loader2 size={13} className="animate-spin" /> : state === "done" ? <Check size={13} strokeWidth={3} /> : state === "skipped" ? <CircleSlash size={12} /> : <Icon size={13} />}
+          {state === "running" ? <Loader2 size={13} className="animate-spin" /> : state === "done" ? <Check size={13} strokeWidth={3} /> : state === "skipped" ? <CircleSlash size={12} /> : state === "failed" ? <AlertTriangle size={12} /> : <Icon size={13} />}
         </span>
         <span className="text-[12.5px] font-semibold leading-tight text-fg">{s.label}</span>
       </div>
-      <div className="mt-1 truncate text-[10.5px] text-mute">{state === "paused" ? "waiting for reviewer" : state === "skipped" ? "skipped by triage" : s.sub}</div>
+      <div className="mt-1 truncate text-[10.5px] text-mute">{state === "paused" ? "waiting for reviewer" : state === "skipped" ? "not run" : state === "failed" ? "failed - see below" : s.sub}</div>
     </motion.div>
   );
 }

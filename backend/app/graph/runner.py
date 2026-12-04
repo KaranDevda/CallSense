@@ -1,13 +1,18 @@
 """Start / resume / inspect runs. The Postgres checkpointer is what lets a paused run survive a restart:
 all state lives in the DB, so any new process can resume a run by its run_id (= LangGraph thread_id)."""
 
+import inspect
 import uuid
 from collections.abc import Iterator
 from contextlib import contextmanager
 
+import psycopg
 from langgraph.checkpoint.postgres import PostgresSaver
+from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
 from langgraph.types import Command
+from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
+from pydantic import BaseModel
 
 from app.config import settings
 from app.db import connect
@@ -16,9 +21,27 @@ from app.graph.nodes import normalise_decisions
 from app.schemas.state import CallState
 
 
+def _state_types() -> list[tuple[str, str]]:
+    """Every Pydantic class in app.schemas: the only types a checkpoint may rebuild (explicit allowlist,
+    so a tampered checkpoint cannot make LangGraph import arbitrary classes)."""
+    from app.schemas import actions, agents, analysis, scenario, state, transcript
+
+    return [
+        (m.__name__, name)
+        for m in (actions, agents, analysis, scenario, state, transcript)
+        for name, obj in vars(m).items()
+        if inspect.isclass(obj) and issubclass(obj, BaseModel) and obj.__module__ == m.__name__
+    ]
+
+
 @contextmanager
 def graph_app() -> Iterator:
-    with PostgresSaver.from_conn_string(settings.database_url) as cp:
+    serde = JsonPlusSerializer(allowed_msgpack_modules=_state_types())
+    # same connection settings PostgresSaver.from_conn_string uses, plus our serializer
+    with psycopg.connect(
+        settings.database_url, autocommit=True, prepare_threshold=0, row_factory=dict_row
+    ) as conn:
+        cp = PostgresSaver(conn, serde=serde)
         cp.setup()
         yield build_graph(cp)
 
