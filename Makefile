@@ -46,6 +46,14 @@ agent:          # make agent A=compliance CALL=call_017
 injection:      # live check (needs API key): injected text must not change compliance output
 	cd backend && uv run python -m app.agents.cli injection
 
+# Phases 4-5 (graph)
+run:            # make run CALL=call_017
+	cd backend && uv run python -m app.graph.cli run $(CALL)
+pending:
+	cd backend && uv run python -m app.graph.cli pending
+approve:        # make approve RUN=<id> ACTION=0|all  (add REJECT=1 to reject)
+	cd backend && uv run python -m app.graph.cli approve $(RUN) $(ACTION) $(if $(REJECT),--reject,)
+
 # UI
 web:
 	cd frontend && npm run dev

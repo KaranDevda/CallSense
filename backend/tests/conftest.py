@@ -31,7 +31,7 @@ def db(db_ready):
 
     with connect() as conn:
         conn.execute(
-            "TRUNCATE approvals, tasks, callbacks, email_drafts, review_flags, tool_calls, tickets, "
+            "TRUNCATE runs, traces, approvals, tasks, callbacks, email_drafts, review_flags, tool_calls, tickets, "
             "orders, customers, calls RESTART IDENTITY CASCADE"
         )
         conn.execute("INSERT INTO customers VALUES ('C1','Test User','XXXXXX1234')")

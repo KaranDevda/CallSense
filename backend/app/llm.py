@@ -6,6 +6,9 @@ import json
 import logging
 import re
 import time
+from collections.abc import Iterator
+from contextlib import contextmanager
+from contextvars import ContextVar
 from pathlib import Path
 from typing import Any
 
@@ -21,6 +24,27 @@ PRICES_USD_PER_MTOK: dict[str, tuple[float, float]] = {
     "claude-haiku-5-5": (1.0, 5.0),
 }
 USD_TO_INR = 85.0  # rough; adjust
+
+# Per-call usage collector. A node does `with track() as usage:` and every call_llm inside appends
+# one dict (tokens, cost, latency, cached). Cached replays report the ORIGINAL call's usage so
+# re-scoring an eval run from cache still shows its true cost and latency.
+_usage_sink: ContextVar[list | None] = ContextVar("llm_usage_sink", default=None)
+
+
+@contextmanager
+def track() -> Iterator[list[dict]]:
+    sink: list[dict] = []
+    token = _usage_sink.set(sink)
+    try:
+        yield sink
+    finally:
+        _usage_sink.reset(token)
+
+
+def _record(usage: dict) -> None:
+    sink = _usage_sink.get()
+    if sink is not None:
+        sink.append(usage)
 
 
 def cost_inr(model: str, tokens_in: int, tokens_out: int) -> float:
@@ -72,7 +96,22 @@ def call_llm[T: BaseModel](
     f = cache_path / f"{cache_key(model, system, messages, schema)}.json"
     if f.exists():
         log.info("llm cache hit model=%s", model)
-        return schema.model_validate_json(f.read_text())
+        raw = json.loads(f.read_text())
+        if "__result__" in raw:  # new format: result + original usage
+            _record({**raw["__usage__"], "cached": True})
+            return schema.model_validate(raw["__result__"])
+        _record(  # old cache file: no usage was stored
+            {
+                "model": model,
+                "tokens_in": 0,
+                "tokens_out": 0,
+                "cost_inr": 0.0,
+                "latency_s": 0.0,
+                "attempts": 0,
+                "cached": True,
+            }
+        )
+        return schema.model_validate(raw)
 
     client = client or _default_client()
     convo = list(messages)
@@ -108,5 +147,14 @@ def call_llm[T: BaseModel](
         latency,
         attempt + 1,
     )
-    f.write_text(result.model_dump_json())
+    usage = {
+        "model": model,
+        "tokens_in": tokens_in,
+        "tokens_out": tokens_out,
+        "cost_inr": cost_inr(model, tokens_in, tokens_out),
+        "latency_s": latency,
+        "attempts": attempt + 1,
+    }
+    f.write_text(json.dumps({"__result__": result.model_dump(mode="json"), "__usage__": usage}))
+    _record({**usage, "cached": False})
     return result
