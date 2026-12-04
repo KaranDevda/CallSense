@@ -5,9 +5,11 @@ from psycopg.types.json import Jsonb
 
 from app.agents.base import prepare_transcript
 from app.agents.cli import INJECTION_DIR
-from app.datagen.util import SCENARIOS, SYNTHETIC, read_json
+from app.datagen.util import DATA, SCENARIOS, SYNTHETIC, read_json
 from app.db import connect
 from app.schemas.transcript import Transcript
+
+SAMPLES = DATA / "samples"  # hand-written synthetic calls for the demo UI
 
 
 def load_raw(call_id: str) -> Transcript:
@@ -15,7 +17,7 @@ def load_raw(call_id: str) -> Transcript:
         row = conn.execute("SELECT transcript FROM calls WHERE call_id=%s", (call_id,)).fetchone()
     if row and row[0].get("turns"):
         return Transcript.model_validate(row[0])
-    for d in (SYNTHETIC, INJECTION_DIR):
+    for d in (SYNTHETIC, SAMPLES, INJECTION_DIR):
         p = d / f"{call_id}.json"
         if p.exists():
             return Transcript.model_validate(read_json(p))
@@ -27,6 +29,9 @@ def customer_for(call_id: str) -> str | None:
         row = conn.execute("SELECT customer_id FROM calls WHERE call_id=%s", (call_id,)).fetchone()
     if row and row[0]:
         return row[0]
+    sample = SAMPLES / f"{call_id}.json"
+    if sample.exists():
+        return read_json(sample).get("customer_id")
     spec = SCENARIOS / f"{call_id}.yaml"
     if spec.exists():
         return yaml.safe_load(spec.read_text())["customer"]["customer_id"]
@@ -49,3 +54,8 @@ def ingest(call_id: str, customer_id: str | None) -> tuple[Transcript, str | Non
     cust = customer_id or customer_for(call_id)
     store_call(raw, cust)
     return prepare_transcript(raw), cust
+
+
+def view(call_id: str) -> tuple[Transcript, str | None]:
+    """Read-only version of ingest (no DB write): the masked transcript the agents see + its customer."""
+    return prepare_transcript(load_raw(call_id)), customer_for(call_id)

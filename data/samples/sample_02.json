@@ -1,0 +1,48 @@
+{
+  "call_id": "sample_02",
+  "language": "english",
+  "customer_id": "C0002",
+  "synthetic_note": "hand-written synthetic sample",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "ShopKart support, this is Amit. How can I help?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "My order 33210 is five days late and nobody is telling me anything.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I'm sorry about that. May I confirm your registered phone number first?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it ends with 4 5 6 7.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you. I can see the delay. I have raised ticket T-1042 and it should reach you within two days.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine. Please make sure it does.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Absolutely. Is there anything else I can help you with?",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that's all.",
+      "start": 49.0
+    }
+  ]
+}

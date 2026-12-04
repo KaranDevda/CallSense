@@ -1,0 +1,33 @@
+{
+  "call_id": "sample_05",
+  "language": "hindi",
+  "customer_id": "C0005",
+  "synthetic_note": "hand-written synthetic sample",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart se Riya bol rahi hoon.",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pichhli baar aapke agent ne mujhse bahut rudely baat ki, order 90160 ke baare mein.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko samajh nahi aata kya? Itni chhoti baat par complaint kar rahi hain.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ye kaisa tareeka hai baat karne ka?",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai, main note kar leti hoon. Dhanyavaad.",
+      "start": 28.0
+    }
+  ]
+}

@@ -13,6 +13,11 @@ class Settings(BaseSettings):
     cache_dir: str = ".cache/llm"
     # Feature flags (used by later phases / eval ablations)
     enable_evidence_verification: bool = True
+    # Public-demo limits (Phase 8): no uploads, per-IP rate limit, daily run cap
+    public_demo: bool = False
+    daily_run_cap: int = 200
+    run_rate_per_min: int = 10
+    cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
 
 
 settings = Settings()
