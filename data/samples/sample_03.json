@@ -1,0 +1,38 @@
+{
+  "call_id": "sample_03",
+  "language": "hinglish",
+  "customer_id": "C0003",
+  "synthetic_note": "hand-written synthetic sample",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart support, Pooja here.",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera phone cover toot kar aaya hai, order 61877. Bahut kharab quality hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maaf kijiye sir. Main aapko replacement bhej deti hoon.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, lekin mujhe supervisor se baat karni hai.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, main hi sab dekh lungi. Aaj raat 8 baje aapko call karungi.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, thik hai.",
+      "start": 35.0
+    }
+  ]
+}

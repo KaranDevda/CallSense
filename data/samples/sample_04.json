@@ -1,0 +1,23 @@
+{
+  "call_id": "sample_04",
+  "language": "english",
+  "customer_id": "C0004",
+  "synthetic_note": "hand-written synthetic sample",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "ShopKart support, Sameer speaking.",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, sorry, I think I dialled the wrong number. I wanted a dentist.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No problem. Have a nice day.",
+      "start": 14.0
+    }
+  ]
+}

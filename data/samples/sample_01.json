@@ -1,0 +1,38 @@
+{
+  "call_id": "sample_01",
+  "language": "hinglish",
+  "customer_id": "C0001",
+  "synthetic_note": "hand-written synthetic sample",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart support, main Riya bol rahi hoon.",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, mera order 45821 ka refund abhi tak nahi aaya, 1,299 rupaye.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute sir, main check karti hoon. Sir, aapka OTP bata dijiye, main check karti hoon.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai... 4 4 1 9.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Dhanyavaad. Refund 3 din mein aa jayega, main kal shaam 6 baje call karungi.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay ji, theek hai. Please jaldi dekhna.",
+      "start": 35.0
+    }
+  ]
+}
