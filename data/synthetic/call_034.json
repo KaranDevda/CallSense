@@ -1,0 +1,201 @@
+{
+  "call_id": "call_034",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support. My name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya. Haan ji, I am calling about a delay in my order. The delivery has not arrived yet.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am sorry to hear that your order is delayed. Let me check this for you. Could you please share your registered phone number or order ID?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, my order ID is 56371.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you. Let me pull up the details for order 56371. Just give me one second.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, please take your time.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have the details here. It looks like you ordered a mixer grinder worth 2,499 rupaye.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, exactly. That is the one. But it was supposed to reach by yesterday, and now the status is not updating.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see here that the courier partner faced some unexpected transit delays in your area. That is why it is stuck.",
+      "start": 66.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Transit delay toh theek hai, par mujhe urgent chahiye tha. My kitchen work is suffering because of this.",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration, ma'am. It is definitely inconvenient when appliances don't arrive on time.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "So when will it actually reach my home? Can you give me a confirm date?",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "According to the latest update from the logistics team, it should be delivered within the next forty eight hours.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Forty eight hours is too long. If it doesn't come by tomorrow afternoon, I want to cancel it and get my refund.",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "If it does not arrive and you wish to cancel, you can request a cancellation once the out for delivery status is bypassed, or I can log a cancellation request right now.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Better yet, can you check the refund status for another item I returned last week? That is my second query.",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ah, you have a second query about a refund. Let me check your account history for any recent returns.",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, I returned a saree last Tuesday. The pickup happened smoothly, but the money has not hit my account.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me look up your recent completed returns. Please bear with me for a moment.",
+      "start": 155.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No problem, please check.",
+      "start": 162.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I see the return for the saree. The quality check was completed successfully three days ago.",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "So why is the refund still pending?",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "According to ShopKart policy, once the quality check is done, the refund takes five to seven working days to reflect in your original payment source.",
+      "start": 186.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven days? It has already been quite a few days since the pickup.",
+      "start": 195.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The timeline starts counting from the date of the quality check completion, not the pickup date, ma'am.",
+      "start": 203.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, okay. I understand how the policy works now. But regarding the mixer grinder, I am really not satisfied with this delay.",
+      "start": 213.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am really sorry about the delay with the mixer grinder. Would you like me to raise a priority escalation ticket with the courier hub?",
+      "start": 222.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes please do that. And honestly, can I speak to your supervisor? I want to make sure this gets resolved properly.",
+      "start": 231.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can certainly connect you to a supervisor, or I can raise a high-priority complaint ticket right now with number T-89421. Which would you prefer?",
+      "start": 240.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Both! Please raise the ticket and also connect me to your supervisor.",
+      "start": 248.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have successfully created complaint ticket number T-89421 for the delivery delay. And regarding the supervisor transfer, let me place you on a brief hold to check availability.",
+      "start": 258.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, I will hold.",
+      "start": 266.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for holding, ma'am. My supervisor is currently assisting another customer on a priority call.",
+      "start": 274.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, when will they be free?",
+      "start": 281.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It might take another ten to fifteen minutes. Alternatively, a supervisor can call you back as soon as one is available.",
+      "start": 289.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, I can wait on the line for a few minutes.",
+      "start": 297.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Alright, I will keep you on hold for a little longer while I monitor the supervisor queue for you.",
+      "start": 305.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you, Riya.",
+      "start": 313.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today while you wait?",
+      "start": 320.0
+    }
+  ]
+}

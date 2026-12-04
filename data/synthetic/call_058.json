@@ -1,0 +1,81 @@
+{
+  "call_id": "call_058",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Riya hai, mai aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello maam. Haan ji, maine ek backpack order kiya tha order ID 18094, par maine return kar diya tha kyunki zipper kharab tha usme. Uka refund abhi tak nahi aaya, thoda anxious ho rahi hu main.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, bilkul pareshan mat hoiye. Mai aapka order detail check kar leti hu. Ek minute dijiye mujhe.",
+      "start": 22.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai maam, jaldi batao na please, 499 rupaye ka sawal hai mera pocket money hai wo.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maine check kiya hai, aapka return warehouse me 3 din pehle receive ho gaya tha quality check ke liye.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan to QC kab complete hoga? Kitna din lagega refund aane me?",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "QC process me normally 24 se 48 hours lagte hain. Uske baad ShopKart ke standard policy ke mutabiq refund 5 se 7 working days me aapke source account me credit kar diya jata hai.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Accha matlab aur 5-7 din wait karna padega? Koi ticket number milega kya mujhe track karne ke liye?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, mai aapko ek service request number de deti hu. Aapka ticket number hai T-8942.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8942, theek hai. Aur ye mere UPI ID me aayega na paisa jo app me saved hai?",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, jo original payment method aapne use kiya tha order ke waqt, refund usi me jayega.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Chalo theek hai, mujhe thoda clarity mil gaya ab.",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, kya mai aapki koi aur sahayata kar sakti hu iske alawa?",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi maam, bas yahi pata karna tha. Thank you so much!",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai, ShopKart me call karne ke liye dhanyawad. Have a nice day ahead!",
+      "start": 144.0
+    }
+  ]
+}

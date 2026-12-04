@@ -1,0 +1,24 @@
+{
+  "call_id": "call_042",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "79707",
+    "amount": 499,
+    "product": "phone cover",
+    "callback_time": "parso subah 10 baje",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "parso subah 10 baje"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

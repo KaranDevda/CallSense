@@ -1,0 +1,121 @@
+{
+  "call_id": "call_062",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "namaskar, ShopKart me apka swagat hai. mera naam Riya hai, mai aapki kya sahayta kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "namaste madam. dekhiye mera 649 rupaye kat gaya hai par order nahi hua kuch bhi.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji madam, mai samajh sakti hu aapki pareshani. aapko ek minute de dijiye, mai check karti hu.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan jaldi kariye na, mera pehli baar hai online shopping mai, isliye dar lag raha hai ki paisa doob na jaye.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "bilkul chinta mat kariye Lakshmi ji, aapka paisa safe hai. kya aap mujhe apna registered phone number ya order id de sakti hai?",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "mera phone number 9876543210 hai. aur order id toh aaya hi nahi, bas 79563 kuch screen pe dikh raha tha.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "shukriya Lakshmi ji. mai order id 79563 check kar rahi hu system me.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "ha dekhiye na, bluetooth speaker order karne ka koshish ki thi. bank se message aa gaya ki six forty nine rupaye kat gaya.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji haan Lakshmi ji, mujhe transaction dikh raha hai system me. ye payment failure ki wajah se pending me chala gaya hai.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "pending kyu hua? mera paisa toh cut gaya na account se. abhi kya hoga?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "dekhiye, agar payment deduct ho jata hai aur order place nahi hota, toh bank ke rules ke mutabik wo auto-refund ho jata hai.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "kitne din me aayega paisa wapas? mujhe jaldi chahiye.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ki policy ke anusaar, refund aane me 5 se 7 working days ka samay lag sakta hai.",
+      "start": 104.0
+    },
+    {
+      "speaker": "customer",
+      "text": "paanch se saat din? itna lamba time? aur agar nahi aaya toh?",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "aap bilkul fikar mat kijiye, hum iske liye ek complaint ticket bana dete hai taki aapko status pata chalta rahe.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "theek hai bana dijiye ticket. mera pehla hi experience itna kharab ho gaya hai.",
+      "start": 129.0
+    },
+    {
+      "speaker": "agent",
+      "text": "mai samajh sakti hu Lakshmi ji, next time aapko aisi dikkat nahi aayegi. mai ticket generate kar rahi hu.",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan aur mujhe callback bhi chahiye jab paisa aane lagega ya kuch update hoga.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji bilkul, humari team se aapko aaj raat 8 baje callback mil jayega.",
+      "start": 154.0
+    },
+    {
+      "speaker": "customer",
+      "text": "theek hai, aaj raat 8 baje phone kar dijiyega.",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "maine ticket T-89214 register kar diya hai. kya mai kuch aur sahayta kar sakti hu aapki?",
+      "start": 169.0
+    },
+    {
+      "speaker": "customer",
+      "text": "nahi bas mera paisa wapas aa jaye wahi kaafi hai. shukriya.",
+      "start": 176.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye dhanyawad, aapka din shubh rahe.",
+      "start": 183.0
+    }
+  ]
+}

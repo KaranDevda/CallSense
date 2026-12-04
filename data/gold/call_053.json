@@ -1,0 +1,39 @@
+{
+  "call_id": "call_053",
+  "intent": "complaint_about_agent",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "28554",
+    "amount": 1599,
+    "product": "backpack",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Oh, I am really sorry to hear that you had a bad experience. Let me just pull up your recent order 28554 for the backpack worth 1,599 rupaye to see what happened.",
+      "turn_index": 2
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "28554",
+        "topic": "complaint_about_agent"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 6 far from target 50"
+  ]
+}

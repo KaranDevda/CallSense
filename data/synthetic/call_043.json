@@ -1,0 +1,51 @@
+{
+  "call_id": "call_043",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "नमस्ते बेटा। मेरा नाम अर्जुन रेड्डी है। मैंने अपने पोते के लिए एक स्टील वाटर बोतल मंगाई थी, आर्डर नंबर 29901 है। उसका पता बदलना है, गलत जगह डिलीवर हो रहा है।",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Arjun ji, main aapka order check kar leta hoon. Ek minute dijiye. 3,999 rupaye ka item hai na?",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "हाँ हाँ वही है। जल्दी करो, डिलीवरी कल ही है और पता बिल्कुल गलत गाँव का डल गया है।",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arrey baba, aapko itna gussa hone ki zaroorat nahi hai. Aap jaise buzurg log har baat pe apna dimaag kyu kharaab karte hain? Itna chhota sa kaam hai, khud website pe nahi dekh sakte the kya?",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "क्या बदतमीजी है यह? मैं उम्र में तुमसे बड़ा हूँ और मदद मांग रहा हूँ, तुम मुझे डाँट रहे हो?",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki registered phone number se hi main verify kar raha hoon. Lekin aapka yeh rona dhona sunne ke liye mere paas poora din nahi hai, seedhi baat boliye address kya karna hai.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "मुझे तुम्हारी सेवा नहीं चाहिए, तुम्हारी जुबान बहुत खराब है। मैं शिकायत करूँगा।",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki marzi hai, jo karna hai kariye. Kya main aapki koi aur sahayata kar sakta hoon?",
+      "start": 68.0
+    }
+  ]
+}

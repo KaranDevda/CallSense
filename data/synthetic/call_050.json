@@ -1,0 +1,201 @@
+{
+  "call_id": "call_050",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support me aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, mujhe ek order cancel karna tha jo maine kal raat hi place kiya tha.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aap apna order id bata sakti hain kya please?",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan order id hai 10515 aur product ek backpack hai.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye main check karti hu order 10515...",
+      "start": 23.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aaram se check kijiye.",
+      "start": 28.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji order mil gaya, ye 2499 rupaye ka backpack hai jo ki abhi dispatch nahi hua hai.",
+      "start": 34.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi, mujhe wo nahi chahiye abhi kyunki mujhe dusra pasand aa gaya hai.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka dimag kharab hai kya madam? Itna chhota sa order ke liye itna pareshan kar rahi hain, khud website pe jaake cancel nahi hota kya?",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Excuse me! Aap mujhse is tarah se baat kaise kar sakti hain? Main bas apna order cancel karwa rahi hu.",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jo bol rahi hu suniye, faltu ka bakwas band kariye aur khud se kyu nahi karti?",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ye aapka bahut hi ghatiya behavior hai! Main abhi complaint karungi.",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka jo karna hai kariye, mera dimag mat khaaiye.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka naam kya hai? Main abhi supervisor se baat karungi.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mera naam Riya hai, jisse baat karni hai kar lijiye.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya, main abhi aapke senior se connect karne ko bol rahi hu.",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number T-1234 generate ho gaya hai.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ye ticket number se kuch nahi hoga, mujhe supervisor se baat karni hai.",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai, line par rahiye main transfer karti hu.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi kijiye please.",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji transfer kar diya hai.",
+      "start": 117.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Koi hai line par?",
+      "start": 123.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan boliye, main hi hu.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapne transfer nahi kiya hai, aap hi wapas aa gayi.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Line busy hai, thoda wait kijiye.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna wait karu main?",
+      "start": 144.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jab tak line clear nahi hoti.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ye koi tarika nahi hai baat karne ka.",
+      "start": 155.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Abhi cancellation request daal di hai maine.",
+      "start": 161.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh refund kitne din me aayega?",
+      "start": 166.0
+    },
+    {
+      "speaker": "agent",
+      "text": "5 se 7 working days me aa jayega.",
+      "start": 172.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aur kuch janna nahi hai mujhe.",
+      "start": 177.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya aapki main aur koi sahayata kar sakti hu?",
+      "start": 183.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur kuch nahi chahiye.",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai fir, ShopKart me call karne ke liye dhanyawad.",
+      "start": 194.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka behavior bilkul theek nahi tha.",
+      "start": 199.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Have a good day.",
+      "start": 204.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bye.",
+      "start": 209.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Namaste.",
+      "start": 214.0
+    }
+  ]
+}

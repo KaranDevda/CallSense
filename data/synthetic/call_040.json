@@ -1,0 +1,201 @@
+{
+  "call_id": "call_040",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart me apka swagat hai, main Riya hu, mai aapki kya sahayata kar sakti hu?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji namaste, meri ek delivery aani thi bluetooth speaker ki, order ID 75752 hai, wo abhi tak nahi mila.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Deepak ji, main check kar leti hu order 75752, 3999 rupaye ka bluetooth speaker hai na?",
+      "start": 20.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi hai, aur kya bola maine? Awaaz aa rahi hai kya meri theek se, raste me hu mai.",
+      "start": 28.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji aapki aawaaz thodi cut rahi hai background me traffic ki wajeh se, par aapka order yaha show ho raha hai.",
+      "start": 36.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Traffic to hoga hi, poora desh traffic me khada hai! Lekin mera speaker kyu nahi khada mere ghar pe?",
+      "start": 45.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hu ki aap pareshan hai delivery delay ki wajeh se, main status dekh rahi hu.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sahi hai, bas status hi dekhte raho, mujhe delivery kab milegi ye batao jaldi se.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, courier partner ka update check karne dijiye.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan lo ek minute, do minute lo, par mera speaker kahan hai wo batao.",
+      "start": 76.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji system thoda slow chal raha hai, main check kar rahi hu ki parcel kahan tak pahuncha hai.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Slow to aapka system bhi hai aur delivery bhi, dono ki speed ek jaisi hai.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main apologize karti hu is delay ke liye sir, aapka shipment abhi local hub me hai.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Local hub me kab se sota rehta hai saman? Do din se wahi pada hai shayad.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji wahan kuch operational issues ki wajeh se thoda backlog ho gaya hai.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Operational issue mera thodi hai, wo to aapka hai na? Mujhe toh mera speaker chahiye.",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aapka order aaj dispatch ho jana chahiye tha, par nahi ho paaya.",
+      "start": 132.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah! Matlab mujhe pata hi nahi tha ki nahi hua, aap bata rahi ho toh pata chala.",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapke liye priority ticket raise kar deti hu, iska ticket number T-8942 hai.",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket number ka kya karu main? Isse kya speaker ud ke mere haath me aa jayega?",
+      "start": 156.0
+    },
+    {
+      "speaker": "agent",
+      "text": "T-8942 se hum hub manager ko direct escalate kar sakte hai jaldi delivery ke liye.",
+      "start": 164.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai, kuch toh karogi aap, par ye batao kab tak aayega pakka?",
+      "start": 172.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapko guarantee nahi de sakti exact time ki, par kal shaam 6 baje tak aapko call back karke update dungi.",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Call back karke kya karungi, mujhe delivery chahiye, aap kal shaam 6 baje tak pahuncha sakti ho?",
+      "start": 190.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main delivery team se baat kar lungi sir, kal shaam 6 baje aapko callback kar lungi.",
+      "start": 198.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai bhai, kar lena call, par agar kal bhi nahi mila na toh dekhna phir.",
+      "start": 206.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajhti hu aapka gussa, aapki complaint priority pe mark kar di hai.",
+      "start": 213.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan sab priority pe hi hota hai, hota kuch nahi hai bas.",
+      "start": 221.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa nahi hai sir, hum puri koshish kar rahe hai ki aapka bluetooth speaker jaldi se jaldi mile.",
+      "start": 229.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Koshish toh bachhe bhi homework karne ki karte hai, par number phir bhi kam aate hai.",
+      "start": 237.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haha, ji sir, par is baar hum poori koshish karenge ki aapko shikayat ka mauka na mile.",
+      "start": 245.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shikayat ka mauka toh aapne pehle hi de diya, ab toh bas sudharna baaki hai.",
+      "start": 253.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main isko personally follow up kar lungi.",
+      "start": 260.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar kal phone nahi aaya na aapka, toh mai dobara yahi call karunga.",
+      "start": 268.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji aap bilkul call kar sakte hai, aur ticket number T-8942 bata dena reference ke liye.",
+      "start": 276.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan yaad rakhunga T-8942, bhoolunga nahi.",
+      "start": 283.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achha sir, kya mai iske alawa aapki koi aur sahayata kar sakti hu?",
+      "start": 290.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas mera speaker time pe bhej do, aur kuch nahi chahiye.",
+      "start": 298.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, ShopKart me call karne ke liye dhanyawad, aapka din shubh ho.",
+      "start": 305.0
+    }
+  ]
+}

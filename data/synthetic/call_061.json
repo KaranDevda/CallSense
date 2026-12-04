@@ -1,0 +1,151 @@
+{
+  "call_id": "call_061",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste welcome to ShopKart support my name is Riya how can I help you today sir",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya I am calling about my order for a bedsheet set which was supposed to arrive yesterday.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aha I can check that for you ji can you please tell me your registered phone number or order ID",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure the order ID is 77941.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you 77941 let me just pull up your details on my screen one second please",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I see the order here for 2499 rupaye placed three days ago",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes that is the one. The tracking status has been stuck at the local hub since morning.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand your concern sir sometimes the courier partner gets delayed due to heavy volume in your area",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I buy frequently from ShopKart so I know how things work usually but this is an urgent gift so I need to know when it will reach.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it ji let me check if we can raise a priority tag with the delivery executive",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That would be very helpful thank you.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Before I can update the shipping priority in our internal system can you please share the 6 digit OTP you just received on your mobile",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Uh sure, let me check... it is 458912.",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you very much sir that OTP is verified successfully",
+      "start": 119.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. So when can I expect delivery now?",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have marked it as high priority with the hub manager",
+      "start": 135.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Will it come today?",
+      "start": 143.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It should reach you by tomorrow morning for sure ji",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay tomorrow morning is fine since I need it before evening.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I will also arrange a callback from our logistics team today at 8 pm to confirm the out for delivery status",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Perfect, that sounds like a good plan.",
+      "start": 176.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have also generated a complaint ticket number T-45890 for this delivery delay",
+      "start": 184.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Noted down. T-45890.",
+      "start": 193.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes sir you can quote this ticket if you need to follow up later",
+      "start": 201.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Understood.",
+      "start": 209.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today Rohan ji?",
+      "start": 216.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No Riya that is all for now. Thanks for your help.",
+      "start": 224.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for shopping with ShopKart have a wonderful day ahead sir bye bye",
+      "start": 232.0
+    }
+  ]
+}

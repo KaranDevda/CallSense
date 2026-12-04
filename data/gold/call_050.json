@@ -1,0 +1,30 @@
+{
+  "call_id": "call_050",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "10515",
+    "amount": 2499,
+    "product": "backpack",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R5",
+      "evidence_quote": "Aapka dimag kharab hai kya madam? Itna chhota sa order ke liye itna pareshan kar rahi hain, khud website pe jaake cancel nahi hota kya?",
+      "turn_index": 8
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R5"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

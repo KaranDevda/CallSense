@@ -1,0 +1,111 @@
+{
+  "call_id": "call_057",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart mein aapka swagat hai. Mera naam Riya hai, main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. Wow, itna fast pickup. Aapki company speed ke maamle mein world record tod rahi hai. Maine ek mixer grinder order kiya tha order number 82938, aur delivery kal ki dikha rahi hai jabki maine subah hi cancel karne ki koshish ki thi.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, main samajh sakti hoon aapki pareshani. Aapka order 82938, ek mixer grinder, 3999 rupaye ka hai na? Main check kar leti hoon system mein.",
+      "start": 23.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ji haan, wahi same order. Aur please mujhe yeh mat boliye ki dispatch ho chuka hai, kyunki agar dispatch ho gaya toh aapki website ka 'cancel' button sirf showpiece ke liye hai.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye Neha ji, main check karti hoon ki item abhi dispatch hua hai ya nahi. Line par bani rahiye.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "--haan theek hai, jaldi kariye, meri ek meeting hai 5 minutes mein.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for waiting Neha ji. Maine check kiya hai, system mein yeh product already packing stage se nikal kar courier partner ko hand over ho chuka hai.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre wah! Kya timing hai. Matlab mera cancel karna sirf ek mazak ban gaya. Ab main kya karun iska? Kitchen mein do mixer pehle se rakhe hain, teesra mandir mein rakh doon?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka frustration samajh sakti hoon Neha ji. Lekin abhi yeh dispatch ho chuka hai toh cancellation button kaam nahi karega.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh ab solution kya hai? Mujhe gyan mat dijiye, solution bataiye ki ise kaise roka jaye ya refund kaise milega.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, solution yeh hai ki jab delivery boy aapke paas call karega ya order lekar aayega, tab aap use politely 'No' bol dijiyega ki mujhe ye order nahi chahiye.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur uske baad mere paise mere account mein aane mein kitna saal lagenge? 5-7 working days na?",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jaise hi item hamare warehouse mein return aayega aur quality check complete hoga, uske baad 5 se 7 working days ke andar aapka refund aapke original payment method mein credit ho jayega.",
+      "start": 137.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Lekin agar delivery boy subah subah aakar doorbell bajaakar socha ki main uth jaun, toh main usse ladne wali hoon. Aap log note kar lijiye.",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon. Main delivery hub par note daal deti hoon ki vo aapko delivery se pehle call kar lein.",
+      "start": 162.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, please call karwa dena. Aur haan, is cancellation aur return ke liye koi ticket number generate hua hai kya?",
+      "start": 173.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka complaint aur return request ticket number T-48291 par note ho gaya hai.",
+      "start": 184.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye, theek hai. T-48291 mil gaya. Mujhe lagta hai aapne apna kaam theek se kiya, chahe system slow ho.",
+      "start": 195.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Neha ji aapke cooperation ke liye. Kya main is call par aapki koi aur sahayata kar sakti hoon?",
+      "start": 206.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur koi sahayata nahi chahiye. Bas mera mood kharab karne ke liye shukriya. Bye.",
+      "start": 216.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Neha ji, ShopKart mein call karne ke liye dhanyawad. Aapka din shubh ho.",
+      "start": 225.0
+    }
+  ]
+}

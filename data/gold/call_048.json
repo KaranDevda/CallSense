@@ -1,0 +1,24 @@
+{
+  "call_id": "call_048",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "34000",
+    "amount": 649,
+    "product": "bluetooth speaker",
+    "callback_time": "kal shaam 6 baje",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "kal shaam 6 baje"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

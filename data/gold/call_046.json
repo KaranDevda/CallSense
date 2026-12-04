@@ -1,0 +1,19 @@
+{
+  "call_id": "call_046",
+  "intent": "wrong_number",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": null,
+    "amount": null,
+    "product": null,
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 13 far from target 29"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "call_id": "call_038",
+  "intent": "complaint_about_agent",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "77732",
+    "amount": 649,
+    "product": "backpack",
+    "callback_time": "आज रात 8 बजे",
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R5",
+      "evidence_quote": "Madam dekhiye, faltu ki baatein mat kijiye, agar itni hi problem hai toh aapka jo mann kare wo kijiye, humare paas aur bhi calls hain.",
+      "turn_index": 6
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "77732",
+        "topic": "complaint_about_agent"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "आज रात 8 बजे"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R5"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 11 far from target 30",
+    "callback_time phrase not found verbatim"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "call_id": "call_067",
+  "intent": "complaint_about_agent",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "17447",
+    "amount": 3999,
+    "product": "bluetooth speaker",
+    "callback_time": "aaj raat 8 baje",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "aaj raat 8 baje"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

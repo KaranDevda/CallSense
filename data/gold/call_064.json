@@ -1,0 +1,31 @@
+{
+  "call_id": "call_064",
+  "intent": "damaged_product",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "73240",
+    "amount": 2499,
+    "product": "mixer grinder",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R8",
+      "evidence_quote": "Thank you for calling ShopKart, have a good day.",
+      "turn_index": 20
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "draft_email",
+      "key_args": {
+        "order_id": "73240",
+        "topic": "replacement"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

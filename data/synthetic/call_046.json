@@ -1,0 +1,71 @@
+{
+  "call_id": "call_046",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Pooja hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre yaar, maine galat number laga diya kya? Yeh ShopKart hai na?",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan sir, yeh ShopKart customer support hai. Bataiye aapko kis baare mein jankari chahiye?",
+      "start": 10.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi nahi, mujhe toh vo... kya naam tha uska... Blinkit ya Instamart pe call karna tha. Pata nahi kahan lag gaya.",
+      "start": 14.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, yeh grocery delivery app nahi hai, yeh ShopKart e-commerce platform hai.",
+      "start": 20.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi toh, mera dimag kharab ho rakha hai subah se. Sorry time waste karne ke liye.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko sorry bolne ki koi zaroorat nahi hai sir. Kya main aapki ShopKart par kisi order ke liye madad kar sakti hoon?",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera koi order hi nahi hai yahan pe bhai. Main bas wohi... grocery wala number dhoondh raha tha, galat dial ho gaya.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, main samajh gayi. Agar future mein ShopKart se koi shopping karni ho toh aap humein contact kar sakte hain.",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan theek hai, dekhta hoon. Abhi toh mujhe woh doosra call lagana padega jaldi se.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aap apna doosra call try kar lijiye. Kya main is call ko disconnect kar doon?",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, kaat do. Thank you, bye.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a nice day, sir.",
+      "start": 62.0
+    }
+  ]
+}

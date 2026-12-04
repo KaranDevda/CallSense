@@ -1,0 +1,111 @@
+{
+  "call_id": "call_066",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, namaste. Main Manoj Tiwari bol raha hoon. Mere bete ne ek steel water bottle order kiya tha, uske baare mein shikayat karni hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, water bottle ke order ke baare mein baat karne ke liye shukriya. Kya aap mujhe apna registered mobile number ya order ID bata sakte hain?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera number hai 9 8 7 6 5 4 3 2 1 0 aur order ID 83439 hai.",
+      "start": 22.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut-bahut dhanyawad jankari dene ke liye. Ek minute dijiye, main system mein check kar leti hoon. Order number 83439... steel water bottle, 899 rupaye ka amount hai.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, wahi. Kal jo aapka agent phone par baat kar raha tha, wo bahut rude tha. Usne meri baat dhyan se nahi suni aur beech mein hi phone kaat diya.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yeh sunkar mujhe bahut dukh hua Manoj ji ki aapko aisi pareshani uthani padi. Hamari company mein hum apne grahakon ka pura samman karte hain.",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh main keh raha hoon. Hum buzdurg log hain, thoda dheere samajhte hain. Lekin wo ladka itni tez bol raha tha aur gussa ho raha tha.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapki chinta ko. Main aapki ye shikayat note kar leti hoon us agent ke khilaf. Kya aap mujhe bata sakte hain ki kya baat ho rahi thi?",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Baat ye thi ki bottle thodi dented aayi thi. Jab humne usko bataya toh wo kehne laga ki aapne khud giraya hoga. Boliye aisi bhasha koi bolta hai kya?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi, sir. Yeh bilkul galat vyavahar hai hamare agent ka. Main iski ghor ninda karti hoon aur is mamle par strict action liya jayega.",
+      "start": 85.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe bas yahi chahiye ki usko thodi samjh di jaye ki logo se kaise baat karte hain. Aur mera ye bottle ka bhi kuch kariye.",
+      "start": 94.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapki shikayat ke liye ek nayi ticket number generate kar deti hoon. Aapka ticket number hai T-99882.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-99882... theek hai beta, maine note kar liya hai. Iska kya hoga ab?",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is ticket ke zariye hum us call recording ki bhi jaanch karenge aur us agent ke supervisor ko report karenge. Saath hi aapke steel water bottle ka replacement bhi process karwa dete hain.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Replacement kitne din mein aa jayega?",
+      "start": 129.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Replacement aapko 5-7 working din ke andar mil jayega, aur purani bottle hamara delivery boy aakar le jayega.",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai. Mera beta keh raha tha ki online shopping aisi hi hoti hai, par aapne achhe se baat ki toh mujhe thoda sukoon mila.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Dhanyawad Manoj ji, hamara prayas yahi rehta hai ki hum aapki har samasya ka samadhan karein. Kya main aapki kuch aur sahayata kar sakti hoon?",
+      "start": 154.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur kuch nahi chahiye. Bas wahi agent thoda theek ho jaye toh achha hai.",
+      "start": 163.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, us par poori karyawahi ki jayegi. ShopKart mein call karne ke liye shukriya, aapka din shubh ho!",
+      "start": 170.0
+    }
+  ]
+}

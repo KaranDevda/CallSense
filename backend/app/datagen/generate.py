@@ -123,10 +123,21 @@ def main() -> None:
     if not a.all:
         # preview: spread across intents/languages instead of the first N
         specs = specs[: a.limit]
+
+    def safe(s):
+        # One failed call (e.g. provider 503) must not kill the whole batch; re-run to fill gaps.
+        try:
+            return generate_one(s, force=a.force)
+        except Exception as e:  # noqa: BLE001 - keep the batch alive
+            return f"FAILED {type(e).__name__}: {e}"
+
     with ThreadPoolExecutor(a.workers) as ex:
-        results = list(ex.map(lambda s: generate_one(s, force=a.force), specs))
+        results = list(ex.map(safe, specs))
     for s, w in zip(specs, results, strict=True):
-        print(s.scenario_id, "OK" if not w else f"WARN {w}")
+        print(s.scenario_id, "OK" if not w else (w if isinstance(w, str) else f"WARN {w}"))
+    failed = sum(isinstance(w, str) for w in results)
+    if failed:
+        print(f"{failed} failed; re-run the same command to retry only those")
 
 
 if __name__ == "__main__":

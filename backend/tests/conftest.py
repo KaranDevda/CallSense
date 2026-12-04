@@ -42,3 +42,11 @@ def db(db_ready):
             "VALUES ('call_1','hinglish','{}','C1','Refund query')"
         )
     return connect
+
+
+@pytest.fixture(autouse=True)
+def _pin_models(monkeypatch):
+    """Tests must not depend on the developer's .env (e.g. Gemini model names have no price entry)."""
+    monkeypatch.setattr(settings, "model_sonnet", "claude-sonnet-5-5")
+    monkeypatch.setattr(settings, "model_haiku", "claude-haiku-5-5")
+    monkeypatch.setattr(settings, "llm_provider", "anthropic")

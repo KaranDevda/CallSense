@@ -1,0 +1,141 @@
+{
+  "call_id": "call_047",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Pooja hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta, haan ji, main Priya Nair bol rahi hoon. Maine ek 6 7 6 8 8 order kiya tha, woh backpack. Lekin woh abhi tak aaya nahi hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, main aapka order check kar leti hoon. Aapka registered phone number bataiye please?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera number hai 9 8 7 6 5 4 3 2 1 0. Thoda dheere bolna beta, mujhe sunne mein thodi pareshani hoti hai.",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji. Main check kar rahi hoon order ID 67688, 299 rupaye ka amount hai.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wala, mere pote ke liye school bag mangwaya tha. Uska school bhi shuru hone wala hai.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, system mein dikh raha hai ki delivery thodi late ho gayi hai courier partner ki taraf se.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, kitna din aur lagega? Yeh toh roz bolte hain ki kal aayega, par koi aata hi nahi hai.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arre aap roz roz phone karke sir dard mat karo mera, jo system mein hai wahi bataungi na.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta aap aisi language kyun use kar rahi ho? Main toh bas pooch rahi thi.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main bas keh rahi hoon ki delivery thoda time legi, aap baar baar ek hi sawaal puch rahe ho.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe bachha samajh ke aise mat bolo. Mera order jaldi bhejwao na.",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main bhejwa rahi hoon na, thoda sabr rakhiye.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sabr hi toh kar rahe hain pichle ek hafte se. Kya naam hai aapka?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mera naam Pooja hai ji.",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pooja beta, thoda tameez se baat karo, main aapse bade hoon.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan theek hai, main ticket number T-5541 bana deti hoon aapke delivery delay ka.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-5541, theek hai main note kar leti hoon. Ek minute ruko diary nikalne do.",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan likh lijiye aaram se.",
+      "start": 143.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Likh liya beta. Ab yeh batao ki kab tak milega backpack?",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Courier boy aapko kal call karega.",
+      "start": 158.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal kis samay par? Main poora din ghar par nahi baith sakti na, doctor ke paas jana hai.",
+      "start": 165.0
+    },
+    {
+      "speaker": "agent",
+      "text": "kal shaam 6 baje se pehle aapko callback mil jayega.",
+      "start": 173.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, kal shaam 6 baje tak wait kar leti hoon.",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, kya main aapki koi aur sahayata kar sakti hoon?",
+      "start": 188.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur kuch nahi chahiye. Bas mera samaan theek thak pahunchwa dena.",
+      "start": 196.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Priya ji, ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho.",
+      "start": 204.0
+    }
+  ]
+}

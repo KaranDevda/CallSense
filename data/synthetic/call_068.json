@@ -1,0 +1,131 @@
+{
+  "call_id": "call_068",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Amit. How may I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Am I audible? The traffic here is so loud, I can barely hear you.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, I can hear you clearly though there is some background noise. Could you please share your registered phone number or order ID so I can assist you?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "My order ID is 42570. I am calling about my bedsheet set refund.",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ma'am. Let me check the details for order number 42570. Just a moment please.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please check quickly, I am standing right on the main road and it is very chaotic here.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand Sneha ji. I see the order for the bedsheet set amounting to 899 rupaye has been cancelled and picked up.",
+      "start": 49.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it was picked up last week! But my refund of 899 rupaye has still not reached my bank account.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the refund status for you. It shows here that the quality check at our warehouse was completed yesterday.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Warehouse check was yesterday? But why is the refund taking so long? Where is my money?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, according to our standard ShopKart refund policy, once the quality check is completed, refunds take 5 to 7 working days to reflect in your original payment source.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven working days? But on the app it said three days! Why are you saying 5 to 7 days now?",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I apologize for any confusion caused by the app banner, ma'am. The standard policy for bank account credits is 5-7 working days.",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "This is so frustrating. I need this money urgently. Are you sure it will come?",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, absolutely ma'am. The refund has already been initiated from our end. It is currently processing through the payment gateway.",
+      "start": 119.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Can you give me any reference number or tracking number for this transaction so I can check with my bank?",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me generate a service request ticket for this so you can track it easily. Your complaint ticket number is T-98432.",
+      "start": 137.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-98432, right? Let me note it down... wait, a truck just passed by, repeat the ticket number please.",
+      "start": 146.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Not a problem ma'am. The ticket number is T-98432. I will also arrange a callback for you.",
+      "start": 154.0
+    },
+    {
+      "speaker": "customer",
+      "text": "A callback? When will you call me? Please don't call me when I am on the road.",
+      "start": 162.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I will schedule the callback for day after tomorrow at 10 am as per your convenience.",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Day after tomorrow at 10 am works. Please make sure someone calls me to confirm if the money has credited.",
+      "start": 179.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Certainly ma'am, our team will call you at that exact time. Is there anything else I can help you with regarding order 42570 today?",
+      "start": 188.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Thank you for checking. Goodbye.",
+      "start": 196.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a wonderful day ahead. Take care on the road!",
+      "start": 203.0
+    }
+  ]
+}

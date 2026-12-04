@@ -1,0 +1,111 @@
+{
+  "call_id": "call_051",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart mein aapka swagat hai, mera naam Riya hai, main aapki kya madad kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, suno na, humne ek order mangwaya tha, order number 29634 hai, woh cotton kurta bechaya tha 3999 rupaye ka, lekin jab box khola toh wo poori tarah se phata hua nikla hai.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji samajh gayi sir, main check kar leti hu order 29634, ek minute dijiye please.",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main sir nahi hu beta, main Isha Malhotra bol rahi hu, meri beti ke liye liya tha yeh toh bahot hi ganda mazak ho gaya hai humare sath.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh I am sorry ma'am, Isha ji, main aapko properly address nahi kar paayi. Aapka order 29634 cotton kurta 3999 rupaye ka dikh raha hai system mein.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wahi, abhi batao iska kya karein? Shadi hai agle hafte aur yeh log kachra bhej diye hain, humara pura mood kharab ho gaya hai.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hu ma'am ki aapko kitni pareshani hui hai is defective product se, main abhi iske liye return aur replacement request raise kar deti hu.",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Replacement nahi chahiye humko abhi, usko wapas lo aur mera paisa wapas karke jao, hum local market se kharid lenge kuch aur.",
+      "start": 49.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am, refund ke liye process kar dete hain, aapko 5-7 working days ke andar amount aapke original payment method par mil jayega.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5-7 din lagega? Itna lamba time kyu lagta hai tumhara? Humne toh payment ek second mein kar diya tha jab order kiya tha tab.",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am banking procedures mein thoda time lagta hai, lekin humari policy ke hisaab se 5 se 7 din mein definitely refund credit ho jata hai.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai, lekin yeh kharab kurta kaun lekar jayega? Humko courier office thodi na bhagne jana padega ab iske liye.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ma'am, aapko kahin nahi jana padega, humara delivery executive aapke ghar se pickup karne aayega 48 ghante ke andar.",
+      "start": 85.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekho bhai, wo jo ladka aayega na, use bol dena subah subah aaye, dopahar mein hum ghar par nahi hote hain.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main pickup agent ke notes mein mention kar dungi ki wo subah ke time aapse contact karein.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur haan, yeh jo baat humne ki hai, iska koi number ya slip milega na humein taaki hum proof rakh sakein?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul ma'am, main aapko ek complaint ticket number de deti hu, aapka ticket number hai T-89421.",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-89421 theek hai, hum note kar liye hain, agar 7 din mein paisa nahi aaya na toh hum fir se phone karenge tumko.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko uski zaroorat nahi padegi ma'am, time par refund mil jayega. Kya main aapki koi aur sahayata kar sakti hu?",
+      "start": 127.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bas aur kuch nahi chahiye, humara nuksan mat hone dena bas, dhanyawad.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho, namaskar!",
+      "start": 140.0
+    }
+  ]
+}

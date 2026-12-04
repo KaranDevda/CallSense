@@ -1,0 +1,101 @@
+{
+  "call_id": "call_054",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta... haan, mera naam Kavita Joshi hai. Main thoda pareshan hoon aur mujhe ek complaint karni hai ek pichle agent ke khilaf.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Kavita ji, main samajh sakti hoon aapki pareshani. Aapko kis baat par complaint karni hai, kripya aap bata sakte hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, kal maine phone kiya tha ek study table lamp ke liye, order number 72061 hai, 899 rupaye ka. Woh agent bahut rudely baat kar raha tha mujhse aur beech mein hi phone kaat diya.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, main yeh sunkar bahut duhkhi hoon ki aapko aisi pareshani ka samna karna pada. Main bilkul note kar leti hoon. Aapka registered mobile number confirm kar sakti hoon kya, verification ke liye?",
+      "start": 36.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, mera number 9876543210 hai.",
+      "start": 45.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Kavita ji, details verify ho gayi hain. Main aapka order 72061 check kar rahi hoon jismein study table lamp hai 899 rupaye ka.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wala. Aur main chahti hoon ki uss agent ke khilaf sakht action liya jaye. Aise badtameez log nahi hone chahiye support mein.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki baat bilkul sahi hai Kavita ji, humare yahan polite behavior sabse pehle hai. Main aapki yeh complaint system mein darz kar rahi hoon.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya main aapke kisi supervisor se baat kar sakti hoon? Mujhe lagta hai woh zyada behtar tarike se sunenge.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul Kavita ji, main abhi call ko apne supervisor ke paas transfer kar deti hoon. Ek minute dijiye please.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, main line par hoon.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for holding. Supervisor line par available nahi hain is waqt, par main aapki complaint ki ticket generate kar rahi hoon. Aapka ticket number hai T-99887.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-99887... theek hai, maine note kar liya hai. Yeh kitne din mein solve ho jayega?",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yeh complaint 24 se 48 ghante ke andar resolve ho jayegi aur aapko SMS par update mil jayega.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, ummeed hai is baar koi theek se sunega.",
+      "start": 129.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Kavita ji, hum puri koshish karenge ki aapko behtar service mile. Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, bas itna hi tha. Shukriya.",
+      "start": 144.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyavad, aapka din shubh ho.",
+      "start": 150.0
+    }
+  ]
+}

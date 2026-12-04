@@ -1,0 +1,37 @@
+{
+  "call_id": "call_025",
+  "intent": "damaged_product",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "75688",
+    "amount": 299,
+    "product": "mixer grinder",
+    "callback_time": "kal shaam 6 baje",
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R6",
+      "evidence_quote": "Nahi Meera ji, aur kuch nahi chahiye. Maine yahan se aapki complaint darj kar di hai.",
+      "turn_index": 20
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "draft_email",
+      "key_args": {
+        "order_id": "75688",
+        "topic": "replacement"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "kal shaam 6 baje"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}
