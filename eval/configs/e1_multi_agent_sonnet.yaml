@@ -1,0 +1,6 @@
+name: e1_multi_agent_sonnet
+description: Multi-agent graph, every agent on Sonnet
+kind: multi_agent
+models: {triage: sonnet, extractor: sonnet, compliance: sonnet, summary: sonnet, planner: sonnet}
+verify_evidence: true
+include_examples: true

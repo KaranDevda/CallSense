@@ -29,14 +29,19 @@ WRITE_TOOLS = {
 assert set(WRITE_TOOLS) == set(ARG_MODELS)  # allowlist and executor can never drift apart
 
 
-def _kw() -> dict:
-    return {"client": deps.client, "cache_dir": deps.cache_dir, "prepared": True}
+def _kw(agent: str) -> dict:
+    return {
+        "client": deps.client,
+        "cache_dir": deps.cache_dir,
+        "prepared": True,
+        "model": deps.models.get(agent),
+    }
 
 
 def _specialist(name: str, fn, state: CallState, meta: dict, key: str, **extra) -> dict:
     """Run one specialist; on failure record it and continue (the reviewer will see it)."""
     try:
-        run = fn(state.transcript, **_kw(), **extra)
+        run = fn(state.transcript, **_kw(name), **extra)
     except Exception as e:  # noqa: BLE001 - any agent failure is recorded, never crashes the run
         meta["error"] = True
         meta["detail"] = {"error": f"{type(e).__name__}: {e}"}
@@ -69,7 +74,15 @@ def extractor_node(state: CallState, meta: dict) -> dict:
 
 @traced("compliance")
 def compliance_node(state: CallState, meta: dict) -> dict:
-    return _specialist("compliance", sp.run_compliance, state, meta, "compliance")
+    return _specialist(
+        "compliance",
+        sp.run_compliance,
+        state,
+        meta,
+        "compliance",
+        verify_evidence=deps.verify_evidence,
+        include_examples=deps.include_examples,
+    )
 
 
 @traced("summary")
@@ -84,7 +97,13 @@ def planner_node(state: CallState, meta: dict) -> dict:
         return {}
     ctx = read_context(state.customer_id)
     try:
-        run = run_planner(state, ctx, client=deps.client, cache_dir=deps.cache_dir)
+        run = run_planner(
+            state,
+            ctx,
+            client=deps.client,
+            cache_dir=deps.cache_dir,
+            model=deps.models.get("planner"),
+        )
     except Exception as e:  # noqa: BLE001 - a failed planner is recorded, run continues
         meta["error"] = True
         meta["detail"] = {"error": f"{type(e).__name__}: {e}", "read_tools": ctx.get("read_tools")}

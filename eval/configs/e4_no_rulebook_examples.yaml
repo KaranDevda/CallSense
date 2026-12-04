@@ -1,0 +1,6 @@
+name: e4_no_rulebook_examples
+description: E2 without the positive/negative examples in the compliance prompt (ablation)
+kind: multi_agent
+models: {triage: haiku, extractor: sonnet, compliance: sonnet, summary: haiku, planner: sonnet}
+verify_evidence: true
+include_examples: false

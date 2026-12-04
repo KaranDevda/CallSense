@@ -1,0 +1,6 @@
+name: e3_no_evidence_verification
+description: E2 without evidence-quote verification (ablation)
+kind: multi_agent
+models: {triage: haiku, extractor: sonnet, compliance: sonnet, summary: haiku, planner: sonnet}
+verify_evidence: false
+include_examples: true
