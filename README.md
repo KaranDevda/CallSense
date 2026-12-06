@@ -67,7 +67,7 @@ multi-agent vs single-prompt write-up (including any metric where the single pro
 cp .env.example .env            # add ANTHROPIC_API_KEY for real runs
 make db                         # Postgres in Docker (or any local Postgres 16 matching .env)
 make migrate && make seed       # schema + fake CRM
-make dev                        # API on :8000 (/docs)   · make web → dashboard on :3000
+make dev                        # API on :8000 (/docs, /health) · make web → dashboard on :3000
 make test && make lint          # tests never call the real API
 ```
 Without an API key the dashboard loads and runs fail cleanly with a visible error; tests use fake clients.
