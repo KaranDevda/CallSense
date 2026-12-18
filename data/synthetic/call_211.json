@@ -1,0 +1,131 @@
+{
+  "call_id": "call_211",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Aaj main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello ma'am, maine na ek order kiya tha wireless earbuds, uske refund ka status pata karna tha.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main check kar leti hoon. Kya aap apna registered phone number ya fir order ID bata sakti hain?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 68417.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Kavita ji, ek minute dijiye main system mein 68417 check karti hoon.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ma'am.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh pa rahi hoon ki wireless earbuds ka return pickup complete ho gaya hai warehouse mein.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan pickup toh teen din pehle hi ho gaya tha, par abhi tak bank account mein 499 rupaye aaye nahi hain.",
+      "start": 49.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapki chinta. Refund process initiate ho gaya hai system se.",
+      "start": 57.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna time lagega ma'am aane mein?",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ki policy ke mutabiq, refund 5 se 7 working days mein aapke original payment method mein credit ho jata hai.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, par mujhe thoda jaldi chahiye tha agar ho sake toh, kyunki college ke liye doosra lena hai.",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki situation samajhti hoon Kavita ji, par standard banking process 5-7 working days leta hi hai.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, theek hai. Lekin agar nahi aaye toh main kisko contact karu?",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko pareshan hone ki zaroorat nahi hai, main iske liye ek service ticket create kar deti hoon.",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket number de dijiyega.",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka ticket number hai T-54892.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Note kar liya maine. T-54892.",
+      "start": 122.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achhe. Kya main aapko is refund ke regarding parso subah 10 baje callback kar sakti hoon yeh confirm karne ke liye ki paisa aaya ya nahi?",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haanji, parso subah 10 baje call kar lena, woh theek rahega.",
+      "start": 138.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Done Kavita ji, maine note kar liya hai. Parso subah 10 baje hamari team se aapko update mil jayega.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you so much ma'am.",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Most welcome ji. Kya main aapki kisi aur cheez mein sahayata kar sakti hoon?",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi ma'am, bas yahi pata karna tha. Thank you, bye.",
+      "start": 165.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho!",
+      "start": 172.0
+    }
+  ]
+}

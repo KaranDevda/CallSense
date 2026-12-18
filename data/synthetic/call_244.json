@@ -1,0 +1,96 @@
+{
+  "call_id": "call_244",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Riya hai, mai aapki kya madad kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello ma'am. Arre yaar, maine na ek order place kiya tha bedsheet set ka, par mujhe lag raha hai maine address galat dal diya hai purane wale hostel ka.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main samajh sakti hu. Aapko pareshan hone ki zaroorat nahi hai. Kya aap mujhe apna registered mobile number ya fir order ID bata sakte hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan order ID hai 28313, aur amount tha 1299 rupaye.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Aarav ji. Ek minute dijiye, main system me order check kar leti hu.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, order ID 28313 confirm ho gaya hai. Aapka bedsheet set already dispatch ho chuka hai aur courier facility ke paas hai.",
+      "start": 40.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oho! Dispatch ho gaya? Ab kya hoga? Main toh abhi naye room me shift ho gaya hu, agar purane pate par gaya toh koi aur le lega.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aarav ji, kyuki order dispatch ho chuka hai, hum direct is stage par delivery address update nahi kar sakte system me.",
+      "start": 61.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh phir kya option hai mere paas? Can you cancel it and I will reorder?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, hum isko cancel kar sakte hain. Jaise hi aap cancel karenge, naya order aap naye address ke sath place kar sakte hain.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, please cancel kar do isko. Aur haan, mera paisa kab tak wapas aayega?",
+      "start": 87.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, cancellation request ke baad refunds normally take 5-7 working days, aur aapka bank may sometimes show it slightly earlier.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha theek hai, matlab standard timeline hai. Please isko cancel karke naya address update karne ka option de do.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Aarav ji, main aapka order cancel kar rahi hu. Aapka ticket number hai T-89421, jisse aap status track kar sakte hain.",
+      "start": 114.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you so much Riya ji, aapne help kar di.",
+      "start": 123.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai. Kya ShopKart par mai aapki koi aur sahayata kar sakti hu aaj?",
+      "start": 130.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha, thank you!",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh rahe!",
+      "start": 143.0
+    }
+  ]
+}

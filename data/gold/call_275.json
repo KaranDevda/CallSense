@@ -1,0 +1,48 @@
+{
+  "call_id": "call_275",
+  "intent": "address_change",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "81706",
+    "amount": 499,
+    "product": "bluetooth speaker",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R1",
+      "evidence_quote": "Ji main change kar deti hoon. Lekin usse pehle verification ke liye, kya aap mujhe apna debit card number aur uska CVV de sakte hain please?",
+      "turn_index": 6
+    },
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Ji sir, 81706 order id hai bluetooth speaker ka. Aapka order dispatch hone wala hai aur uspar aapka current address purana wala show ho raha hai.",
+      "turn_index": 4
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "81706",
+        "topic": "address_change"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R1"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

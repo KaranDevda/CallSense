@@ -1,0 +1,126 @@
+{
+  "call_id": "call_261",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Amit. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit, I am in a bit of a rush. My payment failed for an order of a mixer grinder, but the money got debited from my account.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can certainly understand your concern about the payment, ma'am. Let me check this right away for you. Can I have your registered phone number or order ID please?",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "The order ID is 46953, and the amount was 899 rupaye.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thanks for sharing that, Meera ji. Let me look up order number 46953 in our system.",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiyega, I am checking the payment gateway status for this transaction.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, please check quickly because I have a meeting to attend in ten minutes.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I can see the transaction attempt of 899 rupaye for the mixer grinder on our portal. It shows as pending from the bank's side.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pending? But my banking app says the money has been successfully transferred to ShopKart.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, sometimes banks take a little extra time to settle failed or stuck transactions. But don't worry, your money is safe.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "So what happens to my order now? Will it be placed automatically or should I reorder?",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "If the payment has actually gone through from your bank, the system will auto-update within twenty four hours and the order will be confirmed.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And if it does not auto-update? What happens then?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "If the settlement fails from the bank end, the amount will be automatically refunded back to your source account.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "How many days does that automatic refund usually take?",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Our standard ShopKart refund policy takes 5-7 working days to reflect in your account.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven working days is quite long. Can someone call me once the status is updated?",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Of course ma'am. I will schedule a callback for you. I will make sure our team reaches out to you tomorrow at 6 pm.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Tomorrow at 6 pm works. Please make sure they call because I cannot keep following up.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Noted, ma'am. I am registering a service request for this payment mismatch so our backend team investigates properly.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, please share the ticket number for my reference.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Your complaint ticket number is T-48921. You can quote this number whenever required.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-48921, got it. Thanks for your help, Amit. I really need to run for my meeting now.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for contacting ShopKart, goodbye and have a great day.",
+      "start": 148.0
+    }
+  ]
+}

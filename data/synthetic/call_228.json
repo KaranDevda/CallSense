@@ -1,0 +1,71 @@
+{
+  "call_id": "call_228",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi, I am in a real hurry so please check this fast. My order id is 68596 and I am waiting for my refund of 649 rupaye for the backpack I returned last week. Where is my money?",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hello ma'am, I understand you are in a rush. Let me quickly check the status of your refund for order number 68596. Please give me just ten seconds.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, please hurry up. It has been ages and nobody is giving a proper answer.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for holding, Sneha ji. I can see that your return for the backpack was picked up and processed at our warehouse yesterday. The refund amount of 649 rupaye has been initiated to your original payment source.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Initiated means what? When will it actually reflect in my bank account? I need exact timelines, not vague answers.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "As per our standard ShopKart policy, it takes 5 to 7 working days for the amount to reflect in your account after it is processed from our end.",
+      "start": 39.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven working days? That is ridiculous! Is there any way to expedite this?",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration ma'am, but bank processing times are standard and unfortunately we cannot speed up the bank transfer from our system.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine whatever. Just make sure it actually hits my account soon. Is there anything else you need to tell me or are we done?",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No other information is needed from my side. Is there anything else I can assist you with today, Sneha ji?",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Bye.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a wonderful day ahead!",
+      "start": 80.0
+    }
+  ]
+}

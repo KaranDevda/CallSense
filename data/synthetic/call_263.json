@@ -1,0 +1,126 @@
+{
+  "call_id": "call_263",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Pooja hai, mai aapki kya madad kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye Pooja ji, mai bohot gusse me hu. Maine ek cotton kurta order kiya tha, order ID hai 41747, aur mujhe abhi ke abhi cancel karna hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, mai samajh sakti hu aapki pareshani. Aapka order ID 41747 hai, cotton kurta ke liye. Mai turant check kar leti hu.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Check karne ka kya zaroorat hai? Mera account kholo aur dekho, 649 rupaye ka order hai. Mujhe cancellation chahiye, aur full refund mere source account me hi chahiye.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, order details verify karne ke liye system check karna padta hai. Aapka 649 rupaye ka cotton kurta hai. Lekin sir, ye order already dispatch ho chuka hai, toh direct cancel nahi ho sakta.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dispatch ho gaya matlab? Maine kal hi to order kiya tha! Aap log bina matlab shipping fast kar dete ho jab customer ko nahi chahiye. Mujhe abhi cancel karke do.",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, mai aapki baat samajhti hu par system me dispatch ke baad cancellation button active nahi hota. Ek hi tareeqa hai, jab item deliver hoga tab aap use reject kar dijiye ya delivery ke baad return raise kar dena.",
+      "start": 57.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe ye sab nautanki nahi sunni! Main roz ShopKart se shopping karta hu, mujhe sab pata hai rules kya hain. Tumhe cancel karna padega, mujhe delivery ke time par radd-o-badal nahi chahiye.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir mai rules ke khilaf nahi ja sakti, jo system access hai usme dispatch ke baad cancel karna possible hi nahi hai. Aap please delivery ke time par courier boy ko mana kar dena.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Tumhe meri baat samajh nahi aa rahi hai kya? Mujhe tumse baat hi nahi karni, mujhe kisi senior supervisor se connect karo abhi ke abhi!",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, bilkul. Agar aap supervisor se baat karna chahte hain toh mai aapki call transfer kar sakti hu. Kya mai aapko hold par rakhu ek minute ke liye?",
+      "start": 97.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan thik hai, karo transfer. Jaldi karna par, mujhe zyada der wait nahi karna hai.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, mai supervisor queue me call forward kar rahi hu. Aapka ek complaint ticket bhi generate kar deti hu T-88492 jisse supervisor aapko turant assist karein.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ticket number note kar liya hai maine. Jaldi lagao supervisor ko.",
+      "start": 122.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, bas ek second --",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Sunai de raha hai?",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, transfer process ho gaya hai. Supervisor abhi line pe aate hi honge.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chal theek hai, mai hold par hu.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your patience sir.",
+      "start": 151.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm.",
+      "start": 156.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, kya iske alawa mai ShopKart ke regarding aapki koi aur sahayata kar sakti hu jab tak call transfer ho rahi hai?",
+      "start": 162.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur kuch nahi chahiye, bas mera kaam karwa do.",
+      "start": 170.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, aapki call transfer ho rahi hai. ShopKart me call karne ke liye dhanyawad, apka din shubh ho.",
+      "start": 177.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, bye.",
+      "start": 184.0
+    }
+  ]
+}

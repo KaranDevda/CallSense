@@ -1,0 +1,156 @@
+{
+  "call_id": "call_208",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye Riya ji, mera dukan hai aur maine ek mixer grinder order kiya tha, order ID 79610 hai. Woh abhi tak dispatch nahi hua, mujhe abhi ke abhi cancel karna hai!",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, main samajh sakti hoon aapki pareshani ko. Order cancellation ke liye main aapki poori madad karoongi. Ek minute dijiye main details check karti hoon.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi kariye na, mera dukan ka time ho raha hai aur iske bina mera kaam ruk raha hai. 1,299 rupaye fasa hua hai mera usme.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, maine system mein dekh liya hai. 79610 number order hai, mixer grinder ka. Yeh order abhi pending for dispatch state mein hai.",
+      "start": 34.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh main bol raha hoon, jab dispatch hi nahi hua toh rokne mein kya problem hai? Jaldi se cancel karke mera paisa refund kariye.",
+      "start": 43.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, cancellation request main abhi yahan se daal deti hoon. Lekin ek choti si problem hai, warehouse se confirmation aane mein 24 hours lag sakte hain.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya 24 hours? Ajeeb mazak hai! Mera paisa bhi aapne le liya aur order cancel karne ke liye bhi 24 ghante wait karna padega?",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka gussa samajh sakti hoon Manoj ji, par system ki yeh policy hai. Main priority par mark kar deti hoon taaki jaldi ho jaye.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe ye sab standard dialogues mat sunaiye. Aapke senior se baat karaiye abhi. Mujhe unse baat karni hai.",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, main aapki call mere supervisor ko transfer kar sakti hoon. Kya main line par hold karwa doon ek minute ke liye?",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan karo hold, jaldi se kisi responsible person ko lao line pe.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for holding Manoj ji. Mere supervisor abhi busy hain, toh kya main aapki yeh request khud process karke ticket generate kar doon?",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapne bola tha transfer karogi, ab bol rahi ho busy hain? Yeh galat hai, mujhe supervisor se hi baat karni hai.",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main bilkul samajhti hoon. Agar aap chahte hain toh main aapki call queue mein laga deti hoon supervisor ke liye, ya fir aapko ek naya ticket number de doongi jisse aapko update mil jayega.",
+      "start": 124.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ticket bhi bana do aur supervisor ka bhi batao kab tak connect hoga?",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, aapka cancellation ticket number T-4892 generate ho gaya hai. Aur supervisor callback ke liye main request daal deti hoon.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, ticket number mil gaya. Lekin paisa kitne din mein wapas aayega bank mein?",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jaise hi cancellation warehouse se confirm ho jayega, 5-7 working days ke andar aapka amount aapke original payment method mein credit ho jayega.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5-7 working days? Yeh toh bahut jyada time hai bhai. Mera dukan ka kaam hai, mujhe cash flow tight ho jata hai.",
+      "start": 169.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir banking process mein thoda time lagta hai, hum koshish karenge ki yeh jaldi se jaldi ho jaye.",
+      "start": 178.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, kya hi kar sakte hain ab. Yeh order ID yaad rakhna, 79610. Agar paisa time par nahi aaya na toh main dobara call karunga.",
+      "start": 187.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Manoj ji, maine aapka order ID 79610 aur ticket T-4892 dono note kar liya hai. Aapka order successfully cancellation ke liye queue mein daal diya gaya hai.",
+      "start": 196.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, ummeed hai is baar koi gadbad nahi hogi.",
+      "start": 205.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi hogi sir. Main aapse ek baat aur puchna chahti thi...",
+      "start": 213.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan puchiye jaldi, kya reh gaya?",
+      "start": 219.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main jaan sakti hoon ki is cancellation ke alawa main aapki kisi aur cheez mein sahayta kar sakti hoon aaj?",
+      "start": 226.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas aur kuch nahi chahiye, mera kaam ho gaya abhi ke liye.",
+      "start": 234.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, ShopKart mein call karne ke liye dhanyavad. Aapka din shubh ho!",
+      "start": 242.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, namaste.",
+      "start": 249.0
+    }
+  ]
+}

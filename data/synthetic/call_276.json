@@ -1,0 +1,111 @@
+{
+  "call_id": "call_276",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer care se Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. Mera ek order hai order number 5 2 4 0 6, study table lamp jo maine 2 9 9 rupaye ka order kiya tha. Mujhe uska delivery address change karwana hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Aditya ji, main samajh gayi. Address change karne ke liye mujhe ek minute dijiye, main details check kar leti hoon.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, le lijiye time.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, maine order 52406 open kar liya hai. Yeh study table lamp abhi packing stage mein hai, warehouse se dispatch nahi hua hai.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wohi toh, dispatch hone se pehle hi main change karwana chahta tha kyunki main shift ho raha hoon.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Aditya ji, aapka address update ho sakta hai kyunki item abhi dispatch nahi hua hai. Aap naya address bata sakte hain?",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, naya address likh lijiye. Flat number 4 0 2, Sunrise Apartments, MG Road, Bangalore 5 6 0 0 0 1.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek second sir, main note kar rahi hoon. Flat number 402, Sunrise Apartments, MG Road, Bangalore 560001. Sahi hai na?",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, bilkul sahi hai.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Great. Maine system mein naya address enter kar diya hai. Ab delivery naye address par hi hogi.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut achha. Kya mujhe koi confirmation SMS milega iska?",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan sir, jaise hi address update process complete hoga, aapko registered mobile number par SMS aa jayega.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Aur yeh bataiye ki delivery kab tak expected hai?",
+      "start": 119.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji order 3 se 4 working days mein deliver ho jana chahiye naye address par.",
+      "start": 127.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, that's fine. Puraana address system se remove ho gaya hai na?",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, purana address hata diya gaya hai aur naya wala default set ho gaya hai is order ke liye.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Perfect, mujhe aur kuch nahi chahiye tha.",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Aditya ji. Agar iske baad bhi koi query ho toh aap aaj raat 8 baje callback le sakte hain hamari team se.",
+      "start": 162.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, zaroorat nahi padegi, sab clear hai.",
+      "start": 172.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. ShopKart mein call karne ke liye dhanyawad. Kya main kuch aur madat kar sakti hoon aapki?",
+      "start": 180.0
+    }
+  ]
+}

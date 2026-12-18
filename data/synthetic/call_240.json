@@ -1,0 +1,81 @@
+{
+  "call_id": "call_240",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai, mera naam Pooja hai, mai aapki kya sahayta kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste Pooja ji. Dekhiye mera dhandha ruka hua hai yaha par. Maine ek order diya tha bedsheet set ke liye, order number hai 40089 aur amount tha 899 rupaye. Abhi tak deliver nahi hua!",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, mai samajh sakti hu aapka gussa, apka order number 40089-- mai check kar rahi hu system me, ek minute dijiye.",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek minute nahi, mujhe jaldi bataiye! Mera shop ke liye stock aana tha. Aap log roz date aage badha rahe ho. Yeh kya mazak hai?",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, mai bilkul aapki pareshani samajh rahi hu. Aapka order humne dispatch kar diya tha warehouse se, par courier partner ki taraf se thoda delay ho gaya hai.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe reason nahi sunna hai courier ka! Mujhe mera stock chahiye. Mera customer wait kar raha hai waha shop pe.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mai apka dard samajhti hu maam. Aapka order aaj shaam tak out for delivery ho jana chahiye,aisa status dikha raha hai.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka system hamesha yahi bolta hai. Kal bhi yahi bola tha. Mujhe abhi ke abhi kisi senior officer se baat karni hai, ye sab bakwaas band karo.",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, mai aapki baat bilkul samajhti hu ki aap gussa hain. Agar aap chahti hain toh mai aapki call ko supervisor ke paas transfer kar sakti hu, ya fir ek supervisor ka callback schedule kar sakti hu jo aapse 30 minutes me baat karenge.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, callback karao, aur ek ticket number bhi do taaki mere paas record rahe.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka complaint ticket number hai T-5489. Supervisor aapko 30 minutes me call back karenge.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar call nahi aaya na toh mai consumer forum me jaungi. Bye.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Maam, hum puri koshish karenge. Kya mai iske alawa aapki aur koi sahayta kar sakti hu?",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas, callback karo jaldi.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho.",
+      "start": 126.0
+    }
+  ]
+}

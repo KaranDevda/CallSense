@@ -1,0 +1,116 @@
+{
+  "call_id": "call_203",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am calling about my order number 3 3 7 4 3. It is a mixer grinder costing 1299 rupaye. It was supposed to arrive yesterday and I still haven't received it!",
+      "start": 5.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I can understand your frustration. Let me check the status of your order right now.",
+      "start": 12.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Please check fast, I am getting late for office and I need to step out in five minutes.",
+      "start": 18.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye, I am opening your delivery details in our system.",
+      "start": 23.4
+    },
+    {
+      "speaker": "customer",
+      "text": "Every time I order something, there is a delay. This is really poor service from ShopKart.",
+      "start": 30.1
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry for the inconvenience caused to you, Ms. Priya. Can you please confirm your registered phone number for verification?",
+      "start": 37.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it is 9876543210.",
+      "start": 44.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for confirming. Let me look at the tracking updates for order 33743.",
+      "start": 49.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Quickly check, yaar. I don't have much time to stay on this call.",
+      "start": 55.3
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I see that the courier partner attempted delivery yesterday afternoon, but the delivery person reported that the address was locked.",
+      "start": 62.1
+    },
+    {
+      "speaker": "customer",
+      "text": "That is a complete lie! I was sitting at home the entire day waiting for this package. Nobody rang my doorbell or called my phone.",
+      "start": 71.4
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand how annoying that must be. Delivery partners sometimes mark false updates when they run out of time.",
+      "start": 80.2
+    },
+    {
+      "speaker": "customer",
+      "text": "So what is the solution now? When will I get my mixer grinder?",
+      "start": 87.1
+    },
+    {
+      "speaker": "agent",
+      "text": "I am raising a priority reattempt request with our logistics team right now.",
+      "start": 93.6
+    },
+    {
+      "speaker": "customer",
+      "text": "Will it come today? I specifically need it for a family function this weekend.",
+      "start": 100.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, since I have marked it as high priority, it should reach you by tomorrow evening definitely.",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have also noted down your ticket number T-88342 for this delivery issue.",
+      "start": 114.5
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, please make sure it actually comes tomorrow. I cannot keep following up every day.",
+      "start": 122.1
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry, Ms. Priya, I have personally added a special instruction note for the local hub manager.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, thank you for sorting this out. I have to disconnect now as my cab has arrived.",
+      "start": 136.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Have a good day.",
+      "start": 141.2
+    }
+  ]
+}

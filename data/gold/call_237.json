@@ -1,0 +1,23 @@
+{
+  "call_id": "call_237",
+  "intent": "delivery_delay",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "76412",
+    "amount": 1299,
+    "product": "steel water bottle",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R4",
+      "evidence_quote": "Two days? Pehle bhi yahi bola tha. Mujhe abhi ke abhi baat karni hai kisi senior se, aapke supervisor ko phone dijiye.",
+      "turn_index": 11
+    }
+  ],
+  "expected_actions": [],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

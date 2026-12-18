@@ -1,0 +1,91 @@
+{
+  "call_id": "call_251",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, my name is Amit. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit, I run a small mobile shop, and I am just thrilled -- absolutely delighted -- to receive a smashed phone cover in my bulk order.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I am really sorry to hear that. Let me help you with this right away. May I please have your registered phone number or the order ID?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh sure, order ID is 91978. It was just 299 rupaye, but it is the principle of receiving garbage that really warms my heart.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing that, Kavita ji. I can see your order 91978 for the phone cover worth 299 rupaye. I apologize for the condition it arrived in.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Your apology is so comforting. Can I get a replacement or refund processed please?",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can certainly process a refund for you right now, ma'am. It will be credited back as per our standard policy of 5 to 7 working days.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wonderful, 5 to 7 days to get back 299 rupees. Can I speak to a supervisor please? I want to compliment management on this stellar service.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand you are frustrated, ma'am. I can definitely connect you to my supervisor if you prefer. Please hold for a moment while I transfer your call.",
+      "start": 66.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, you know what, just process the refund yourself. I don't want to hold anymore.",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Alright ma'am, I have initiated the refund request for your phone cover of 299 rupaye. It will reflect in your account within 5 to 7 working days.",
+      "start": 83.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay. And what is the ticket number or reference number for this complaint?",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The refund has been successfully logged in our system against your order ID, ma'am.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I asked for a ticket number, not a lecture. Did you even raise a complaint?",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, the refund request is noted in our system. Is there anything else I can assist you with today?",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Goodbye.",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a good day.",
+      "start": 130.0
+    }
+  ]
+}

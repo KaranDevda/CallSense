@@ -1,0 +1,201 @@
+{
+  "call_id": "call_217",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai, mera naam Riya hai. Aaj mai aapki kya sahayta kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. Wah kya khubsurat welcome hai. Meri life me waise hi bahut dukh the, socha ek damaged phone cover order karke aur dukh badha lu.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, mai samajh sakti hu ki aapko inconvenience hui hai. Kya aap mujhe apna order id bata sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id hai 12380. Aur amount bas 299 rupaye thi, par feeling toh poori 2 crore wali hurt ho gayi hai na.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Kavita ji. Ek minute dijiye, mai system me order 12380 check kar leti hu.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haanji, aaram se check kijiye. Waise phone cover tootah hua bhejne ke liye extra charges lagte hain ya complimentary hota hai?",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry ma'am, aisi koi intention nahi thi hamari. Maine order details dekh li hain, phone cover delivered dikha raha hai.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre wah! Itni fast delivery thi ki raste me hi usne dum tod diya lagta hai. Cover ke tukde jude nahi mile bas.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, mai dekh paa rahi hu ki ye 299 rupaye ka phone cover tha. Aapko iska photo upload karna hoga app me return section se.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "App me photo upload karke main kya karu? Usko frame karwa ke deewar pe tang lu?",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ma'am, return request raise karne ke liye damaged product ka photo dena zaroori hota hai quality check ke liye.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, photo bhi bhej deti hu. Par ye batao delivery boy itna andha kaise ho sakta hai ki use tuta hua dabba nahi dikha?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Delivery partners outer packaging check karte hain ma'am, andar ka item many times transit me damage ho jata hai.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Transit itna dangerous hai ki phone cover bhi survive nahi kar paaya. Next time kya helmet pehna ke bheju cover ko?",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka sarcasm mai samajh sakti hu Kavita ji, par mai aapki help karna chahti hu. Kya aapne app open kiya hai?",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "App khula hua hai ji. Bataiye aage kya nuksan uthana hai mujhe?",
+      "start": 146.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap order 12380 par click kijiye, wahan 'Return or Replace' ka option aayega.",
+      "start": 155.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kar diya click. Ab option aa raha hai 'Refund' aur 'Replacement'. Aap kya suggest karogi?",
+      "start": 164.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar aapko same product chahiye toh replacement select kar sakti hain, warna refund bhi le sakti hain.",
+      "start": 174.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe dobara wahi tuta hua piece nahi mangwana. Refund hi kar do, kam se kam chai-samosa toh kha lungi 299 me.",
+      "start": 184.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am, maine aapka refund request note kar liya hai system me.",
+      "start": 194.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah, matlab itni aasaani se maan gayi? Mujhe laga tha ladaai karni padegi.",
+      "start": 203.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ladaai ki koi zaroorat nahi hai ma'am, ShopKart apne customers ki problem solve karne ke liye hi hai.",
+      "start": 213.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalove achhi baat hai. Ye refund mere account me kab tak tapkega?",
+      "start": 222.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am hamari policy ke mutabik, refund 5 to 7 working days me aapke original payment source me credit ho jayega.",
+      "start": 232.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 din? Tab tak toh mera phone bina cover ke dust se hi khatam ho jayega.",
+      "start": 242.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mai request daal rahi hu ki ye jaldi process ho jaye, par standard time 5 to 7 working days hi lagta hai.",
+      "start": 252.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ji, ab jab rona hi hai toh 5 din aur ro lenge.",
+      "start": 261.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapke liye ek complaint ticket generate kar deti hu, T-98765 iska number hai.",
+      "start": 270.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket number mil gaya, ab isko trophy ki tarah sambhaal ke rakhungi.",
+      "start": 279.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka feedback hamare liye bahut valuable hai Kavita ji.",
+      "start": 287.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Feedback me mai kya likhu? 'Very good experience, loved receiving broken plastic'?",
+      "start": 296.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hum puri koshish karenge ki agli baar aapko aisi koi complaint ka mauka na mile.",
+      "start": 305.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Umeed toh mujhe bhi yahi thi, par umeed pe duniya kayam hai aur mera cover toot gaya.",
+      "start": 314.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haha, I am really sorry for the inconvenience once again ma'am.",
+      "start": 323.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Koi baat nahi Riya, tumhari galti nahi hai. System hi aisa hai.",
+      "start": 331.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your understanding ma'am. Kya mai aapki koi aur sahayta kar sakti hu?",
+      "start": 340.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas, abhi aur dukh bardasht nahi hoga. Bye.",
+      "start": 348.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Aapka din shubh ho, bye bye!",
+      "start": 356.0
+    }
+  ]
+}

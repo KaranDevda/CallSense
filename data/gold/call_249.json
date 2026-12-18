@@ -1,0 +1,26 @@
+{
+  "call_id": "call_249",
+  "intent": "delivery_delay",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "11868",
+    "amount": 2499,
+    "product": "cotton kurta",
+    "callback_time": "today at 8 pm",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "today at 8 pm"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 17 far from target 48"
+  ]
+}

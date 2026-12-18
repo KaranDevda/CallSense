@@ -1,0 +1,131 @@
+{
+  "call_id": "call_212",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart customer support se Riya baat kar rahi hun, main aapki kya sahayata kar sakti hun?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, mere ek order me issue hai. Order ID hai 75547 aur yeh ek bedsheet set hai jo abhi tak deliver nahi hua.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir-- mera matlab ma'am, main check kar leti hun order 75547. Ek minute dijiye please.",
+      "start": 19.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, please check kijiye. Expected date kal hi thi.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for waiting ma'am. Main dekh pa rahi hun ki aapka order 499 rupaye ka bedsheet set hai aur yeh courier hub me delayed hai.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Delayed kyun hai? Koi reason diya hai kya system me?",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji wahan local logistics issue ki wajah se thoda transit delay ho gaya hai. Aapka yeh item abhi 3 working days me mil jana chahiye.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye, mujhe yeh weekend se pehle chahiye tha. Agar nahi aayega toh mujhe cancel karna padega.",
+      "start": 59.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hun aapki pareshani ma'am. Kya main iski delivery ke liye priority request dal dun?",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan priority dal dijiye, par kya guarantee hai ki woh mil jayega?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Guarantee toh hum exact nahi de sakte kyunki courier partner ke haath me hota hai, lekin humne flag kar diya hai.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar nahi aaya toh main isko return kaise karungi ya refund kaise milega?",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar aapko deliver hone ke baad cancel karna ho, toh app se direct return request daal sakti hain, aur hamara refund policy 5-7 working days ka hai.",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur agar deliver hi nahi hua aur mujhe cancel karna pada toh?",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar raste me cancel hota hai toh automatic refund process ho jata hai 5-7 working days ke andar.",
+      "start": 117.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, aur iska koi naya status update mujhe kaise milega?",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main iska ek complaint ticket generate kar deti hun, jiska number hai T-88392.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, ticket number note kar liya maine.",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko main callback bhi arrange karwa deti hun status confirm karne ke liye. Kya main aapko aaj raat 8 baje call back kar sakti hun?",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan aaj raat 8 baje call kar lena, tab tak shayad movement pata chal jayegi.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul, aapko aaj raat 8 baje callback mil jayega hamari taraf se.",
+      "start": 166.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Perfect, thank you Riya.",
+      "start": 172.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi dhanyawad ShopKart use karne ke liye. Kya main aapki kuch aur sahayata kar sakti hun?",
+      "start": 180.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi tha. Thank you.",
+      "start": 187.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ma'am, have a good day!",
+      "start": 193.0
+    }
+  ]
+}

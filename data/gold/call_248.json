@@ -1,0 +1,25 @@
+{
+  "call_id": "call_248",
+  "intent": "address_change",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "27015",
+    "amount": 899,
+    "product": "backpack",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "27015",
+        "topic": "address_change"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

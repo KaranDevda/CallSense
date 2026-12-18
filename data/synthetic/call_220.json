@@ -1,0 +1,151 @@
+{
+  "call_id": "call_220",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Riya hai, mai aapki kya sahayta kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji namaste. Maine ek mixer grinder order kiya tha, uski delivery kal aayi thi par wo andar se poori tarah damage nikla hai ji.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh ji, mai samajh sakti hu ki aapko inconvenience hui hogi. Mai turant check karti hu. Kya aap mujhe apna registered mobile number ya order ID bata sakti hain?",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 1 2 0 1 1 aur amount tha 649 rupaye.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji. Mai 12011 order details system me verify kar rahi hu. Ek chota sa minute dijiye please.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aaram se kijiye.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, maine order dekh liya hai, mixer grinder ka order tha. Aap bata rahi hain ki wo damaged hai?",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, jarurat se jyada tuta hua hai, jar jar ho gaya hai dibba kholte hi.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut dukh hua sun kar ki aapko kharab product mila hai. ShopKart me policy ke mutabik hum replacement ya refund provide karte hain damaged items ke liye.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe refund chahiye ji, kyuki mujhe ab dusri jagah se lena padega emergency me.",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Ananya ji, aapka refund process kar sakte hain. Lekin uske liye mujhe damage ki kuch photos chahiye hongi app ke through.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Photos toh maine already click karke rakhi hain, par app me upload kaise hoga wo thoda bata dijiye.",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor. Aap ShopKart app open kijiye, My Orders me jaiye, aur order 12011 pe click karke 'Return or Replace' option select kijiye.",
+      "start": 97.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, theek hai. Return ya replace select karne ke baad kya karna hai?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Waha reason me 'Damaged product received' select karna hoga aur photos upload karne ka option aayega, waha upload kar dijiyega.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek minute, mai app khol ke dekh rahi hu... haan, mil gaya option.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut badhiya ji. Kya aap waha photos upload kar pa rahi hain?",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, ek photo toh upload ho gayi hai, dusri bhi ho rahi hai... ho gayi.",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Great! Photos successfully attach ho gayi hain system me. Mai yaha se return request raise kar deti hu.",
+      "start": 144.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitne din lagenge iska refund aane me ji?",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hamari policy ke mutabik pickup ke baad 5 se 7 working days lagte hain refund aapke original payment method me credit hone me.",
+      "start": 159.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ji, 5 se 7 din chalega bas jaldi se pickup karwa dijiye.",
+      "start": 167.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Pickup ke liye hamara delivery executive kal subah 10 baje se 1 baje ke beech me aayega aapke address par.",
+      "start": 175.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal subah theek hai, mai ghar par hi houngi.",
+      "start": 182.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine aapki complaint ke liye ek ticket number generate kiya hai, jo hai T-89421. Aap ise note kar lijiye.",
+      "start": 190.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-89421, maine likh liya hai ji.",
+      "start": 197.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut shukriya Ananya ji. Iske alawa mai aapki aur kisi baat me sahayta kar sakti hu kya?",
+      "start": 204.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi ji, aur kuch nahi chahiye, bas mera refund time par aa jaye.",
+      "start": 211.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul, aapka kaam ho jayega. ShopKart me call karne ke liye dhanyavad, aapka din shubh ho ji!",
+      "start": 218.0
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "call_id": "call_204",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart me aapka swagat hai, mera naam Riya hai. Aaj mai aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji hello, rula diya aap logo ne mujhe. Ekdum mast wali comedy ho gayi mere sath.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, kripya aap mujhe batayenge ki kya pareshani aayi hai?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pareshani nahi ji, achievement hai aapka. Maine order kiya tha ek bedsheet set, order ID hai 36446, aur 299 rupaye diye the maine.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji 36446 order number note kar liya maine, ek minute dijiye check karne ke liye.",
+      "start": 31.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan check kar lo, traffic ki aawaz aa rahi hogi thoda adjust karna, mai raste me khada hu.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji theek hai sir, background noise thoda zyada hai par mai sun paa rahi hu aapko.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Suniye suniye, bedsheet set khola toh usme dye ka daag tha, matlab pura design kharab hai.",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap keh rahe hain ki bedsheet set damaged mila hai, usme daag hain?",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah! Kya samajhdaar agent ho aap, ek baar me pakad liya ki daag ka matlab damaged hota hai.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sarcasm ke liye shukriya sir, par mai samajhti hu ki aapko aasu aa gaye honge dekh kar.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aasu nahi, hasi aa rahi hai ki 299 rupaye me mujhe modern art piece bhej diya aapne.",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir mai aapki yeh baat samajh sakti hu, aapka item return kar dete hain.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Return toh karoge hi, raste me lorry jaa rahi hai aawaz suni kya apne? Horn baj raha hai zor se.",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji horn ki aawaz aa rahi hai thodi thodi, aap safe jagah khade ho jaiye pehle.",
+      "start": 99.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Are mai theek hu, pehle aap mera refund process karo, 299 rupaye ka sawal hai.",
+      "start": 106.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, return pickup arrange ho jayegi aur 5-7 working days me aapke bank account me refund aa jayega.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5-7 working days? Wah, matlab tab tak mai usko pahan kar ghumu ya kya karu?",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir wo bedsheet hai, pahanne ke liye nahi hoti, aap bed par lagate hain.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha ji! Mujhe toh pata hi nahi tha, laga ki poncho launch kiya hai ShopKart ne.",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hahaha, nahi sir, bedding item hai.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye hasi mazaak ho gaya, ab serious baat karte hain, pickup kab hogi?",
+      "start": 148.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Pickup kal subah tak schedule kar deti hu sir, delivery executive aapse contact kar lega.",
+      "start": 155.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aur bar bar repeat na karwana pade isliye dhyan rakhna.",
+      "start": 162.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, maine aapki request note kar li hai aur system me update bhi kar diya hai.",
+      "start": 169.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Koi reference number ya complaint ID milegi kya mujhe?",
+      "start": 176.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, humara return request successfully generate ho gaya hai aur aapke registered mobile number par SMS aa jayega.",
+      "start": 184.0
+    },
+    {
+      "speaker": "customer",
+      "text": "SMS toh aa jayega par abhi call pe koi ticket number nahi de rahe kya?",
+      "start": 191.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, SMS ke zariye aapko sari details turant mil jayngi.",
+      "start": 197.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai fir, jo aapko theek lage wahi karo.",
+      "start": 204.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya mai aapki kuch aur sahayata kar sakti hu aaj?",
+      "start": 210.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi kafi tha aaj ke liye, thank you.",
+      "start": 216.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye dhanyavad sir, aapka din shubh ho!",
+      "start": 222.0
+    }
+  ]
+}

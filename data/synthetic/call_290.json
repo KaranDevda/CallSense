@@ -1,0 +1,121 @@
+{
+  "call_id": "call_290",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart support. My name is Amit. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit, actually I placed an order for my shop last night. It is a bluetooth speaker for 899 rupaye. My order id is 9 5 9 8 5.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thanks for sharing that, Sneha ji. Let me pull up order number 95985 in our system.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes please. Actually I need to change the delivery address. I accidentally put my home address instead of my shop address.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand you want to change the delivery address for the bluetooth speaker. Let me check if that is possible.",
+      "start": 31.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Will it delay the shipment? My shop opening is on Friday so I need it there.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me see the current status of your order 95985. Just give me one small moment, please.",
+      "start": 45.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, take your time.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the item is currently packed and ready to be shipped out from our warehouse.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, packed already? So can we update the address now or not?",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Since the package is already packed, our system does not allow me to directly modify the street address on this order ID.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arey yar, how is that possible? I just placed it yesterday evening!",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration, Sneha ji. Our fulfillment centers process business bulk and fast items very quickly.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "So what is the solution then? If it goes to my house, nobody will be there during shop hours.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry, I have another option for you. Once the courier partner picks it up and generates the tracking link, you can contact them directly.",
+      "start": 104.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Will the courier guy agree to change it if I call him?",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, once the out for delivery status shows up, you will get the delivery executive's phone number on SMS. You can guide him to your shop location nearby.",
+      "start": 119.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, that sounds reasonable. Is there anything else I need to do from my side?",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No other action is required right now. Keep your phone handy when the delivery day arrives.",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, I will do that. Thank you for checking this for me, Amit.",
+      "start": 144.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You're very welcome, Sneha ji. Is there anything else I can help you with today?",
+      "start": 151.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that's all. Have a good day.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a wonderful day and best wishes for your shop opening!",
+      "start": 164.0
+    }
+  ]
+}

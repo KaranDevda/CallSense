@@ -1,0 +1,32 @@
+{
+  "call_id": "call_222",
+  "intent": "address_change",
+  "secondary_intent": "payment_failure",
+  "entities": {
+    "order_id": "76277",
+    "amount": 1599,
+    "product": "study table lamp",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "76277",
+        "topic": "address_change"
+      }
+    },
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "76277",
+        "topic": "payment_failure"
+      }
+    }
+  ],
+  "tricky": "two_intents",
+  "verified": false,
+  "warnings": []
+}

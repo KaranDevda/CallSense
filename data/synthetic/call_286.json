@@ -1,0 +1,101 @@
+{
+  "call_id": "call_286",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan namaste beta. Humne ek bedsheet set order kiya tha, order number 2 0 9 9 5 hai. Usko cancel karwana hai.",
+      "start": 11.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, order cancellation ke liye request daal dete hain. Ek minute dijiye main check karti hoon.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Zaroor kariye. Waise aajkal aapka delivery service itna kharab ho gaya hai ki lagta hai aapke employees soye rehte hain.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, system thoda slow chal raha hai. Aapka 2499 rupaye ka order hai jo ki 20995 hai, sahi hai?",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, wahi amount hai. Aur zara jaldi kijiye, humein retire huye log hain, itna samay nahi hai hamare paas.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir aapka dimag kharab ho gaya hai kya? Subah subah faltu ka gussa kyu nikal rahe hain humpe?",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya kaha aapne? Yeh kya bhasha hai aapki? Humare umar ka lehaza nahi hai kya aapko?",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main bas keh rahi hoon ki aaram se baat kijiye, hum bhi insaan hain machine nahi.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hum bilkul aaram se baat kar rahe hain beta, lekin aapka tone sunke lagta hai training nahi mili hai.",
+      "start": 77.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji theek hai, aapka order cancel kar diya hai. Yeh lijiye aapka complaint ticket number T-8821.",
+      "start": 85.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Accha, aur humara jo paisa kata hai uske refund ka kya hoga? Kab tak aayega?",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Refund aapke original payment method mein 5-7 working days ke andar aa jayega sir.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai. Aur kuch karne ki zaroorat toh nahi hai na?",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, aur kuch nahi karna hai.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, dhanyawad.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya ShopKart par aaj aapki aur koi sahayta ki ja sakti hai?",
+      "start": 127.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, bas itna hi kaafi hai.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, ShopKart mein call karne ke liye shukriya, aapka din shubh rahe.",
+      "start": 140.0
+    }
+  ]
+}

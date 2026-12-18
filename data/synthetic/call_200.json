@@ -1,0 +1,81 @@
+{
+  "call_id": "call_200",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart customer care, mera naam Amit hai. Main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. Woh main Imran Sheikh bol raha hoon. Maine ek cotton kurta order kiya tha, order 31161, lekin wo maine cancel kar diya tha. Uska 3999 rupaye ka refund abhi tak nahi aaya hai.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Imran ji, main samajh sakta hoon. Aapka refund status check karne ke liye kya aap mujhe apna registered mobile number bata sakte hain?",
+      "start": 22.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, mera number hai 9876543210.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji. Ek minute dijiye, main system mein check kar raha hoon. 31161 number ka order tha na?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, wahi order hai. Teen hafte ho gaye hain shayad, mujhe thoda confusion ho raha hai ki paise kahan gaye.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh paa raha hoon ki aapka order cancel ho gaya tha aur pehle se hi ek ticket open hai T-1199.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1199? Haan, wahi ticket number hai jo mujhe message par mila tha. Lekin refund abhi tak bank account mein reflect nahi hua.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main iski priority badha deta hoon finance department mein. Iske liye humein 24 ghante ka samay chahiye hoga.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aap please check karwa dijiye. Main retired schoolteacher hoon, toh ye sab online banking mein thoda pareshan ho jata hoon.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul pareshan mat hoiye Imran ji, main samajh sakta hoon. Main khud isko follow up karunga.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur kya aap mujhe callback kar sakte hain jab ye clear ho jaye?",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, main aapko aaj raat 8 baje callback kar dunga aur update de dunga.",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut shukriya beta. Main intezaar karunga.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Imran ji, aapka ticket T-1199 update kar diya hai. Dhanyawad ShopKart mein call karne ke liye.",
+      "start": 158.0
+    }
+  ]
+}

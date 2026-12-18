@@ -1,0 +1,121 @@
+{
+  "call_id": "call_241",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya madad kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello madam, main Deepak Yadav bol raha hoon. Ek order kiya tha maine.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Deepak ji, namaskar. Aapka order ke baare mein janna hai, order ID bata sakte hain aap?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan order ID hai mera 5 4 9 1 8.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, main check kar rahi hoon order 54918. Yeh ek mixer grinder hai, 499 rupaye ka, right?",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, wahi mixer grinder hai. Road par hoon main, thoda aawaz aa raha hoga traffic ka.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, main sun sakti hoon aapko. Bataiye kya help chahiye is order mein?",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe iska address change karwana hai madam. Address change karna hai.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, address change ho jayega. Naya address bataiye aap.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Naya address note kijiye, flat 402, Sunshine Apartments, MG Road.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, main address system mein note kar leti hoon. Flat 402, Sunshine Apartments, MG Road, hai na?",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji haan ji, wahi hai. Flat 402, Sunshine Apartments, MG Road.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka pin code kya hai naye address ka sir?",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pin code hai 4 0 0 0 5 3.",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Okay, 400053. Main update kar deti hoon.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Address change ho jayega na time par? Delivery se pehle?",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, dispatch hone se pehle address update ho raha hai toh naye address par hi deliver hoga.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ek baar confirm kar dijiye ki address badal gaya hai kya.",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar rahi hoon system mein... haan ji sir, address successfully update ho gaya hai.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut accha, thank you madam.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Most welcome sir. Kya main kuch aur bhi help kar sakti hoon aapki?",
+      "start": 131.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi address change karwana tha. Thank you.",
+      "start": 138.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Deepak ji, ShopKart me call karne ke liye dhanyawad. Aapka din shubh ho!",
+      "start": 144.0
+    }
+  ]
+}

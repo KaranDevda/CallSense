@@ -1,0 +1,201 @@
+{
+  "call_id": "call_258",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "namaskar ShopKart customer care se Amit baat kar raha hoon, main aapki kya sahayata kar sakta hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "namaskar ji. maine ek mixer grinder order kiya thaa, order id hai 59922. 3999 rupaye ka payment bhi kar diya thaa. abhi tak refund nahi mila.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji Meera ji, main check kar leta hoon. 3999 rupaye ka refund. ek minute dijiyega.",
+      "start": 20.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan ji, jaldi kijiye. kitne din lagte hain aapke waha paise wapas aane mein?",
+      "start": 29.0
+    },
+    {
+      "speaker": "agent",
+      "text": "maiyum-- mam hamari policy ke anusar refund 5-7 working days ke andar credit ho jata hai account mein.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5-7 working days? arey wah! mujhe laga aapke yaha aane mein courier se bhi zyada time lagta hai.",
+      "start": 47.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam, main samajh sakta hoon aapki pareshani. main system mein status check kar raha hoon.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "kisi ko toh samajh hai yaha par. warna baaki sab toh bas computer ke aage baithe rehte hain.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam, aapka order 59922 ka return request 3 din pehle approve ho gaya thaa.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "wo toh mujhe bhi pata hai ki approve ho gaya thaa. par bank account mein paise kab aayenge, wo bataiye.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam, wahi dekh raha hoon. yaha par show ho raha hai ki hamari taraf se transfer initiate kar diya gaya hai.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "initiate karne se kya hota hai? pet thodi bhar jayega mera initiate karne se. bank mein dikhna bhi toh chahiye na.",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "bilkul mam, aapka point sahi hai. kabhi kabhi bank processing mein 24 se 48 ghante aur lag jate hain.",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "waah re waah! matlab ab bank ki galti hai. matlab aapki taraf se sab badhiya, bas bank hi nikamma hai.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "nahi mam, main aisa nahi bol raha hoon. bank apni taraf se process kar raha hoga.",
+      "start": 127.0
+    },
+    {
+      "speaker": "customer",
+      "text": "chaliye chodiye yeh sab. mujhe aapke senior se baat karni hai. aapke bas ka nahi lag raha hai mujhe.",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam, main aapki call ko apne supervisor ke paas transfer kar sakta hoon. ek chota sa ticket number note kar lijiye, T-9821 hai.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-9821, theek hai. ab jaldi se transfer kijiye supervisor ko.",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam, main hold par rakh raha hoon, kripya line par bane rahiye.",
+      "start": 162.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan haan, baithi hoon line par hi. aur kahan jaungi.",
+      "start": 171.0
+    },
+    {
+      "speaker": "agent",
+      "text": "dhanyawad wait karne ke liye mam, mere supervisor abhi busy hain, kya main aapki madad jaari rakh sakta hoon?",
+      "start": 180.0
+    },
+    {
+      "speaker": "customer",
+      "text": "phir se wahi kahani! jab dekho tab senior busy hi rehte hain. aap hi bataiye phir kya status hai.",
+      "start": 189.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam, jaise maine bataya ki 5-7 working days ke andar aapke account mein 3999 rupaye aa jayenge.",
+      "start": 198.0
+    },
+    {
+      "speaker": "customer",
+      "text": "aur agar nahi aaye toh? phir kya karenge aap log?",
+      "start": 207.0
+    },
+    {
+      "speaker": "agent",
+      "text": "agar 7 working days ke baad bhi nahi aate hain, toh aap isi ticket T-9821 par dobara call kar sakti hain aur hum turant investigation raise kar denge.",
+      "start": 216.0
+    },
+    {
+      "speaker": "customer",
+      "text": "chaliye theek hai. itna toh aapne theek se bata diya.",
+      "start": 225.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam, kya main aapka registered phone number bhi verify kar sakta hoon security ke liye?",
+      "start": 233.0
+    },
+    {
+      "speaker": "customer",
+      "text": "mera number hai 9876543210. ab aur kya kya batau?",
+      "start": 242.0
+    },
+    {
+      "speaker": "agent",
+      "text": "shukriya mam, detail match ho gayi hai. aapka order 59922 ka refund process mein hai.",
+      "start": 251.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan, wo toh pehle hi bata chuke hain aap. koi nayi baat ho toh bataiye.",
+      "start": 260.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam, bas yahi update dena tha ki aapka paisa secure hai aur jald hi mil jayega.",
+      "start": 269.0
+    },
+    {
+      "speaker": "customer",
+      "text": "theek hai Amit ji. aapka baat karne ka tarika achha hai, isliye zyada gussa nahi aa raha hai mujhe.",
+      "start": 278.0
+    },
+    {
+      "speaker": "agent",
+      "text": "bohot bohot dhanyawad mam, aapka patience bohot accha hai.",
+      "start": 286.0
+    },
+    {
+      "speaker": "customer",
+      "text": "bas pais waqt par aa jaye toh aur accha lagega.",
+      "start": 295.0
+    },
+    {
+      "speaker": "agent",
+      "text": "bilkul mam, hum puri koshish karenge ki aapko koi asuvidha na ho.",
+      "start": 303.0
+    },
+    {
+      "speaker": "customer",
+      "text": "chaliye theek hai, agar aur kuch nahi hai toh main phone rakhun?",
+      "start": 312.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam, kya main jaan sakta hoon ki ShopKart ki taraf se main aapki koi aur sahayata kar sakta hoon?",
+      "start": 321.0
+    },
+    {
+      "speaker": "customer",
+      "text": "nahi ji, aur koi sahayata nahi chahiye. bas mera paisa wapas dilwa dijiye.",
+      "start": 329.0
+    },
+    {
+      "speaker": "agent",
+      "text": "bilkul mam, aapka din shubh ho, ShopKart me call karne ke liye dhanyawad.",
+      "start": 338.0
+    }
+  ]
+}

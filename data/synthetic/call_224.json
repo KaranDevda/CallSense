@@ -1,0 +1,101 @@
+{
+  "call_id": "call_224",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support se Riya bol rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, mera ek payment fail ho gaya hai aur account se paise cut gaye hain. Bahut pareshani ho rahi hai.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajh sakti hoon ki aapko asuvidha hui hai. Kripya aap mujhe apna order ID ya registered mobile number bata sakte hain?",
+      "start": 20.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 34832, aur yeh ek bedsheet set ke liye tha.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya Rohan ji, details confirm karne ke liye. Main check kar rahi hoon system mein... Ji, mujhe order 34832 dikh raha hai.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan toh isme 2,499 rupaye mere bank account se debited ho gaye hain, lekin order place nahi hua.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main dekh sakti hoon ki payment gateway par yeh transaction pending state mein atak gaya hai sir.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh ab mera paisa wapas kab tak milega? Main retired teacher hoon, yeh sab digital transactions mein mujhe dar lagta hai.",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap chinta mat kijiye Rohan ji. Aise cases mein bank ke rules ke mutabiq automatic refund 5 se 7 working days ke andar process ho jata hai.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, par agar 7 din mein nahi aaya toh main kiske paas jaunga?",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar 7 working days mein amount aapke account mein credit nahi hota hai, toh aap ishi order ID ke sath dobara contact kar sakte hain.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya aap iska ek complaint number de sakti hain taaki mere paas proof rahe?",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka complaint ticket number hai T-98421. Main ise note kar liya hai.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai T-98421. Kya aap mujhe confirm kar sakti hain ki paisa mere hi account mein aayega na?",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, jo source account se amount kata hai, usi mein 5-7 working days mein refund wapas aa jayega.",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye, theek hai. Aapne baat acche se samjhayi, shukriya.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bahut swagat hai Rohan ji. Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, bas itna hi tha. Dhanyawad.",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, aapka din shubh rahe!",
+      "start": 158.0
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "call_id": "call_229",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart customer support me aapka swagat hai, mera naam Riya hai. Me aapki kya help kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am calling about a refund status for my recent order. My order id is 23930.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, 23930 order id ke liye me check kar leti hu. Ek minute dijiye please.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, take your time.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for waiting. Me dekh pa rahi hu ki ye order ek phone cover ka tha jo ki 1299 rupaye ka tha.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Correct, vo return pickup ho gaya tha 3 din pehle. Uska refund abhi tak credit nahi hua.",
+      "start": 31.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Acha, aapka return pickup successfully ho chuka hai aur warehouse me receive bhi ho gaya hai.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan to refund kab tak aayega mere account me?",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, hamara standard refund policy 5 to 7 working days ka hota hai from the date of warehouse inspection.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, toh aaj kitne din ho gaye?",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aaj warehouse receive ko hue 4 working days complete hue hain ji.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh matlab 3 din aur lagenge?",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, maximum 3 working days ke andar aapke original payment source me amount credit ho jayega.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Konse payment method me aayega? UPI ya bank account?",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the mode. Aapne PhonePe UPI se payment kiya tha na? Usi pe jayega.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan PhonePe se kiya tha. Theek hai fir.",
+      "start": 94.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, aur kuch janna chahenge aap is order ke baare me?",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi status check karna tha. Agar 7 days me nahi aaya toh kya karu?",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar 7 working days ke baad bhi nahi aaye toh aap dobara call kar sakte hain ya fir app se chat support use kar sakte hain.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay got it. Thanks for the quick update.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka welcome hai ji. Kya me aapki kisi aur cheez me help kar sakti hu?",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Have a good day.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho!",
+      "start": 140.0
+    }
+  ]
+}

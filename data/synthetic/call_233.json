@@ -1,0 +1,111 @@
+{
+  "call_id": "call_233",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Amit. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit. Oh, you know, just living the dream. Waiting for a package that was supposed to arrive three days ago.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry for the delay, ma'am. Let me check this right away for you. Can I please have your registered phone number or order ID?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, the order ID is 96050. It is a bedsheet set worth 3999 rupaye, if that helps speed things up.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Ananya ji. Let me pull up order number 96050 in our system.",
+      "start": 31.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please do. I am just thrilled that my bedroom aesthetic is currently sitting in some warehouse gathering dust.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see why you are upset. Let me check the exact status with our delivery partner... ek minute dijiye.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time. Not like I have guests coming over or anything.",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for holding. I see that the package reached the local hub yesterday morning, but it got stuck due to unexpected transit delays.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ah, 'unexpected transit delays'. My favorite sci-fi phrase. Is there any actual human being handling this, or is it just floating in the ether?",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration, ma'am. I am escalating this priority-wise with our logistics team right now.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Well, color me impressed. Will it actually arrive this week, or should I start planning to weave my own threads?",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have raised a high-priority ticket for your delivery. Your ticket number is T-84921.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wonderful. Another ticket to frame on my wall. And when is it actually reaching my doorstep?",
+      "start": 104.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The courier partner has assured us that out for delivery will happen by tomorrow morning.",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Tomorrow morning. Okay, I have heard that before, but I will hold you to it.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I will personally track this shipment and arrange a callback for you today at 8 pm to confirm the dispatch update.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "At least someone is making an effort. I appreciate that.",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your patience and understanding, Ananya ji. Is there anything else I can help you with today?",
+      "start": 143.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Just hoping to see that delivery guy tomorrow. Goodbye.",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for choosing ShopKart, have a nice day!",
+      "start": 158.0
+    }
+  ]
+}

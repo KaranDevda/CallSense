@@ -1,0 +1,91 @@
+{
+  "call_id": "call_249",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Welcome to ShopKart customer care, my name is Amit. How may I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit, yaar I am so frustrated with this delivery. I ordered a cotton kurta and it is stuck for days.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can understand your frustration sir. Let me check this for you right away. Can you please share your order ID or registered phone number?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, the order ID is 11868. Amount was 2,499 rupaye.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing the order ID Imran ji. Let me pull up the details for your cotton kurta order.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please check fast na, it was supposed to arrive by yesterday. My college fest is coming up and I need it badly.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am checking the system now. It looks like there is a slight transit delay from our courier partner's end.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Slight delay? It has been sitting at the local hub since four days! Every time I check the tracking, it says out for delivery tomorrow.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely agree, that is not acceptable. Let me raise a priority escalation with the logistics team right now.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Will that actually work? Or is it just another formality? Because last time I called, nobody did anything.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No sir, I am personally taking ownership of this. I am registering a formal complaint under ticket number T-1249 for this delay.",
+      "start": 73.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, fine. T-1249. When will it actually reach my doorstep?",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The courier agent will attempt delivery today at 8 pm. I have marked it urgent with the delivery hub manager.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Promise? If it doesn't come today at 8 pm, I am going to cancel the whole thing and demand a full refund.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand your anger. I am giving you my word that the team will expedite it. Can I help you with anything else today?",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, just make sure it arrives today. Thanks, bye.",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for shopping with ShopKart. Have a nice day.",
+      "start": 116.0
+    }
+  ]
+}

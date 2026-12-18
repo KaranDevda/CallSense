@@ -1,0 +1,111 @@
+{
+  "call_id": "call_271",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Riya hai, mai aapki kya sahayata kar sakti hu?",
+      "start": 2.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, main Kavita Joshi bol rahi hoon. Mera ek payment issue ho gaya hai. Maine ek cotton kurta order kiya tha order ID 10474, aur amount tha 2,499 rupaye.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Kavita ji, mai samajh sakti hu. Order ID 10474 aur amount 2,499 rupaye, cotton kurta ke liye. Mai details check kar leti hu, ek minute dijiye.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, check kariye. Paisa mere account se cut gaya hai lekin app par dikha raha hai ki payment failed ho gaya.",
+      "start": 27.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maine check kiya hai. Aapka order ID 10474 hai, right? Aur aapka registered phone number wahi hai na jisse aapne call kiya hai?",
+      "start": 36.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, registered number yahi hai. Lekin mera payment katne ka message bhi aa gaya bank se, fir bhi order confirm nahi hua.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa kabhi kabhi bank server delay ki wajah se hota hai Kavita ji. Main system me dekh rahi hu ki transaction pending status me atka hua hai.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh ab kya hoga? Mera paisa wapas aayega ya order place hoga?",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar payment gateway se confirmation nahi mila, toh yeh amount automatic aapke source account me 3 se 5 working days ke andar refund ho jata hai.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Par mujhe woh cotton kurta chahiye tha, agar main dobara order karu toh pehle wale paise ka kya hoga?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap chahe toh naya order place kar sakti hain. Aur jo pehla amount kata hai, agar woh settle nahi hua toh bank ke through aapke account me pura refund mil jayega.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main dobara order kar lungi. Lekin iska koi reference number ya ticket milega kya mujhe?",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, bilkul. Main is payment failure ke liye ek complaint raise kar deti hu jiska ticket number T-1271 rahega.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai T-1271 note kar liya maine. Mera pehle ka bhi ek open ticket hai T-1270, kya woh bhi isse linked hai?",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar leti hu T-1270 ko bhi... ji, woh ek alag delivery query ke liye tha jo ki resolve hone hi wala hai.",
+      "start": 123.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha theek hai, mujhe bas yhi confirm karna tha ki mera 2,499 rupaye doobega nahi na?",
+      "start": 131.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi Kavita ji, ShopKart par aapka paisa 100 percent secure hai. Agar transaction fail hota hai, toh refund hamari policy ke mutabiq 5-7 working days me process ho jata hai.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay Riya, thank you so much for the clarification.",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai ji. Kya mai aapki koi aur sahayata kar sakti hu iske alawa?",
+      "start": 156.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur koi help nahi chahiye. Sab clear ho gaya.",
+      "start": 163.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Kavita ji. ShopKart me call karne ke liye dhanyavad, aapka din shubh ho!",
+      "start": 170.0
+    }
+  ]
+}

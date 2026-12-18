@@ -1,0 +1,106 @@
+{
+  "call_id": "call_242",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, namaste. Voh main Priya bol rahi hoon, mere bete ke liye ek saman mangaya tha lekin abhi tak mila nahi hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Namaste ma'am. Main zaroor aapki madad karungi. Kya aap mujhe apna registered phone number ya order id de sakti hain?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id toh beta mujhe yaad nahi aa raha hai, ek minute main diary mein dekh leti hoon. Haan, yeh hai 3 6 0 3 4.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya ma'am. 36034. Ek second dijiye, main system mein check kar leti hoon.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta. Voh mixer grinder mangaya tha usne, kitchen ka kaam ruka hua hai sab ka.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh pa rahi hoon, order hai 1599 rupaye ka ek mixer grinder. Ma'am yeh order kal hi deliver hona tha lekin thoda delay ho gaya hai courier partner ki taraf se.",
+      "start": 49.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre beta, kal hi bola tha parso aayega, abhi tak aaya nahi. Beta bahut pareshan ho gaya hai, bolta hai kab aayega?",
+      "start": 59.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon ma'am ki aapko asuvidha ho rahi hai. Lekin chinta mat kijiye, order out for delivery ho chuka hai aaj subah hi.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, sach mein? Aaj hi aa jayega kya? Varna beta mera dimaag kha jayega ki kahan se saman mangaya.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji ma'am, bilkul aaj shaam tak delivery agent aapke ghar pahunch jayega. Uska number bhi main aapko message par bhej deti hoon.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bohot achhi baat hai beta. Aur agar nahi aaya toh phir kya karenge?",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar aaj nahi aaya ma'am, toh main ek nayi complaint darj kar deti hoon jisse priority par delivery ho jayegi.",
+      "start": 104.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, complaint number de dena taaki main apne bete ko bata sakoon.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main ek ticket create kar deti hoon. Aapka ticket number hai T-1241. Aap ise note kar lijiye.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1241. Theek hai beta, maine likh liya hai diary mein.",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achha ma'am. Kya main aapki kuch aur sahayata kar sakti hoon is vishay mein?",
+      "start": 137.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, bas yahi pata karna tha ki kab tak aayega. Aapne bata diya toh ab tasalli ho gayi.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am. ShopKart se baat karne ke liye dhanyawad. Aapka din shubh ho.",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shukriya beta, namaste.",
+      "start": 160.0
+    }
+  ]
+}

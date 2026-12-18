@@ -1,0 +1,141 @@
+{
+  "call_id": "call_269",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji. Dekhiye main bahut pareshan ho gayi hoon. Yeh mera pehla baar online order tha ShopKart se aur mujhe kuch samajh hi nahi aa raha hai.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Fatima ji, main samajh sakti hoon aapka frustration. Pehli baar thoda confusing lag sakta hai app. Main poori madad karungi aapki. Aap mujhe apna registered phone number ya order ID bata sakti hain?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID toh mere paas hai ek message mein. Woh number hai 4 5 2 6 3 aur maine ek cotton kurta mangwaya tha jo ki 299 rupaye ka tha.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Fatima ji, order ID 45263 verify ho gaya hai. Cotton kurta, amount 299 rupaye. App mein aapko kya problem aa rahi hai bataiye?",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Problem yeh hai ki jo aapke pehle wale customer care executive the na, unka behavior bilkul theek nahi tha. Maine sirf itna pucha ki mera kurta kab aayega, toh woh gussa karne lage aur bole ki app mein check karo.",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, main yeh sunkar bahut sharminda hoon Fatima ji. Hamare agents ko polite rehna chahiye. Aapka experience kharab raha, iske liye main aapse maafi chahti hoon.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh! Itni badtameezi se baat ki unhone. Main toh dar hi gayi thi. Pehli baar call kiya aur aisi treatment mili. Mujhe us agent ke khilaaf formal complaint karni hai.",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Fatima ji, aapka haq banta hai complaint karne ka. Main abhi aapki complaint register kar deti hoon us agent ke against. Ek minute dijiye mujhe.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan kariye na. Aur mujhe yeh bhi batao ki yeh app kitna mushkil kyu hai? Main screen par touch karti hoon toh kuch aur hi khul jata hai.",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon, kabhi-kabhi interface naye users ke liye thoda complex ho jata hai. Call ke baad main aapko ek SMS bhejungi jisme app use karne ka simple guide hoga.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bhej dena please. Aur yeh jo kurta hai 299 rupaye ka, yeh kab tak milega mujhe? Woh rude wale bhaiya ne toh yeh bhi nahi bataya thik se.",
+      "start": 138.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar leti hoon system mein order status. Aapka yeh cotton kurta order 45263 abhi dispatch ho chuka hai aur kal shaam tak aapke address par deliver ho jayega.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye yeh toh achhi khabar hai ki kal aa jayega. Lekin us agent ki shikayat ka kya? Kya mujhe koi ticket number milega?",
+      "start": 162.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, bilkul. Aapki complaint ke liye maine ek ticket generate kar diya hai. Aapka ticket number hai T-8942.",
+      "start": 174.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8942, theek hai. Note kar liya maine. Is ticket ke baad ab aage kya hoga?",
+      "start": 185.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is ticket number ke through hamara supervisor team us call recording ko sunegi jo aapne pehle ki thi, aur us agent par anushasnatmak karyawahi yaani disciplinary action liya jayega.",
+      "start": 196.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha hai, aise logo ko training honi chahiye ki customer se kaise baat karte hain. Main toh bas darr gayi thi.",
+      "start": 208.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bilkul fikar mat kariye Fatima ji. ShopKart apne customers ki respect ko sabse upar rakhta hai. Future mein aapko aisi koi problem face nahi karni padegi.",
+      "start": 218.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji. Aapne achhe se baat ki, mujhe thoda shanti mili. Pehle wale agent ki wajah se mood kharab ho gaya tha.",
+      "start": 228.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you so much for your kind words, Fatima ji. Main aapke anubhav ko behtar banane ki poori koshish karungi.",
+      "start": 238.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur haan, woh order wala jo aapne bataya ki kal aayega, agar koi problem hui toh main yahi number par call karun na?",
+      "start": 248.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, aap kabhi bhi is number par call kar sakti hain ya app ke help section se bhi chat kar sakti hain.",
+      "start": 258.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe app chalana nahi aata toh main call hi kar lungi agar zarurat padi toh.",
+      "start": 268.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi, hum aapki help ke liye 24/7 yahan available hain. Kya main aapki koi aur sahayata kar sakti hoon?",
+      "start": 277.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur kuch nahi chahiye. Mera kaam ho gaya.",
+      "start": 286.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya ShopKart me call karne ke liye. Aapka din shubh ho, Namaste!",
+      "start": 294.0
+    }
+  ]
+}

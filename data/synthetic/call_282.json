@@ -1,0 +1,91 @@
+{
+  "call_id": "call_282",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart customer support, my name is Pooja. How can I help you today sir?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan hello, bhai mera bulk shipment ka kya hua? main Aditya Rao bol raha hu, shop owner from Pune.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Aditya sir, main check kar leti hu. Aap apna order ID ya registered mobile number bata sakte hai please?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID toh mujhe yaad nahi aa raha hai exact, par maine order 1,299 rupaye ka kiya tha packing material ke liye, order ID 847291 ho sakta hai.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute hold kijiye sir, main 847291 check karti hu system mein.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi karo, mere shop ka stock khatam ho raha hai aur customer log wait kar rahe hai.",
+      "start": 37.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, maine 847291 search kiya, par ye number hamare database mein nahi dikh raha hai. Aapko confirmation SMS mila tha kya?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "SMS? Arre mujhe toh mail aaya tha... ruko ek second... email me likha hai... Blinkit ya BigBasket... arre yaar!",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir?",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek minute, ye toh Blinkit ka email hai bhai! Maine galti se ShopKart laga diya kya?",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, ye ShopKart hai. Aapne galat number dial kar diya hai shayad.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh shit! Mujhe laga ye grocery wholesale wala app hai. Sorry madam, main wrong number pe phone lagaya.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, hota hai. Aap Blinkit ka customer care check kar lijiye.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan thik hai, thank you, sorry for wasting time.",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No problem sir. Is there anything else I can help you with regarding ShopKart today?",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi nahi, ShopKart pe mera koi order nahi hai. Bye.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a good day sir!",
+      "start": 108.0
+    }
+  ]
+}

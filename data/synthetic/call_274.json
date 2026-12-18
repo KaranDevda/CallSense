@@ -1,0 +1,141 @@
+{
+  "call_id": "call_274",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart me aapka swagat hai. Mera naam Riya hai, mai aapki kya sahayta kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta... haan ji, mera ek order hai 5 3 1 1 3, ek backpack mangaya tha maine 299 rupaye ka, par na mujhe uska address change karwana hai, mera transfer ho gaya hai purane ghar se.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, mai samajh sakti hu. Address change ke liye main aapki puri sahayta karungi. Ek minute dijiye, mai system me order check kar leti hu.",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, aaram se dekhiye. Aur ek aur baat thi, pichli baar jab maine phone kiya tha na, toh waha jo aapse baat kar rahe the, unhone mera phone kaat diya tha beech me hi. Mujhe wo bilkul achha nahi laga.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, mujhe bohot khed hai ki aapko aisi pareshani ka samna karna pada Priya ji. Aapki wo shikayat bhi mai yahan note kar rahi hu.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, customer care wale aise beech me phone kaat denge toh hum jaise buzurg log kahan jayenge bataiye? Bahut bura laga mujhe.",
+      "start": 53.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Apki baat bilkul sahi hai ji, aur mai iske liye maafi chahti hu. Maine aapka order number 53113 screen par dekh liya hai. Backpack hai 299 rupaye ka.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wahi. Abhi wo raste me hai kya? Mera naya address likh lijiye aap please.",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji order abhi transit me nahi gaya hai, warehouse me hi hai. Isliye address update ho jayega. Aap mujhe apna naya address bata dijiye.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Naya address hai... Flat number 4 B, Lotus Apartment, MG Road, Pune - 4 1 1 0 0 1.",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek baar mai address repeat kar deti hu ji. Flat 4 B, Lotus Apartment, MG Road, Pune, pin code 411001. Yehi hai na?",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, bilkul sahi. Yahi address hai.",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achha. Maine system me address update kar diya hai. Ab ye order aapke is naye pate par hi deliver hoga.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shukriya beta. Aur wo jo pichle agent ne phone kaata tha, uska kya? Uske liye kuch kiya aapne?",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maine uski bhi complaint darj kar di hai aur ek ticket number generate ho gaya hai, T-45892. Isse hum us call ki bhi jaanch karenge.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-45892... theek hai, maine note kar liya hai. Ye zaroor dekh lena ki dobara na ho aisa.",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, hum puri koshish karenge ki aage se aisi koi bhi dikhkat na aaye. Hamare liye aapki santushti sabse pehle hai.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, umeed toh yahi hai. Waisemera address update hone ka koi message aayega kya mobile par?",
+      "start": 169.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, jaise hi yahan se request poori tarah process hogi, aapko registered mobile number par SMS mil jayega.",
+      "start": 178.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna samay lagega isme? Kal tak ho jayega na?",
+      "start": 186.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji kal shaam 6 baje tak aapka naya address system me permanently reflect karne lagega.",
+      "start": 195.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, aapne acche se baat ki uske liye dhanyawad.",
+      "start": 203.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi bohot shukriya Priya ji. ShopKart me call karne ke liye dhanyawad.",
+      "start": 211.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, namaste.",
+      "start": 218.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Namaste ji. Kya mai aapki kisi aur baat me sahayta kar sakti hu aaj?",
+      "start": 226.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur kuch nahi chahiye. Bus yahi kaam tha.",
+      "start": 233.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut-bahut dhanyawad. Aapka din shubh rahe!",
+      "start": 241.0
+    }
+  ]
+}

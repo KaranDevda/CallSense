@@ -1,0 +1,81 @@
+{
+  "call_id": "call_245",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer care se main Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre suno yaar, mera refund abhi tak kyon nahi aaya? Main kab se pareshan hoon.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main samajh sakti hoon ki aapko asuvidha hui hai. Kripya aap mujhe apna order ID bataiye taaki main check kar sakoon.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 63044 aur mera product cotton kurta tha jo maine return kiya tha.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya order ID batane ke liye. Ek minute dijiye, main system mein check kar leti hoon.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi karo na yaar, kitna time lagate ho. 3999 rupaye ka mamla hai.",
+      "start": 37.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Pooja ji, aapka return warehouse par mil gaya hai quality check ke baad.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh phir paisa account mein kab aayega? Kal college ke fest ke liye shopping karni hai.",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ke refund policy ke mutabiq, amount aapke original payment source mein 5 se 7 working days ke andar credit ho jayega.",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha theek hai, agar 7 din mein nahi aaya na toh dekhna.",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka ticket number share kar deti hoon T-8842, jisse aap status track kar sakti hain.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai note kar liya maine.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hoon?",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha, thank you.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyavad, aapka din shubh rahe.",
+      "start": 98.0
+    }
+  ]
+}

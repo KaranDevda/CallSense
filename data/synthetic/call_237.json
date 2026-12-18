@@ -1,0 +1,141 @@
+{
+  "call_id": "call_237",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart mein aapka swagat hai, mera naam Pooja hai, main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji madam, main Manoj Tiwari bol raha hoon. Mera shop hai local area mein, maine 76412 order kiya tha ek steel water bottle, 1299 rupaye ka, par abhi tak aaya nahi hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, main check kar leti hoon. Aapka registered phone number bataiye verification ke liye.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Number hai 9876543210. Ek minute, yeh delivery late kyun ho rahi hai, mere shop ke customers poochh rahe hain.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji thank you, details match ho gayi hain. Order 76412 ke liye steel water bottle, 1299 rupaye ka --",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wahi, wohi bottle jo bulk mein mangaana tha pehle check karne ke liye.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main dekh sakti hoon ki iska shipping thoda delay ho gaya hai courier partner ki taraf se.",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Courier partner ki taraf se? Madam roz wahi excuse dete hain log. Mera business ka nuksaan ho raha hai.",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapki pareshani, ji.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aise kaam nahi chalega na, aap log date badalte ja rahe ho.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "System mein dikha raha hai ki next two days mein deliver ho jana chahiye.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Two days? Pehle bhi yahi bola tha. Mujhe abhi ke abhi baat karni hai kisi senior se, aapke supervisor ko phone dijiye.",
+      "start": 83.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, main samajhti hoon ki aapko gussa aa raha hai, par aap thoda sabra rakhiye na.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sabra ka time nikal gaya, shop ke liye saman time pe nahi aayega toh main kya karunga? Supervisor se baat karao jaldi.",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki yeh complaint note kar leti hoon system mein.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Complaint note karne se kya hoga? Mera ticket number do aur supervisor ko line pe lo.",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka complaint ticket number hai T-1236.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1236 thik hai, par mujhe abhi senior officer se connect karke do.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main yahan se update bhej deti hoon ki priority delivery ho jaye.",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Priority delivery roz bolte ho aap log. Main bol raha hoon supervisor se baat karao, rules nahi pata kya?",
+      "start": 144.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki baat bilkul samajh rahi hoon, par main khud hi aapki poori sahayata karne ki koshish kar rahi hoon.",
+      "start": 152.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapki sahayata se order thodi aa jayega aaj. Mujhe senior ke bina yeh call band nahi karna.",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Courier boy ka number main aapko SMS par bhej deti hoon, aap unse direct baat kar lijiye.",
+      "start": 168.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Courier wala phone nahi uthata hai, tabhi toh aapko call kiya hai. Aap mere supervisor ko phone do na yaar.",
+      "start": 175.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapke liye ek aur request raise kar deti hoon jaldi delivery ke liye.",
+      "start": 183.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ticket T-1236 par action lo jaldi. Aur kuch help chahiye nahi mujhe abhi.",
+      "start": 191.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki aur koi sahayata kar sakti hoon aaj?",
+      "start": 198.0
+    }
+  ]
+}

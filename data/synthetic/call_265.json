@@ -1,0 +1,161 @@
+{
+  "call_id": "call_265",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am Sneha Iyer. I run a small stationery shop and I am calling regarding an order I placed for my business stock.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hello Ms. Iyer. I can certainly help you with your business order. Could you please share your order I D or registered phone number?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, my order ID is 1 5 9 2 9.",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you. Let me pull up order 15929 on my screen. One moment please.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time. It was a study table lamp that I had ordered for resale.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I see the details here. Study table lamp, order number 15929, amounting to 299 rupaye. You mentioned it was for resale?",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, exactly. But actually I cancelled that item before it shipped because my customer changed their requirement.",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ah, I understand. So you are calling to check the refund status for this cancelled order?",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Spot on. I want to know when the 299 rupaye will reflect back in my business account.",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the refund status for order 1 5 9 2 9 right now. Bear with me for a few seconds.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, no problem.",
+      "start": 87.0
+    },
+    {
+      "speaker": "agent",
+      "text": "According to our system, the cancellation was processed successfully on our end yesterday morning.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, so when can I expect the amount to hit my bank?",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "As per ShopKart standard refund policy, all refunded amounts take 5 to 7 working days to reflect in the original payment method.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 to 7 working days. Does that include weekends or only business days?",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "That is 5 to 7 working days, excluding Saturdays and Sundays and bank holidays.",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Understood. So if I cancelled it yesterday, that means by next week middle it should come through.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, exactly. You should see the 299 rupaye credited by next Wednesday or Thursday at the latest.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright. Since I am buying for my shop regularly, is there any separate business support desk I should use next time?",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "We do have a dedicated business tier for bulk buyers, but this general helpline can also handle your inquiries seamlessly.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That is good to know. Thank you for clarifying.",
+      "start": 167.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are very welcome, Ms. Iyer. Let me also generate a service ticket for this inquiry so you have a reference number.",
+      "start": 175.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, that would be great. Please do that.",
+      "start": 182.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have created ticket number T-8841 for your refund status check.",
+      "start": 190.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Got it, T-8841. I have noted it down.",
+      "start": 197.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Wonderful. Is there anything else I can assist you with today regarding your ShopKart account or other orders?",
+      "start": 205.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No Riya, that covers everything I needed. Thanks for your prompt help.",
+      "start": 213.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It was a pleasure speaking with you. Thank you for choosing ShopKart, and have a wonderful day ahead!",
+      "start": 221.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you, bye.",
+      "start": 228.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Goodbye!",
+      "start": 232.0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "call_id": "call_227",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "42201",
+    "amount": 2499,
+    "product": "bedsheet set",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R8",
+      "evidence_quote": "Aapka bhi bahut dhanyawad ShopKart call karne ke liye, have a good day sir.",
+      "turn_index": 22
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "42201",
+        "topic": "cancellation"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 23 far from target 51"
+  ]
+}

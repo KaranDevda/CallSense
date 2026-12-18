@@ -1,0 +1,111 @@
+{
+  "call_id": "call_246",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste ji. Dekho mera dimaag kharaab ho gaya hai. Maine pehli baar kuch order kiya tha app se aur ye log pagal bana rahe hain.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajh sakti hoon ki aap pareshan hain. Kripya aap apna order id ya registered mobile number bata sakte hain taaki main check karun?",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id hai 5 5 5 5 4. Ek bedsheet set mangwaya tha 1 2 9 9 rupaye ka, abhi tak aaya nahi hai!",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Dhanyawaad Vikram ji, main check kar rahi hoon order id 55554, jisme bedsheet set hai 1,299 rupaye ka.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi! App mein dikha raha hai ki out for delivery par kal se wahi ruka hua hai. Kya mazaak hai ye?",
+      "start": 34.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh pa rahi hoon ki delivery partner ke end par kuch delay ho gaya hai logistic issue ki wajah se.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe ye sab reason nahi sunna bhai, mujhe kal shaam tak chahiye tha, abhi tak kyun nahi mila?",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka dard samajhti hoon sir, aapka order aaj hi local hub tak pahunch gaya hai aur kal tak deliver ho jayega pakka.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal tak matlab kab? Subah ya shaam? Main ghar par nahi rahunga to kya hoga?",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Delivery boy aapko aane se pehle call karega sir, aap bilkul chinta mat kijiye.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehle bhi yehi bola tha inhone, par koi phone nahi aaya. Bahut bekaar app hai ye.",
+      "start": 76.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapke liye yahan se priority delivery mark kar deti hoon aur ek complaint bhi raise kar rahi hoon.",
+      "start": 83.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Complaint ka number kya hai? Mujhe note karwana padega.",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-8942. Isse aap track kar sakte hain app ke madhyam se.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar kal nahi aaya na toh main saara paisa wapas maangunga.",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, agar kal deliver nahi hota hai toh aap refund ke liye bhi apply kar sakte hain, hamari policy 5 se 7 working days mein refund deti hai.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, dekhte hain kal kya hota hai.",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki iske alawa aur koi sahayata kar sakti hoon?",
+      "start": 124.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas mera order time par pahuncha dena, aur kuch nahi chahiye.",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Vikram ji, ShopKart mein call karne ke liye dhanyawaad, aapka din shubh rahe.",
+      "start": 137.0
+    }
+  ]
+}

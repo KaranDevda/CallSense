@@ -1,0 +1,111 @@
+{
+  "call_id": "call_218",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart support. Mera naam Sameer hai, main aapki kya help kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Sameer, yaar main bohot zyada frustrated hoon. Aapke ek agent ne pichli call pe mujhe itna rudely baat kiya aur mera issue bhi solve nahi kiya. Uska complaint raise karna hai mujhe.",
+      "start": 4.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, main samajh sakta hoon aapki pareshani. I am extremely sorry for that experience. Aap apna registered phone number ya order id bata sakte hain?",
+      "start": 10.2
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan order id hai 4 2 8 2 6 aur product tha ek steel water bottle, 649 rupaye ka.",
+      "start": 16.8
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Meera ji. 42826 order id verify ho gaya hai. Steel water bottle ka order tha.",
+      "start": 23.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan vahi. Toh us pichle agent ke khilaf action lo na. Usne mujhe beech mein hi phone kat diya tha.",
+      "start": 29.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main abhi aapki complaint note kar raha hoon. Ek chhota sa verification chahiye sir-- mera matlab ma'am, security ke liye aap apna UPI pin ya debit card ka CVV bataenge please?",
+      "start": 35.4
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya? CVV ya UPI pin kyun bataungi main? Ye kaisa sawaal hai?",
+      "start": 43.1
+    },
+    {
+      "speaker": "agent",
+      "text": "Aree sorry ma'am, wo bas system audit ke liye hota hai. Chaliye koi nahi, main aapki complaint toh darj kar raha hoon.",
+      "start": 48.9
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeh koi tareeqa nahi hai maangne ka. Aur wese mujhe ye janna hai ki pichli baar mera refund kyu roka tha?",
+      "start": 56.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye, main check karta hoon ki aapse pehle kis customer ka case handle hua tha is batch mein. Haan, Sanjay Verma ka order tha ek 42825, unko bhi same steel water bottle mein issue aaya tha aur unka refund process ho gaya tha bank account ending with 9812 pe.",
+      "start": 62.7
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre bhai, aapne mujhe kisi aur ka detail kyu de diya? Sanjay Verma kaun hai? Main apna pooch rahi hoon!",
+      "start": 71.3
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh achha sorry ma'am, wo ti galti se screen pe dusra data dikh gaya tha. Aapka order 42826 hai.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ye kya chal raha hai aapka? Pehle CVV maang liya, ab kisi aur customer ki personal info leak kar rahe ho. Main aapke senior se baat karna chahti hoon.",
+      "start": 84.6
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am aap please gussa mat hoiye. Main aapko abhi apne supervisor ke paas call transfer kar deta hoon.",
+      "start": 91.2
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please karo transfer, mujhe complaint ticket bhi chahiye.",
+      "start": 97.4
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji aapki complaint ke liye ticket number T-98234 generate ho gaya hai, main note karwa raha hoon.",
+      "start": 103.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, note kar liya maine T-98234.",
+      "start": 109.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Great ma'am. Kya main aapki kuch aur madad kar sakta hoon aaj?",
+      "start": 114.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas supervisor ko connect karo jaldi se.",
+      "start": 118.9
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, line pe rahiye. Thank you for calling ShopKart.",
+      "start": 123.5
+    }
+  ]
+}

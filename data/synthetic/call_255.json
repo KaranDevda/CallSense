@@ -1,0 +1,136 @@
+{
+  "call_id": "call_255",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai. Main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah Riya ji wah. Aapki service dekh kar na dil khush ho gaya mera. Mera dukan ka stock latak gaya hai aur aapka order abhi tak raste mein ghum raha hai.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapki pareshani, sir. Kya aap mujhe apna order id bata sakte hain?",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id lo ji, 17261. Cotton kurta mangwaya tha business ke liye, 1599 rupaye ka payment bhi ho gaya tha. Par lagta hai courier wala pedal aa raha hai.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, main check karti hoon aapka order details. 17261, right?",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, wahi number hai. Jaldi kijiye thoda, mere customer wait kar rahe hain store par.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, system mein dekh pa rahi hoon. Yeh order dispatch ho chuka hai lekin logistics partner ke yahan thoda delay chal raha hai.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thoda delay? Bhai sahab, teen din upar ho gaye delivery date ke. Isko thoda nahi kehte, disaster kehte hain business ki bhasha mein.",
+      "start": 87.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir aap itna overreact kyon kar rahe ho? Choti si baat ke liye itna drama mat karo, time par mil hi jayega.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya bola aapne? Drama? Mera dukan ka nuksan ho raha hai aur aap mujhe bol rahi hain ki drama mat karo? Yeh kya badtameezi hai?",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mera matlab woh nahi tha sir, par aap baar baar wahi cheez repeat kar rahe hain.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Repeat nahi karunga toh kya gaane gaunga? Manager ko phone lagao abhi ke abhi. Tumhari himmat kaise hui aapse customer se aisi bhasha mein baat karne ki?",
+      "start": 138.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki call senior supervisor ko transfer kar deti hoon. Ek minute line par baniye.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan lagao lagao, pata chale tumhare office mein sikhaya kya jata hai logo ko.",
+      "start": 162.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sorry for the wait sir. Supervisor abhi dusre call par hain, toh main aapki complaint pehle hi note kar leti hoon.",
+      "start": 175.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Note hi karte raho bas. Pehle ka ek open ticket bhi hai, T-1254, uska bhi kuch nahi hua.",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar leti hoon T-1254 ko bhi. Aapke is naye issue ke liye ek naya ticket number generate kar deti hoon, T-1255.",
+      "start": 200.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ticket banao jo banana hai. Par mujhe yeh batao delivery kab tak hogi exactly?",
+      "start": 213.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Courier hub se baat karke main confirm karwa deti hoon sir.",
+      "start": 225.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab tak karwaogi? Aise thodi chalega, mujhe exact time chahiye.",
+      "start": 236.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main khud aapko call back karwa deti hoon status pata karke.",
+      "start": 248.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab karogi call back? Kal subah?",
+      "start": 258.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, parso subah 10 baje aapko hamari team se call aa jayega final update ke sath.",
+      "start": 270.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, parso subah 10 baje ka intezaar rahega. Agar tab bhi nahi mila toh main consumer forum mein jaunga.",
+      "start": 282.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajhti hoon sir, aapka feedback humne note kar liya hai. Kya main aapki kuch aur sahayta kar sakti hoon?",
+      "start": 295.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Filhal aur kuch nahi chahiye, bas mera order time par pahuncha dena. Alvida.",
+      "start": 307.0
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "call_id": "call_207",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care mein aapka swagat hai. Mera naam Riya hai, main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, main Priya Nair bol rahi hoon. Mera ek refund status check karna tha, time thoda kam hai toh jaldi ho jaye toh accha rahega.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, bilkul. Main aapki poori madad karoongi. Aap please mujhe apna registered mobile number ya order ID bata sakti hain?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan order ID hai 4 9 9 7 7 aur maine study table lamp order kiya tha.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Priya ji, order ID 49977 confirm karne ke liye. Ek minute dijiyega, main system mein check kar rahi hoon.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, please check fast.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mil gaya hai. Yeh study table lamp ke return se related hai, jiska amount 3999 rupaye hai.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan exactly, woh pickup ho gaya tha pichle hafte, par abhi tak bank mein refund nahi aaya.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main dekh sakti hoon ki iska pickup 4 days pehle complete ho gaya tha aur hamara standard refund process 5 se 7 working days leta hai.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, toh matlab abhi kitna din aur lagega?",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, aapka item warehouse par reach ho chuka hai, quality check bhi clear hai. Toh aapka refund next 2 se 3 working days mein credit ho jana chahiye.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, kya iske liye koi open ticket pehle se bani hui hai?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji check karti hoon... haan ji, is order ke liye ek existing ticket already open hai, jiska number T-1206 hai.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, T-1206 hai. Matlab mujhe alag se koi nayi complaint raise karne ki zaroorat nahi hai?",
+      "start": 94.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi Priya ji, nayi ticket ki koi zaroorat nahi hai. Purani ticket T-1206 par hi refund process active hai.",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, that's reassuring. Main bas yeh ensure karna chahti thi ki paisa time par aa jaye.",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji aap bilkul befikar rahiye, yeh original payment method yaani aapke source account mein hi transfer hoga.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan source account UPI tha, toh usi mein aana chahiye.",
+      "start": 123.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, UPI refunds usually 24 to 48 hours mein reflect ho jate hain once processed from our end.",
+      "start": 130.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Perfect. Aur koi update chahiye hoga toh main dobara call kar loongi.",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor. Ticket number T-1206 aap apne paas note karke rakh sakti hain future reference ke liye.",
+      "start": 144.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Note kar liya hai maine. Thank you so much for your quick help, Riya.",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai Priya ji. ShopKart contact karne ke liye thank you.",
+      "start": 158.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Have a good day, bye.",
+      "start": 165.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hoon aaj?",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur kuch nahi chahiye, thanks!",
+      "start": 176.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, have a wonderful day ahead!",
+      "start": 182.0
+    }
+  ]
+}

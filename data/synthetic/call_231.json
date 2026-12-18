@@ -1,0 +1,201 @@
+{
+  "call_id": "call_231",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein aapka swagat hai, main Riya hoon, aaj main aapki kya sahayta kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "dekho yaar, mera order ID 95210 hai, running shoes ke liye 2,499 rupaye diye the, abhi tak refund nahi mila ek hafte se!",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji Ananya ji, main check karti hoon, ek minute dijiye mujhe.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "jaldi karo na please, kitna time lagate ho yaar, mera poora paisa fasa hua hai.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "haan ji, aapka order 95210 yahan screen par dikh raha hai, running shoes ka return warehouse mein mil gaya hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "toh phir paisa kyon nahi aaya mere account mein? mujhe abhi ke abhi chahiye.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "main samajh sakti hoon aapki pareshani, thoda sa wait kijiye system update ho raha hai.",
+      "start": 36.0
+    },
+    {
+      "speaker": "customer",
+      "text": "system update ho raha hai bol bol ke teen din se yahi bol rahe ho aap log.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji sir-- mera matlab ma'am, main check kar rahi hoon ki refund kab initiate hua tha.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "ma'am dhang se dekho, mera college ki fees ka paisa tha woh, mujhe aaj hi refund status batao.",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "aapka return 12 tareeq ko process hua tha, aur hamare rules ke mutabik 5-7 working days lagte hain.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "paanch se saat din toh kab ke khatam ho gaye hain! aaj aathwa din hai.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "achha, main yahan dekh pa rahi hoon ki bank holiday ki wajah se thoda delay ho gaya hai.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "bank holiday? kaisa bank holiday? yeh sab bahane mat banao mere samne.",
+      "start": 77.0
+    },
+    {
+      "speaker": "agent",
+      "text": "main bahana nahi bana rahi hoon Ananya ji, banking partner ki taraf se thoda issue tha.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "mujhe nahi pata banking partner ka, mera 2,499 rupaye ka refund mujhe aaj shaam tak chahiye.",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "main samajhti hoon ki aapko gussa aa raha hai, lekin main turant refund nahi bhej sakti manually.",
+      "start": 97.0
+    },
+    {
+      "speaker": "customer",
+      "text": "toh fir kiske paas jaun? main consumer court mein complaint kar doon kya?",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "nahi nahi Ananya ji, aap please gussa mat hoiye, main aapka yeh issue priority par daal deti hoon.",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "priority par pehle bhi dala tha, kisi ne phone nahi kiya mujhe.",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "is baar main aapko ek naya ticket number de deti hoon, T-8891 hai iska number.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "theek hai T-8891 note kar liya maine, par yeh batao ki exact kab tak aayega paisa?",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "hamare system ke anusar, yeh next 48 ghante ke andar aapke original payment method par credit ho jayega.",
+      "start": 135.0
+    },
+    {
+      "speaker": "customer",
+      "text": "agar 48 ghante mein nahi aaya na, toh main dubara call karungi aur fir dekhna.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji bilkul, agar nahi aaye toh aap ishi ticket number se dobara baat kar sakti hain.",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "aur haan, mujhe koi OTP ya password nahi dena na?",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "bilkul nahi Ananya ji, hum kabhi bhi aapka OTP, PIN ya password nahi maangte hain.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "chalo yeh toh accha hai warna aajkal bahut fraud chal raha hai market mein.",
+      "start": 166.0
+    },
+    {
+      "speaker": "agent",
+      "text": "haan ji, suraksha ke liye aapne bilkul sahi kaha, humein hamesha satark rehna chahiye.",
+      "start": 172.0
+    },
+    {
+      "speaker": "customer",
+      "text": "mera order toh cancel ho gaya na acche se? koi problem toh nahi hogi aage?",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji order poori tarah cancel ho chuka hai aur refund bhi queue mein hai.",
+      "start": 184.0
+    },
+    {
+      "speaker": "customer",
+      "text": "theek hai fir, agar 48 ghante mein paisa nahi aaya toh main chhodungi nahi.",
+      "start": 190.0
+    },
+    {
+      "speaker": "agent",
+      "text": "main aapki anxiety samajh sakti hoon, aapka paisa bilkul safe hai aur jaldi mil jayega.",
+      "start": 196.0
+    },
+    {
+      "speaker": "customer",
+      "text": "okay Riya, thank you help ke liye, agar ho sake toh jaldi kara dena.",
+      "start": 202.0
+    },
+    {
+      "speaker": "agent",
+      "text": "welcome Ananya ji, main puri koshish karungi ki jaldi ho jaye.",
+      "start": 208.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan theek hai, bye.",
+      "start": 213.0
+    },
+    {
+      "speaker": "agent",
+      "text": "kya ShopKart ki taraf se main aapki koi aur sahayta kar sakti hoon?",
+      "start": 218.0
+    },
+    {
+      "speaker": "customer",
+      "text": "nahi, bas itna hi tha, thank you.",
+      "start": 223.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho!",
+      "start": 228.0
+    }
+  ]
+}

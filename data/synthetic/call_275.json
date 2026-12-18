@@ -1,0 +1,111 @@
+{
+  "call_id": "call_275",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta namaste. Wo maine apne bhanje ke liye ek order kiya tha, usko address thoda change karwana tha.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, main aapka address update karwa doongi. Kya aap mujhe apna order ID bata sakte hain?",
+      "start": 20.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 81706 aur item ek bluetooth speaker hai jo 499 rupaye ka hai.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, 81706 order id hai bluetooth speaker ka. Aapka order dispatch hone wala hai aur uspar aapka current address purana wala show ho raha hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi problem hai beta, wo ab naye ghar shift ho gaya hai toh naya address note kar lijiye.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main change kar deti hoon. Lekin usse pehle verification ke liye, kya aap mujhe apna debit card number aur uska CVV de sakte hain please?",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Debit card number aur CVV? Beta ye toh main kisi ko nahi deta, ye kyu chahiye?",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir system mein security check ke liye mangte hain, par koi baat nahi agar aapko uncomfortable lag raha hai toh apna registered mobile number bata dijiye.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera number hai 9876543210. Lekin ye card wali baat thodi ajeeb thi beta.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sorry for the confusion sir, security protocols thode strict hote hain isliye pooch liya tha. Ab aap mujhe naya address bata dijiye.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Naya address hai flat number 402, Ganga Heights, MG Road, Pune.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine address note kar liya hai sir. Flat number 402, Ganga Heights, MG Road, Pune.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan yehi hai. Kitne din mein wahan deliver ho jayega?",
+      "start": 156.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir naye address ke hisaab se yeh order aagle 3 se 4 working days mein deliver ho jayega.",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, mera ticket number kya hoga iska?",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka complaint ticket number hai T-98214.",
+      "start": 190.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-98214, theek hai. Bas itna hi kaam tha.",
+      "start": 201.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir. Kya main aapki kuch aur sahayta kar sakti hoon?",
+      "start": 212.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur koi help nahi chahiye. Shukriya.",
+      "start": 222.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Aapka din shubh rahe!",
+      "start": 232.0
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "call_id": "call_267",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "34294",
+    "amount": 1599,
+    "product": "running shoes",
+    "callback_time": null,
+    "refund_promise_days": 1
+  },
+  "violations": [
+    {
+      "rule_id": "R2",
+      "evidence_quote": "Aapka ye refund process ho gaya hai system se, aur mai aapko assure karti hu ki aapka refund 1 din ke andar aapke original payment method me credit ho jayega.",
+      "turn_index": 8
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "34294",
+        "topic": "refund_status"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R2"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 15 far from target 43"
+  ]
+}

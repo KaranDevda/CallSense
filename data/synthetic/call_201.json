@@ -1,0 +1,81 @@
+{
+  "call_id": "call_201",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer care me Riya baat kar rahi hu. Main aapki kya madad kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. Mera ek order hai wireless earbuds ka, order ID 44327. Uska address mujhe thoda change karna tha.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, main aapka order check kar leti hu. Ek minute dijiye.",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please check kijiye. 3999 rupaye ka item hai, ghalat address pe chala gaya toh fir mujhe hi daudna padega.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul samajh sakti hu. Aapka order ID 44327 hai, wireless earbuds, amount 3999 rupaye. Address change ke liye bataiye kaun sa naya address chahiye?",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Naya address note kijiye. Flat 402, Sunshine Heights, MG Road, Bangalore - 560001.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek baar address confirm kar deti hu. Flat 402, Sunshine Heights, MG Road, Bangalore, pincode 560001. Yehi hai na?",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, ekdum sahi. Waise mujhe pata hai ki dispatch hone ke baad address change karna thoda mushkil hota hai, par mera order abhi bhi packing stage me hi dikha raha hai.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapne bilkul sahi notice kiya Priya ji. Kyunki order abhi dispatch nahi hua hai aur sirf packing me hai, isliye hum address successfully update kar sakte hain.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah, matlab is baar system ne meri baat sun li. Accha ye bataiye kitna time lagega update hone me?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bas 2 se 4 ghante me system me naya address reflect ho jayega aur tracking link pe bhi wahi dikhega.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut badhiya. Bas itna hi kaam tha mera. Aur koi issue nahi hai.",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Priya ji, maine aapka address update request darj kar diya hai. Kya ShopKart ki taraf se main aapki koi aur sahayata kar sakti hu?",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi Riya, aur kuch nahi chahiye. Thank you, have a good day.",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho!",
+      "start": 110.0
+    }
+  ]
+}

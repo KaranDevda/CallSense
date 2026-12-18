@@ -1,0 +1,101 @@
+{
+  "call_id": "call_223",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Amit. Aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit. Look, I want to cancel an order I placed yesterday. The delivery is showing next week, but I bought a better one locally.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam, main bilkul samajh gaya. Cancellation mein aapki help kar deta hoon. Pehle please apna registered phone number ya order id batayiye.",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID is 8 2 2 2 7.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji. Ek minute dijiye, main system check kar raha hoon-- 8 2 2 2 7, right?",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, that's correct.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, order mil gaya hai. Yeh ek bluetooth speaker hai, amount 1299 rupaye. Pre-paid order hai mam.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, online payment kiya tha UPI se. Jaldi se cancel kar do please.",
+      "start": 49.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main cancellation request initiate kar raha hoon. Lekin ek choti si problem hai, already ek open ticket hai aapke account par, T-1222.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1222? What is that about? I didn't raise any other ticket recently.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Wo last week ke delivery delay ke regarding tha mam. Lekin koi baat nahi, main is order ka cancellation request abhi dal deta hoon.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, please do it quickly. Kitne din mein refund aa jayega?",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart policy ke mutabiq, refund 5 to 7 working days mein aapke original payment source par credit ho jayega.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, 5 to 7 working days, fine. Make sure it is processed properly.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main abhi request submit kar raha hoon. Ek confirmation SMS bhi mil jayega aapko.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, waiting for the SMS. Thank you.",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka cancellation successful ho gaya hai mam. Ticket number hai T-1234.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Got it, T-1234. Thanks for the help.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a nice day.",
+      "start": 133.0
+    }
+  ]
+}

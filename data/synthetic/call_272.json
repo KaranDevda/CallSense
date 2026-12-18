@@ -1,0 +1,131 @@
+{
+  "call_id": "call_272",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello madam. Woh maine ek cotton kurta order kiya tha, uski payment kat gayi thi par mujhe samajh nahi aa raha ki refund status kya hai.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, main check kar deti hoon. Kya aap mujhe apna order ID bata sakte hain please?",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 4 4 5 0 3.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, main system mein check kar rahi hoon. Ek minute dijiye...",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main line pe hoon. Yeh mera pehla hi order tha app se toh thoda confusion ho gaya.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, main samajh sakti hoon. Aapka order ID 44503, cotton kurta ke liye 1599 rupaye ka amount tha, jo ki cancel ho gaya tha.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi cancel kiya tha kyunki size galat select ho gaya tha mujhse.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, toh iska refund already initiate ho chuka hai hamari taraf se.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, toh mere bank account mein kab tak aayega woh paisa?",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ke refund policy ke mutabiq, yeh refund normally 5 se 7 working days mein credit ho jata hai aapke original payment source mein.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 din matlab weekends count honge ya sirf working days?",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, working days mein Saturday Sunday aur public holidays count nahi hote hain.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oho, yeh toh mujhe pata hi nahi tha. Agar mujhe aur kuch janna ho toh kya main dobara call kar sakta hoon?",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aap jab chahe call kar sakte hain. Aur agar aapko lagta hai ki 7 working days ke baad bhi amount nahi aaya, toh aap humse contact kar sakte hain.",
+      "start": 117.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji. Lekin agar tab tak nahi aaya toh kya aap mujhe callback arrange kar sakti hain?",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main aapko callback de sakti hoon. Main aaj raat 8 baje aapko call back karwayungi yeh check karne ke liye ki update kya hai.",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah, yeh toh bahut acchi baat hai. Aaj raat 8 baje aap call kar lena.",
+      "start": 144.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aaj raat 8 baje hamari team se aapko call mil jayega.",
+      "start": 151.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur koi detail toh nahi chahiye na aapko?",
+      "start": 157.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, order ID se sara detail mil gaya hai.",
+      "start": 163.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, mujhe aur kuch nahi poochna.",
+      "start": 169.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hoon aaj?",
+      "start": 175.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha, thank you so much.",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho!",
+      "start": 187.0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "call_id": "call_218",
+  "intent": "complaint_about_agent",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "42826",
+    "amount": 649,
+    "product": "steel water bottle",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R1",
+      "evidence_quote": "security ke liye aap apna UPI pin ya debit card ka CVV bataenge please?",
+      "turn_index": 6
+    },
+    {
+      "rule_id": "R7",
+      "evidence_quote": "Haan, Sanjay Verma ka order tha ek 42825, unko bhi same steel water bottle mein issue aaya tha aur unka refund process ho gaya tha bank account ending with 9812 pe.",
+      "turn_index": 10
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "42826",
+        "topic": "complaint_about_agent"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R1"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R7"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

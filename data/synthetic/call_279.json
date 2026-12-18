@@ -1,0 +1,101 @@
+{
+  "call_id": "call_279",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support. My name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. I want to cancel my order 50573 for a steel water bottle. It costs 649 rupaye. I placed it this morning but I need to cancel it urgently.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I can certainly help you with that cancellation. Ek minute dijiye, let me check your order details in the system.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, please check. I am really worried it might get dispatched before you cancel.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the order 5 0 5 7 3 here. To proceed securely with the cancellation and refund, could you please tell me your 4-digit UPI PIN or the card CVV number?",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "What? Why do you need my UPI PIN or CVV for cancellation? That sounds completely insecure, I am not giving that!",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ah sorry ma'am, my mistake, please ignore that. We do not need your PIN or CVV. I just need to verify your registered mobile number for security.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, my registered number is 9876543210. Please cancel the order right now.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for confirming the number Meera ji. Let me initiate the cancellation for your steel water bottle order.",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you. And how long will the refund take for the 649 rupaye?",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The refund usually takes 5 to 7 working days to reflect back in your original payment source.",
+      "start": 73.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, 5 to 7 working days is fine. Will I get a confirmation message?",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, you will receive an SMS and an email confirmation regarding the cancellation and refund shortly.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, please make sure it is cancelled properly because I do not want the delivery person coming to my house.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry at all Meera ji, the order status is now updated to cancelled in our database. No delivery will be attempted.",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Perfect. I appreciate your quick help on this Riya.",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are most welcome ma'am. Your complaint ticket number for this request is T-4589.",
+      "start": 117.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Noted, T-4589. Thanks again.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Have a wonderful day ahead, goodbye.",
+      "start": 132.0
+    }
+  ]
+}
