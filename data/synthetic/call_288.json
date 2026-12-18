@@ -1,0 +1,141 @@
+{
+  "call_id": "call_288",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste Riya ji. Mera ek problem ho gaya hai. Main wireless earbuds order karne ki koshish kar rahi thi aur mera 1,599 rupaye kat gaya, lekin order place hi nahi hua!",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Meera ji, main samajh sakti hoon ki yeh kitna pareshan karne wala hai. Aap please mujhe apna registered phone number ya order ID bata sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Phone number hai 9876543210. Aur order ID toh generate hi nahi hua kyunki payment fail ho gaya tha, par mere bank account se paise debit ho gaye hain.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji, main aapka number system mein check kar leti hoon. Ek minute dijiye mujhe.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haanji, jaldi dekhiye please. Main subah se pareshan hoon isko lekar. Bachon ki online classes ke liye chahiye the earbuds.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, mujhe aapka account mil gaya hai. Aapka naam Meera Bose hai na? Aur registered email id meera dot bose at email dot com hai?",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, bilkul sahi. Wahi mera account hai.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Verification ke liye shukriya. Main system mein dekh rahi hoon ki aaj subah ek transaction attempt hua tha 1,599 rupaye ka wireless earbuds ke liye, jo ki payment gateway par drop ho gaya tha.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh main bol rahi hoon! Paise kat gaye bank se, message bhi aa gaya mere phone par, par app par error aa gaya.",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, aise cases mein agar amount debit ho jata hai aur order confirm nahi hota, toh bank ki taraf se ya payment gateway ki technical glitch ki wajah se hota hai.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh ab mere paise kahan jayenge? Mera 1599 rupaye doob toh nahi jayega na Riya ji? Mere liye yeh amount important hai.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi Meera ji, aapke paise bilkul safe hain. Aise failed transactions ka amount automatically 5 se 7 working days ke andar aapke original payment source mein refund kar diya jata hai.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 working days? Itna time lagega? Koi aur tarika nahi hai ki jaldi ho jaye?",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yeh hamari standard banking process hai ji, isliye itna samay lagta hai. Par main yahan se ek formal refund ticket generate kar deti hoon taaki aapke paas track karne ke liye number rahe.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket bana dijiye, zaroori hai. Mujhe proof chahiye ki maine complaint ki thi.",
+      "start": 144.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor. Main ticket number note karwa rahi hoon. Aapka ticket ID hai T-46559. Main repeat kar deti hoon, T-46559.",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-46559. Theek hai, maine likh liya hai. Yeh message mere phone par bhi aa jayega na?",
+      "start": 163.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, jaise hi yeh call disconnect hogi, aapke registered mobile number par ticket confirmation ka SMS aa jayega.",
+      "start": 172.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Aur agar 7 din mein paise nahi aaye mere account mein, tab main kya karungi?",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar 7 working days ke baad bhi amount reflect nahi hota hai, toh aap ishi ticket ID T-46559 ke sath humein dobara call kar sakti hain ya app se chat support le sakti hain.",
+      "start": 192.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, mujhe thoda bharosa ho gaya hai aap par. Aapne acche se samjhaya.",
+      "start": 202.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya Meera ji. ShopKart par aapka anubhav behtar banane ki poori koshish karte hain hum.",
+      "start": 210.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, bas mere paise wapas aa jayein jaldi se.",
+      "start": 217.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul aa jayenge, aap befikr rahiye. Kya main is mamle mein aapki aur koi sahayata kar sakti hoon?",
+      "start": 224.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi Riya ji, aur koi kaam nahi hai abhi. Dhanyawad.",
+      "start": 232.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad Meera ji. Aapka din shubh ho, namaskar!",
+      "start": 239.0
+    }
+  ]
+}

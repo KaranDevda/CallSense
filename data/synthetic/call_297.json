@@ -1,0 +1,141 @@
+{
+  "call_id": "call_297",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart support. My name is Sameer. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello. I am calling because I am extremely frustrated. My refund is still not come.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I can understand your frustration. Don't worry, I will check this for you right away. May I have your registered phone number or order ID please?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "The order ID is 21764. It was for a bedsheet set costing 649 rupaye.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing that ma'am. Let me check the details for order number 21764 in our system. Just give me one small moment please.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time. But I want to tell you, I returned this item three weeks ago. Why is it taking so long?",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see your point ma'am. Let me open the history here. Okay, I see the pickup was completed on the bedsheet set.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, pickup was done ages ago! And I have been calling every single day. Nobody gives me a proper answer.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am really sorry for the delay you are facing ma'am. I can see here that an open ticket T-1296 was already created for this earlier.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, T-1296 is the ticket number they gave me last week. But still no money in my bank account.",
+      "start": 76.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the status of ticket T-1296. Ah, it shows that the refund of 649 rupaye was processed from our side on Tuesday.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Processed? To which account? I have not received anything in my passbook!",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It was sent via IMPS to your default bank account linked with ShopKart. Sometimes it takes two to three working days to reflect.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Two to three working days? Mister, it has been twenty-one days since I returned the product! Do not give me excuses.",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am not making excuses ma'am, I am just reading what the system shows. Let me escalate this further with our payment gateway team.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I want my money back today itself. Otherwise I am going to file a complaint in the consumer forum.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, please calm down. I completely respect your anger. I am adding a high priority note to your existing ticket T-1296 right now.",
+      "start": 135.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And what will that note do? Will it bring my 649 rupaye back faster?",
+      "start": 143.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It ensures that our finance lead will personally review the transaction batch file by tomorrow morning.",
+      "start": 151.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay. I am noting down your name. You are Sameer, correct?",
+      "start": 159.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, my name is Sameer. You can quote ticket T-1296 if you call back, though I assure you we are tracking it.",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright. I will wait till tomorrow. But if I don't see the money, I will call back and demand a supervisor.",
+      "start": 176.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand ma'am. If it is still not credited by tomorrow afternoon, you can definitely request a supervisor and we will connect you.",
+      "start": 184.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you. That is all I wanted to know.",
+      "start": 192.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your patience and for being a valued customer with ShopKart. Is there anything else I can help you with today?",
+      "start": 199.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, nothing else. Goodbye.",
+      "start": 207.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ma'am, have a good day. Take care.",
+      "start": 213.0
+    }
+  ]
+}

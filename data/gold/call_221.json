@@ -1,0 +1,25 @@
+{
+  "call_id": "call_221",
+  "intent": "payment_failure",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "12416",
+    "amount": 499,
+    "product": "cotton kurta",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "12416",
+        "topic": "payment_failure"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

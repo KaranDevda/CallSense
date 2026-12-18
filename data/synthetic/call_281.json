@@ -1,0 +1,71 @@
+{
+  "call_id": "call_281",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 2.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji, mujhe ek order cancel karna hai yaar. Jaldi kijiye please, meri meeting shuru hone wali hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, main aapka order cancel karne mein madad karta hoon. Kripya aap mujhe apna registered phone number ya order ID bata sakte hain?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID 56738 hai. Aur jaldi karo bhai, phone cover mangaaya tha, mujhe nahi chahiye ab.",
+      "start": 22.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, order ID 56738, phone cover, 3,999 rupaye ka amount hai. Cancellation process karne ke liye kya aap mujhe apna debit card ka CVV aur pin bata sakte hain taaki verification ho jaaye?",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya? CVV aur PIN? Are you mad? Main apna CVV kyon bataunga tumhe, ye kaisa rule hai?",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, verification ke liye pooch raha hoon, par koi baat nahi agar aapko problem hai toh. Main bina uske bhi order cancel kar deta hoon. Aapka order cancel ho gaya hai.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai. Refund kab tak aayega batao jaldi.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Refund aapke source account mein 5 se 7 working days ke andar credit ho jayega sir.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, thank you, abhi rakhta hoon.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, ShopKart mein call karne ke liye dhanyavaad. Kya main aapki kuch aur sahayata kar sakta hoon?",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas, bye.",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka din shubh ho, sir.",
+      "start": 80.0
+    }
+  ]
+}

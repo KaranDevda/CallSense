@@ -1,0 +1,81 @@
+{
+  "call_id": "call_273",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer care mein aapka swagat hai, mera naam Riya hai. Main aapki kya madad kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta namaste. Wo main Deepak Yadav bol raha hoon. Mere bete ke liye ek order kiya tha, uske baare mein baat karni thi.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Namaste Deepak ji. Main aapki poori madad karoongi. Aap please mujhe apna order id bata sakte hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, order id hai 57728.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Deepak ji. Main check kar leti hoon. 57728... Ji, ye bedsheet set hai, total 299 rupaye ka?",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, wahi bedsheet set hai. Mera beta bol raha tha ki dusre design ki chahiye, toh isko cancel karwana hai.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Deepak ji, main abhi aapka order cancel kar deti hoon. Ek minute dijiye main system mein update karti hoon.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, aaram se karo. Koi jaldi nahi hai.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, maine aapka order 57728 cancel karne ke liye process kar diya hai.",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha beta, ye batao ki iska paisa kab tak wapas aayega? Kyunki online payment kiya tha.",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Deepak ji, ShopKart ke policy ke mutabiq, aapka refund 5 se 7 working days ke andar aapke original payment source mein credit ho jayega.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, 5 se 7 din mein aa jayega toh koi baat nahi. Main apne bete ko bata dunga.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, bilkul. Aur kuch janna chahte hain aap iske alawa?",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, bas yahi cancel karwana tha aur refund ka puchna tha. Aapne acche se samjha diya.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya Deepak ji. ShopKart par call karne ke liye dhanyawad, aapka din shubh rahe!",
+      "start": 105.0
+    }
+  ]
+}

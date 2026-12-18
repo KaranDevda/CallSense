@@ -1,0 +1,131 @@
+{
+  "call_id": "call_285",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 5.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste ji, mera ek order thha bedsheet set ka, order number 60020, woh damaged aaya hai mere shop ke liye.",
+      "start": 14.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, main check kar leti hoon. 60020 order number ke liye bedsheet set, iski amount 1,299 rupaye hai na?",
+      "start": 22.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, bilkul sahi. 1,299 rupaye ka hi hai aur iska box poora fata hua thha.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mujhe khed hai ki aapko kharab product mila. Kya aap mujhe apne registered mobile number ki akhiri chaar digits bata sakti hain identity verify karne ke liye?",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ji mera number hai 9 8 7 6.",
+      "start": 47.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Ananya ji verification ke liye. Aapki details match ho gayi hain.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ji. Ab iska kya solution hoga? Mujhe shop pe customer ko dena thha.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapka nuksan ho raha hai. Kya aap mujhe bata sakti hain ki product ki photo available hai?",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan photo maine khinch li hai, app par upload karne ka option hai kya?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, aap ShopKart app ki help se chat section mein photos attach kar sakti hain.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main abhi try kar rahi hoon... dekhti hoon... haan option aa gaya hai.",
+      "start": 94.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achhe ji. Aap photo upload kar dijiye tab tak main yahan se return request initiate kar deti hoon.",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, photo upload ho gayi hai.",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine photo dekh li hai system mein. Yeh clearly damaged lag raha hai.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi main bol rahi hoon ji, packing hi bahut gandi thi.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki yeh shikayat darj kar li gayi hai aur aapke liye ticket number T-4891 generate ho gaya hai.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-4891, theek hai ji. Refund kab tak mil jayega?",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart policy ke mutabiq refund 5-7 working days mein aapke original payment method mein credit ho jayega.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, jaldi kara dijiyega please.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, priority par process karwa diya hai maine.",
+      "start": 165.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur kuch toh nahi chahiye mujhe abhi.",
+      "start": 172.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hoon?",
+      "start": 179.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi kaam thha, shukriya.",
+      "start": 186.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho ji.",
+      "start": 193.0
+    }
+  ]
+}

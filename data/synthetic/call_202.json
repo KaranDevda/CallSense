@@ -1,0 +1,111 @@
+{
+  "call_id": "call_202",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "ShopKart customer support mein aapka swagat hai, mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste ji, maine ek bedsheet set order kiya tha, uska order id 16603 hai, uska refund abhi tak nahi aaya hai.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Namaste ji, main samajh sakta hoon, bedsheet set ke refund ke baare mein janna chahte hain aap, ek minute dijiye main check karta hoon.",
+      "start": 20.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, zaroor check kariye, 649 rupaye ka amount tha jo abhi tak mere account mein credit nahi hua hai.",
+      "start": 29.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji, aapka order number 16603 hai aur amount 649 rupaye hai, main system mein dekh raha hoon.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wohi order hai, return pickup bhi ho gaya tha hafte bhar pehle, fir bhi paisa nahi aaya.",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main check kar pa raha hoon ki aapka item successfully warehouse reach ho gaya tha aur quality check bhi clear ho gaya hai.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir refund aane mein kitna samay lagega? Kyunki pehle bhi maine ek baar return kiya tha toh jaldi aa gaya tha.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ki policy ke anusaar, refund process hone ke baad bank account mein reflect hone mein 5-7 working days lagte hain ji.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, 5 se 7 working days lagte hain, theek hai, lekin kya aap bata sakte hain ki kab tak exactly credit ho jayega?",
+      "start": 83.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, system ke hisaab se yeh refund kal ya parso tak aapke original payment source mein transfer ho jana chahiye.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Original payment source matlab UPI mein na jahan se payment kiya tha?",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji bilkul, jo UPI ID aapne use kiya tha, usi mein refund aayega.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ji, agar 7 working days ke baad bhi nahi aaya toh main kya karun?",
+      "start": 116.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa mauka nahi aayega ji, lekin agar phir bhi na aaye toh aap dobara call kar sakte hain aur hum aapko ek ticket number bhi de rahe hain.",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket number zaroor de dijiye taki mere paas record rahe.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji aapka complaint ticket number hai T-8942, main ise note karwa deta hoon.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8942, theek hai ji, maine note kar liya hai.",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakta hoon Sanjay ji?",
+      "start": 158.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi ji, bas itna hi janna tha, dhanyawad aapka.",
+      "start": 165.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye shukriya, aapka din shubh rahe!",
+      "start": 172.0
+    }
+  ]
+}

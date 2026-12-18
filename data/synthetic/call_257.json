@@ -1,0 +1,91 @@
+{
+  "call_id": "call_257",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Amit. How may I help you today, sir?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, beta. Haan ji, my name is Manoj Tiwari. I am calling because my pension portal password is not working.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, pension portal? Sir, you have reached ShopKart customer care. We are an e-commerce shopping website.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, is it? Is this not the Jeevan Pramaan online help desk number I dialled?",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, yeh ShopKart hai. Aapne shayad koi galat number dial kar diya hai.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha achha, let me check my diary. The number I wrote was 1800-425-something. Is this not a government line?",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, yeh bilkul government line nahi hai. Hum log online shopping items bechte hain jaise clothes, electronics aur books.",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre re, main toh confuse ho gaya. My eyesight is a bit weak nowadays, so I misread the digits on my grandson's paper.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, yeh toh choti si galti ho gayi. Aap please check kijiye sahi number.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, let me look at the paper again. It says 1800-111-something else. I am so sorry for disturbing your work.",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arre sir, koi problem nahi hai. Aapko bilkul sorry bolne ki zaroorat nahi hai. Aisi confusion ho jaati hai.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you beta, you are very polite. The youngsters nowadays are so respectful to elderly people.",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya sir. Kya aapko online shopping ke baare mein koi aur jankari chahiye ya hum call disconnect karein?",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, online shopping toh main nahi karta, my children do all that. I only wanted help for my digital life certificate.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. Aap please apna correct number check karke call kijiye. Main ye call disconnect kar raha hoon.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta. God bless you. Good day to you.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, good day. Take care.",
+      "start": 126.0
+    }
+  ]
+}

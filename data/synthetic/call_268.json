@@ -1,0 +1,141 @@
+{
+  "call_id": "call_268",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "namaste , welcome to ShopKart support , mera naam Riya hai , mai aapki kya sahayta kar sakti hu ji ?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "listen Riya , I am in a real hurry here . mera order number 30648 hai aur ye mixer grinder abhi tak deliver nahi hua hai .",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam , mai samajh sakti hu ki aapko pareshani ho rahi hai , ek minute dijiye mai check karti hu .",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "kitna minute lagauga ? kal hi delivery date tha aur app me status out for delivery dikha raha hai subah se .",
+      "start": 29.0
+    },
+    {
+      "speaker": "agent",
+      "text": "haan ji mam , mai dekh paa rahi hu ki aapka 649 rupaye ka order 30648 out for delivery hai aaj subah se hi .",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "wahi toh mai bol rahi hu ! delivery boy ka number do mujhe , main khud call karti hu usko .",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "mam delivery partner ka direct contact number share karna allowed nahi hota hai system policy ke hisaab se .",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "kya ajeeb rule hai yaar ! mujhe office ke liye nikalna hai aur ye parcel ke chakkar me ruka padha hai .",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "i am extremely sorry for this inconvenience mam , delivery agent aapke area me hi hai aur raste me hai .",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "tum log hamesha yahi bolte ho . last time bhi yahi hua tha , kitna der me aayega exact time batao .",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam , system ke mutabik unka last delivery update yehi hai ki within next one hour me wo pahunch jayenge .",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "one hour ? main ek ghanta ghar pe nahi baith sakti , mera cab niche wait kar raha hai already .",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "oh , agar aap ghar pe nahi rahengi toh kya mai delivery reschedule kar du kisi aur time ke liye ji ?",
+      "start": 104.0
+    },
+    {
+      "speaker": "customer",
+      "text": "nahi reschedule nahi chahiye , aaj hi chahiye . ghar pe meri mother hain , wo collect kar lengi package .",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "achha theek hai mam , tab toh koi problem nahi hai , mom collect kar lengi toh hum delivery boy ko bol denge .",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan wo theek hai , par tum delivery boy ko bol do ki doorbell theek se bajaye , wo log door pe ghanti nahi bajate .",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "bilkul mam , mai abhi courier partner ko high priority note daal deti hu ki wo aate hi door bell bajaye .",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "aur ek aur baat , ye ShopKart ka service din ba din kharab ho raha hai , pehle time pe aata tha sab kuch .",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam , aapka feedback bilkul sahi hai , hum apni delivery speed improve karne ki poori koshish kar rahe hain .",
+      "start": 155.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan wo toh dikh raha hai . chalo theek hai , agar mummy ne receive kar liya toh theek hai warna main wapas aake hungama karungi .",
+      "start": 164.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam , aap bilkul chinta mat kijiye , aaj shaam tak aapka mixer grinder aapko mil jayega pakka .",
+      "start": 172.0
+    },
+    {
+      "speaker": "customer",
+      "text": "chalo theek hai Riya , mujhe abhi nikalna padega warna cab cancel ho jayegi .",
+      "start": 180.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam , aap ja sakti hain , aur mai ek ticket raise kar deti hu T-8945 iska complaint reference number hai .",
+      "start": 189.0
+    },
+    {
+      "speaker": "customer",
+      "text": "theek hai note kar liya T-8945 , bye .",
+      "start": 196.0
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks for calling ShopKart mam , kya mai aapki kuch aur sahayta kar sakti hu iske alawa ji ?",
+      "start": 204.0
+    },
+    {
+      "speaker": "customer",
+      "text": "nahi bas , bye --",
+      "start": 210.0
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you ji , have a wonderful day ahead ! --",
+      "start": 216.0
+    }
+  ]
+}

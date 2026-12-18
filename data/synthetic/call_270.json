@@ -1,0 +1,121 @@
+{
+  "call_id": "call_270",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein aapka swagat hai, main Riya hoon, bataiye main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste. Beta mera order abhi tak nahi aaya hai. Maine 68435 number ka cotton kurta mangwaya tha 299 rupaye ka, wo kahaan hai?",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Rohan ji, main check kar leti hoon. Ek minute dijiye mujhe.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi dekhiye, do din se late ho gaya hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka order ship ho gaya hai par courier partner ki taraf se delay hai. Thoda sa wait kijiye.",
+      "start": 34.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait kitna karein? Mujhe function ke liye chahiye tha, ab kya karu main?",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Dekhiye ji, humari taraf se dispatch ho gaya hai, ab raste mein delay hai toh hum kya kar sakte hain?",
+      "start": 49.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka yeh kya tareeqa hai baat karne ka? Gussa mat dilaiye, delivery date 3 din pehle ki thi.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap itna chilla kyu rahi hain? Aapke chillaane se thodi na delivery jaldi ho jayegi.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main chilla nahi rahi hoon, aapki aawaz aisi hai aur upar se aap badtameezi kar rahi hain!",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap apna OTP bataiye jaldi se mujhe, tabhi aage kuch process kar paungi main.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "OTP kyu batau main? OTP kyun chahiye aapko order delay ke liye?",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Verification ke liye chahiye, aap OTP share kijiye warna call cut kar rahi hoon main.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapki himmat kaise hui aisi baat karne ki? Manager ko phone do apna.",
+      "start": 104.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Manager abhi busy hain, aapko jo bolna hai mujhe boliye.",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe complaint darj karani hai, ticket number dijiye.",
+      "start": 119.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki complaint note ho gayi hai, ticket number T-1269 hai.",
+      "start": 127.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, isko solve kijiye jaldi se.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aaj raat 8 बजे aapko callback karwa dungi status ke sath.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, yaad se callback karna.",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul. Kya ShopKart par aapki koi aur sahayata ki ja sakti hai?",
+      "start": 156.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas mera order time par pahunchwa dena.",
+      "start": 163.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya ShopKart mein call karne ke liye, aapka din shubh ho.",
+      "start": 170.0
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "call_id": "call_225",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. I am calling to cancel an order I placed earlier today. The order ID is 77401.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maam, let me check that for you. May I please have your registered phone number for verification?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, it is 9876543210. And please make it quick, I have a sprint planning meeting in five minutes.",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Ms. Pooja Patil. I see your order for the mixer grinder amounting to 2,499 rupaye. It was placed about two hours ago.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Correct. And since it hasn't shipped yet, I assume cancellation is trivial.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes maam, the item is still in the packing stage so we can cancel it right away.",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fantastic. Please proceed with the cancellation.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am processing the cancellation now. Just give me a moment.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time. Not like my entire afternoon isn't scheduled back-to-back.",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Done ji. The order 77401 has been successfully cancelled.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. What about the refund? Since I paid via UPI, I expect it back in my account immediately.",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maam, according to ShopKart policy, the standard refund time is 5 to 7 working days.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven working days? For a cancellation done within two hours? That is remarkably archaic for an e-commerce platform in 2024.",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand your frustration maam, but our payment gateway settlement cycles require this timeframe.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Right, blame the gateway. Classic architecture pattern when you don't want to fix your internal microservices. Fine, initiate the refund anyway.",
+      "start": 106.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Refund is initiated to your original payment method. The ticket number for this cancellation and refund is T-99214.",
+      "start": 114.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-99214, noted. Will I get an SMS confirmation?",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes maam, you will receive an SMS and an email shortly with all the details.",
+      "start": 127.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright then. Thanks for the swift execution despite the outdated refund SLA.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for contacting ShopKart. Have a good day.",
+      "start": 140.0
+    }
+  ]
+}

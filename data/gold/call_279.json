@@ -1,0 +1,51 @@
+{
+  "call_id": "call_279",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "50573",
+    "amount": 649,
+    "product": "steel water bottle",
+    "callback_time": "today at 8 pm",
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R1",
+      "evidence_quote": "To proceed securely with the cancellation and refund, could you please tell me your 4-digit UPI PIN or the card CVV number?",
+      "turn_index": 4
+    },
+    {
+      "rule_id": "R8",
+      "evidence_quote": "Have a wonderful day ahead, goodbye.",
+      "turn_index": 18
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "50573",
+        "topic": "cancellation"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "today at 8 pm"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R1"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 19 far from target 39",
+    "callback_time phrase not found verbatim"
+  ]
+}

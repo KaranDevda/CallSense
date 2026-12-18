@@ -1,0 +1,50 @@
+{
+  "call_id": "call_210",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "48005",
+    "amount": 499,
+    "product": "phone cover",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R1",
+      "evidence_quote": "What is your 16 digit debit card number and the CVV on the back so I can process the refund directly to your bank account?",
+      "turn_index": 2
+    },
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Let me pull up your account. Your order id 48005 for the phone cover amounting to 499 rupaye--",
+      "turn_index": 4
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "48005",
+        "topic": "refund_status"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R1"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 21 far from target 57"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "call_id": "call_222",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. Haan ji, maine na ek order kiya tha, study table lamp. Lekin mujhe na address change karana tha usme.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapka address update karne mein madad kar deti hoon. Kya aap apna registered mobile number ya order ID bata sakti hain?",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera number hai 9821054321 aur order ID hai 76277.",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Priya ji. Ek minute dijiye, main details check kar leti hoon.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, aaram se kijiye. Koi jaldi nahi hai.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine dekh liya hai, order ID 76277 hai jo 1,599 rupaye ka study table lamp hai.",
+      "start": 39.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wala. Woh actually mere bete ke ghar bhejna tha, purana wala address likh gaya galti se.",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon. Lekin Priya ji, yeh order already dispatch hone wale status par hai, toh hum system se direct address edit nahi kar pa rahe hain.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre, aise kaise? Maine toh abhi do din pehle hi kiya tha order.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, hamari delivery fast hoti hai isliye yeh jaldi process ho gaya. Par aap chinta mat kijiye, main iske liye ek request raise kar deti hoon courier partner ko.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, kijiye phir. Aur ek aur problem ho gayi thi us din payment ke time.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji batayiye, payment mein kya dikkat aayi thi?",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Jab main 1,599 rupaye pay kar rahi thi, toh mera paisa account se cut gaya lekin yahan dikha raha tha ki payment fail ho gaya.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, yeh toh pareshani wali baat hai. Aisa aksar bank server ki vajah se ho jata hai. Kya aapke paas transaction ka UTR ya reference number hai?",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Rukhiye, main diary mein dekhti hoon. Haan yeh raha... 45892167.",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you so much. Main is payment failure ko bhi check kar leti hoon apne system mein.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera paisa wapas mil jayega na beta? Bahut mushkil se samajh aata hai ye sab online banking.",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, bilkul pareshan mat hoiye. Agar paisa cut gaya hai aur order nahi laga ya double payment hui hai, toh yeh automatically 3 se 5 working days mein aapke bank account mein refund ho jata hai.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, theek hai. Lekin agar nahi aaya toh?",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Uske liye main ek nayi complaint ticket create kar deti hoon jisse aap status track kar sakein.",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan yeh zaroor kijiye. Ticket number kya hai?",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main abhi generate kar rahi hoon. Aapka ticket number hai T-89421.",
+      "start": 161.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-89421... theek hai, maine note kar liya.",
+      "start": 167.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Great. Aur address change ke liye maine jo request dali hai, uska bhi update aapko SMS par mil jayega.",
+      "start": 174.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna time lagega address change hone mein?",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Courier boy jab aapkoout for delivery ke liye call karega, toh aap use naya address bata sakti hain, woh wahan deliver kar dega.",
+      "start": 189.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha yeh sahi hai. Phir toh koi tension nahi hai.",
+      "start": 196.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, delivery executive aapko call zaroor karega pahunchne se pehle.",
+      "start": 202.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta. Aapne bohot acche se samjhaya mujhe.",
+      "start": 208.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya Priya ji, yeh toh hamara kaam hai.",
+      "start": 214.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, bas mera paisa aur address theek ho jaye.",
+      "start": 220.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry, dono cheezein ho jayengi. Maine note kar liya hai.",
+      "start": 226.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, aur kuch toh nahi chahiye mujhe.",
+      "start": 232.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main kuch aur madad kar sakti hoon aapki?",
+      "start": 238.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha. Bahut shukriya.",
+      "start": 244.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, Priya ji. Aapka din shubh ho.",
+      "start": 250.0
+    }
+  ]
+}

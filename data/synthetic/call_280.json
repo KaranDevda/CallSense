@@ -1,0 +1,101 @@
+{
+  "call_id": "call_280",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart customer support se Riya baat kar rahi hoon, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji namaste. Maine ek study table lamp order kiya tha, jiska order id 38556 hai, uska refund abhi tak nahi aaya hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Deepak ji, main check kar leti hoon. Ek minute dijiye mujhe.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ji, aap check kar lijiye.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine details dekh li hain, study table lamp ke liye 899 rupaye ka refund process hona hai.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi amount hai. Lekin pichle hafte se wait kar rahi hoon, matlab mere pati Deepak ji ke naam par account hai toh woh dekh rahe the.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Achha ji, koi baat nahi. Main samajh sakti hoon aapki pareshani.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan toh yeh bataiye ki paise kab tak aayenge account mein?",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main aapko batati hoon ki yeh refund aapko mil jayega.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna din lagega isme?",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Madam, main aapko firmly promise karti hoon ki yeh refund 3 din ke andar aapke bank account mein credit ho jayega.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sachi mein 3 din mein aa jayega na? Kyunki pehle bhi bola tha.",
+      "start": 76.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, maine system mein note daal diya hai aur 3 working days mein refund aapke paas hoga.",
+      "start": 83.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, agar 3 din mein nahi aaya toh main phir se phone karungi.",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji aap bilkul kar sakti hain, hamara ticket number T-1279 hai is query ke liye.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan yeh ticket number note kar leti hoon main.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, aur koi sahayata chahiye aapko ShopKart se?",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi janna tha, shukriya.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho.",
+      "start": 124.0
+    }
+  ]
+}

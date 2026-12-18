@@ -1,0 +1,111 @@
+{
+  "call_id": "call_248",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Amit. How may I help you today?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello. I am Rohan Gupta. I suppose you people are still delivering things, or has the whole company retired like me?",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, we are very much operational. I would be happy to help you with your order today.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wonderful. Well, I have placed an order for a backpack, costing 899 rupaye. Order number 27015.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing that, sir. Let me pull up your details for order number 27015. One moment please.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time. At my age, waiting is practically a hobby anyway.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have your details right here, sir. Order 27015 for the backpack, shipping to your registered address in Delhi.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, exactly. But I am currently staying at my daughter's place in Gurgaon for the month. I need you to change the delivery address.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aha. I can certainly help you with updating the delivery address. Could you please share the new address in Gurgaon?",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "It is Flat number 402, Sunshine Enclave, Sector 54, Gurgaon, Haryana, pin code 122011.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, sir. Let me note that down. Flat 402, Sunshine Enclave, Sector 54, Gurgaon, 122011.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Correct. And let me guess, this is too simple for your system and it will take three geological eras to update?",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Not at all, sir! I am updating it right now in our system. It will take just a few seconds.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Well, miracles do happen then. I am genuinely shocked.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute sir, I am saving the changes to your shipping profile now.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Make sure you save it properly. I do not want my backpack wandering around Delhi like a lost tourist.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry, sir. The address update has been successfully applied to order 27015.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, wonderful. You actually managed to do your job without any drama.",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your patience, sir. Is there anything else I can assist you with today?",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. You may go back to whatever important napping you were doing before my call.",
+      "start": 142.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ha ha, no napping here, sir! Thank you for choosing ShopKart. Have a wonderful day ahead.",
+      "start": 149.0
+    }
+  ]
+}

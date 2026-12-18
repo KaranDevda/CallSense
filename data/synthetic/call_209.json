@@ -1,0 +1,151 @@
+{
+  "call_id": "call_209",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "नमस्ते , shopkart customer care mein aapka swagat hai , mera naam Riya hai , main aapki kya madad kar sakti hoon ?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "hello mam , woh mera ek order tha bluetooth speaker ka , order id 36983 hai , woh abhi tak nahi aaya yaar !",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji kavin ji , main aapka order check kar leti hoon , ek minute dijiye mujhe .",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "naam kavita hai mam , kavita joshi , aur woh bahut din ho gaye hain .",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "oh sory kavita ji , name misread ho gaya tha , order id 36983 bluetooth speaker 899 rupaye ka , hai na ?",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan ji wahi wala , dikha raha tha ki parso tak deliver ho jayega , par aaj teen din ho gaye hain aur kuch bhi update nahi hai.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji main dekh pa rahi hoon ki aapka ye order local hub tak pahunch gaya hai , par wahan se dispatch mein thoda delay ho raha hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "par kyon delay ho raha hai mam ? mujhe ek event ke liye chahiye tha is weekend par , ab main kya karungi agar nahi mila toh ?",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "main samajh sakti hoon aapki pareshani , weekend par event hai toh urgent hoga aapke liye .",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan na , aur app par bhi status last four days se wahi same show kar raha hai , out for delivery bhi nahi hua hai.",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "aap chinta mat kijiye , main abhi iski priority badha deti hoon aur courier partner ko direct call karke bolti hoon.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "pakka aa jayega na kal tak ? warna mujhe cancel karke kahin aur se lena padega .",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "delivery boy ka number main aapko message par bhej deti hoon , aap unse directly baat bhi kar sakti hain.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "theek hai , wo number bhej dena , par mujhe yeh batao ki ye kal subah tak mil hi jayega na pakka ?",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji hum poori koshish kar rahe hain ki kal dopahar tak aapke address par deliver ho jaye .",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "koshish mat karo mam , mujhe kal har haal mein chahiye , aap unko bol do ki subah hi bhej dein .",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "haan ji main wahan note daal deti hoon ki urgent delivery hai customer ke liye .",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "aur ek aur baat , iska koi ticket number banega kya ? kyunki mera pehle ek ticket T-1208 close ho gaya tha bina solution ke.",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji main aapke liye ek naya ticket number generate kar deti hoon , jisse aapko status pata chalta rahega .",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan please naya ticket bana do , aur is baar please track karte rehna isko .",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "aapka naya ticket number hai T-9842 , main ise system mein update kar diya hai .",
+      "start": 152.0
+    },
+    {
+      "speaker": "customer",
+      "text": "theek hai T-9842 note kar liya hai maine , agar kal dopahar tak nahi aaya toh main fir se call karungi .",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji bilkul aap kar sakti hain , par ummeed hai kal subah hi out for delivery ho jayega .",
+      "start": 168.0
+    },
+    {
+      "speaker": "customer",
+      "text": "aur wo message kab tak aayega delivery boy ke number ka ?",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "call disconnect hote hi paanch minute ke andar aapko SMS mil jayega number ke sath .",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "chaliye theek hai , itna toh kar hi dijiye kam se kam .",
+      "start": 187.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji mam , aapke is order ke regarding aur koi sahayata kar sakti hoon kya main ?",
+      "start": 194.0
+    },
+    {
+      "speaker": "customer",
+      "text": "nahi bas yahi ek problem thi , jaldi se bhejwa dena speaker ko .",
+      "start": 200.0
+    },
+    {
+      "speaker": "agent",
+      "text": "thik hai kavita ji , shopkart se baat karne ke liye dhanyawad , aapka din shubh ho .",
+      "start": 207.0
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "call_id": "call_232",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, thank you for calling ShopKart support. My name is Riya, how can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, yes. I am calling on behalf of my nephew, Rahul Khanna. Your website has debited money for a study table lamp but the order is showing as failed!",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, I can understand your frustration regarding this payment issue. Don't worry, I am here to help you. May I please have the order ID or the registered phone number to check the details?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "The order ID is 6 6 6 4 6. And the amount deducted from his account is 1,599 rupaye. This is completely unacceptable service!",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing the order ID, sir. Let me check this in my system. Please give me just one minute.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time, but fix it quickly. Youngsters today order these things and then older people have to run around when money gets stuck.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand, sir. Thank you for your patience. I have verified the details for order number 66646. I can see here that the payment of 1,599 rupaye for the study table lamp was debited from your nephew's bank account, but due to a bank gateway timeout, the order placement failed from our end.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Failed from your end? So where has the money gone then? It has gone out of his bank app!",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, please don't worry at all, your money is completely safe. When a payment gateway times out like this, the amount is automatically held by the bank and processed for a refund back to the original payment source.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "When will it come back? He needs to buy that study table lamp immediately because his exams are coming up very soon.",
+      "start": 87.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand the urgency for the study table lamp, sir. Regarding the refund, according to ShopKart policy, it takes 5 to 7 working days for the amount to reflect back in your bank account.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven days? That is a very long time! Is there no way to fast-track this?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I wish I could expedite it manually, sir, but banking channels follow a standard clearing cycle which takes 5 to 7 working days maximum. Usually, it happens even earlier.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, so what should he do now if he still wants the lamp? Should he place a new order right now?",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes sir, if you need the item urgently, you can place a fresh order for the study table lamp. The previous failed transaction amount of 1,599 rupaye will be automatically credited back to your account within the standard timeframe.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright. And I hope I don't have to call back again to check on this refund status?",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No need to worry about that at all, sir. I am registering a formal complaint ticket for this payment failure right now so that our finance team tracks it automatically.",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, give me that ticket number please so I can note it down.",
+      "start": 164.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Your complaint ticket number is T-89214. Please keep this for your reference.",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-89214. Got it. Thank you for explaining clearly, Riya. Senior citizens sometimes get confused with these digital things.",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are most welcome, sir. It is our pleasure to assist you and your family.",
+      "start": 187.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, goodbye.",
+      "start": 194.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Before you go, sir, is there anything else I can help you with today?",
+      "start": 198.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Everything is clear now.",
+      "start": 204.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, and have a wonderful day ahead!",
+      "start": 209.0
+    }
+  ]
+}

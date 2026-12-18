@@ -1,0 +1,101 @@
+{
+  "call_id": "call_238",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, thank you for calling ShopKart support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan hello, I am calling from my shop and this is really frustrating. I ordered a backpack for my business stock, order id 50341, and it arrived completely damaged! The zipper is broken and stitching is coming out.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, I can check that for you. Can you please confirm your registered mobile number for verification?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it is 9876543210. Listen, I want this resolved immediately. I paid 1299 rupaye for this and my customer is coming to pick it up tomorrow morning!",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for confirming Mr Rahul Khanna. I see your order 50341 for the backpack.",
+      "start": 34.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Good. So when are you sending a replacement or refunding my money? I need this sorted right now.",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, why are you shouting so much over a small bag? It is not my personal fault that the product is damaged, so please lower your tone.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "What do you mean why am I shouting?! I am running a shop here and your company sent me garbage! How dare you speak to me like that?",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Look, shouting will not fix anything. If you want to talk properly, I can assist, otherwise keep your drama to yourself.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "This is unbelievable! Your behavior is completely unprofessional. I demand to speak to your manager right now!",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "My manager is currently busy on other calls. I am the one handling your account, so you have to deal with me.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Unbelievable. Fine, just process my refund or replacement since you are supposedly handling it.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have noted the damage in our system. You need to return the item.",
+      "start": 104.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, when will the pickup happen and what is my complaint reference number?",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Pickup will be scheduled within forty eight hours. Our team will contact you.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "You didn't give me any ticket number or reference ID. What if nobody comes?",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Just wait for the pickup person, you do not need any extra number for that.",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "This is ridiculous customer service. Is there anything else you are failing to do today?",
+      "start": 144.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today?",
+      "start": 152.0
+    }
+  ]
+}

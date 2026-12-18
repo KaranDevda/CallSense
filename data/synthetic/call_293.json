@@ -1,0 +1,151 @@
+{
+  "call_id": "call_293",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein aapka swagat hai, mera naam Pooja hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye Pooja, maine ek mixer grinder order kiya tha order ID 76156 par, aur jab maine box khola toh wo poori tarah se tuta hua nikla hai. Ye kya bakwaas service hai?",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, main samajh sakti hoon ki aapko kitni asuvidha hui hai aur aapka gussa hona bilkul swabhavik hai, main abhi aapka order check karti hoon.",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap samajh nahi rahi hain, mujhe abhi ke abhi iska replacement chahiye, main ek software engineer hoon aur mere paas faltu waqt nahi hai roz customer care ke chakkar kaatne ka.",
+      "start": 22.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki pareshani bilkul samajh rahi hoon sir-- matlab Neha ji, aapka 499 rupaye ka ye order hai aur hum isko priority par lenge.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap pehle theek se check kijiye, amount 499 nahi hai, wo toh advance tha, baaki payment alag hai, aapko basic details bhi nahi pata kya?",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maaf kijiye Neha ji, system mein yehi amount reflect ho raha hai, lekin main aapki problem ko solve karne ke liye poori koshish kar rahi hoon, kripya thoda dhairya rakhein.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dhairya kaise rakhun? Mera kaam ruka hua hai wahan par! Mujhe abhi resolution chahiye warna main consumer forum mein complaint daal dungi.",
+      "start": 47.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka gussa samajh sakti hoon Neha ji, aapka yehi attitude rahega toh hum kaise baat karenge? Par chaliye, main aapke liye ek nayi complaint register kar deti hoon.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera attitude kharab hai ya aap logo ki service? Aap mujhse aise baat nahi kar sakti hain! Thame your tone!",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, main behad vinamrata se baat kar rahi hoon aur mera uddeshya sirf aapki samasya ka samadhan karna hai, kripya aap bhi shant ho jayiye.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shant kaise rahun jab aapka product hi kachra bheja hai? Mujhe abhi iska refund ya replacement chahiye, aur wo bhi ekdum fast.",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main samajhti hoon. Aapka damaged product ka issue humne note kar liya hai aur iske liye main ek nayi request bana rahi hoon.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehle se koi ticket open hai kya iske upar? Check kariye zara.",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ek minute dijiye... haan ji, aapka ek purana open ticket pehle se hi system mein hai, T-1292 number se.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1292? Toh phir us par ab tak koi action kyun nahi liya gaya? Aap log kya sochte hain, customer paagal hai?",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main maafi chahti hoon ki us par abhi tak karwayi nahi ho payi, lekin ab main is purane ticket T-1292 ke sath hi is naye damage issue ko update kar deti hoon.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, update kariye aur mujhe iska ek naya reference number dijiye jo main track kar sakoon.",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main aapko ek naya complaint ticket number de deti hoon, ye hai T-1450.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1450 note kar liya hai maine. Ab ye bataiye ki ye item pickup kab hoga aur naya wala kab milega?",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hamara delivery executive agle 2 se 3 working days mein aapke address par aakar damaged mixer grinder ko pickup kar lega.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur pickup ke kitne din baad naya product deliver hoga?",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Pickup complete hone ke baad, agle 4 se 5 working days ke andar naya mixer grinder aapke paas deliver ho jayega.",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye agar is baar bhi kharab item aaya na, toh main ShopKart ka app hamesha ke liye uninstall kar dungi.",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki narazgi poori tarah samajh sakti hoon Neha ji, aur main aashwasan deti hoon ki is baar aapko aisi koi shikayat ka mauka nahi milega.",
+      "start": 161.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, agar aapne kaha hai toh main thoda wait kar leti hoon is process ke liye.",
+      "start": 167.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya Neha ji aapke sahyog ke liye, kya main aapki iske alawa aur koi sahayata kar sakti hoon?",
+      "start": 173.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, filhal aur kuch nahi chahiye, bas mera kaam time par ho jaye wahi kaafi hai.",
+      "start": 179.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Neha ji, ShopKart mein call karne ke liye dhanyawad, aapka din shubh rahe.",
+      "start": 185.0
+    }
+  ]
+}

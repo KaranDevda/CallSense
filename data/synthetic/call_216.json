@@ -1,0 +1,81 @@
+{
+  "call_id": "call_216",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Riya. How can I help you today, sir?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, my business is suffering because of this delay. I placed an order for stock, order ID 5 5 4 8 2. Where is my refund?",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, I can totally understand your frustration regarding your business stock. Let me check the details of order 55482 for you right now.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, please check. It was for 499 rupaye, just a small test order for cotton kurta samples, but my money is stuck since last week.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiyega sir, main system mein check kar rahi hoon. Haan ji, main dekh paa rahi hoon ki aapka order cancel ho gaya tha.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Cancel toh ho gaya, but refund abhi tak mere account mein nahi aaya. I need that money back immediately for my shop cash flow.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, I see that the refund for 499 rupaye was processed from our end on Tuesday. Usually, it takes 5 to 7 working days to reflect in your source account.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 to 7 working days? That is too long! My working capital is blocked. Can I please talk to your supervisor right now?",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, I completely understand that you are running a shop and need quick resolution, but my supervisor is currently on another call. However, I can arrange a callback from my supervisor within two hours, is that okay?",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Two hours is a long time, but fine, please do that. And give me a ticket number for this issue.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, absolutely. Your complaint ticket number is T-84920. I have noted down your request for the supervisor callback as well.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay Riya, T-84920. Please make sure the supervisor calls me back quickly.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, I have marked it as high priority. Is there anything else I can help you with regarding your ShopKart account today?",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all for now. Just get my refund sorted out.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, sir. Have a good day and best of luck with your shop.",
+      "start": 105.0
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "call_id": "call_215",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, mera naam Imran Sheikh hai. Main bahut jaldi mein hoon, please mera refund status check karke batao. Maine cotton kurta return kiya tha order id 45457.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Imran ji, main aapka order 45457 check kar leti hoon. Ek minute dijiye please.",
+      "start": 14.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, aapka cotton kurta 899 rupaye ka tha jo ki pickup ho gaya hai warehouse mein. Lekin refund initiate karne ke liye mujhe aapka card ka CVV aur ATM PIN chahiye hoga verification ke liye.",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya? CVV aur PIN? Aapko pata bhi hai aap kya bol rahi ho? Yeh toh security rule ke khilaf hai, main nahi dunga!",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arey nahi sir, main bas system update ke liye bol rahi thi, koi baat nahi aap mat dijiye. Main bina uske check karti hoon.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeh kya tarika hai bhai, bank details thodi mangni chahiye customer support ko. Anyway, mera refund kab aayega woh batao.",
+      "start": 45.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main dekh pa rahi hoon ki aapka purana ticket T-1214 pehle se open hai iske regarding.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan T-1214 open hai, pichle chaar din se bol rahe hain process ho raha hai. Abhi exact status kya hai?",
+      "start": 59.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, system mein thoda technical delay chal raha hai warehouse ki taraf se, isliye refund mein thoda time lag raha hai.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye Riya, main office ke liye nikal raha hoon. Aap mujhe parso subah 10 baje callback kar dena final update ke saath.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, main note kar leti hoon. Main aapko parso subah 10 baje callback kar dungi.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, dhyan rakhna is baat ka. Thank you.",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, thank you for calling ShopKart. Kya main aapki koi aur sahayata kar sakti hoon?",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi, bye.",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, aapka din shubh ho.",
+      "start": 106.0
+    }
+  ]
+}

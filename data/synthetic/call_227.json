@@ -1,0 +1,121 @@
+{
+  "call_id": "call_227",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai, mera naam Riya hai, main aapki kya madad kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, main Deepak Yadav bol raha hu. Mujhe ek order cancel karna hai jaldi se.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Deepak ji, main bilkul aapki help kar deti hu. Aap apna order ID bata sakte hain please?",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan order ID hai 4 2 2 0 1.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, main check kar rahi hu. Order 42201... ye ek bedsheet set hai 2499 rupaye ka, right?",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi hai. Please isko cancel kar do, mujhe abhi urgent meeting me jana hai.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajh sakti hu. Aapka order abhi dispatch nahi hua hai, toh ye easily cancel ho jayega.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut badiya. Jaldi se kar do please.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, ek minute dijiye, main system me cancellation request process kar deti hu.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main line pe hu.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Deepak ji, process ho raha hai. Thoda sa time lag raha hai network slow hai.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Koi baat nahi, jaldi ho jaye bas.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, almost ho gaya hai sir.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ok.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, ye lijiye cancellation submit ho gaya hai.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Aur refund ka kya status rahega?",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Refund aapka original payment method pe 5 se 7 working days me credit ho jayega.",
+      "start": 99.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, 5 to 7 days matlab next week tak aa jana chahiye.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, maximum 7 working days lagenge.",
+      "start": 111.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sahi hai. Confirmation message aa gaya kya?",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bas system se trigger ho raha hai, ek-do minute me aapko SMS mil jayega.",
+      "start": 124.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya, thanks for your help.",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi bahut dhanyawad ShopKart call karne ke liye, have a good day sir.",
+      "start": 137.0
+    }
+  ]
+}

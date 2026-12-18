@@ -1,0 +1,37 @@
+{
+  "call_id": "call_219",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "14843",
+    "amount": 499,
+    "product": "phone cover",
+    "callback_time": null,
+    "refund_promise_days": 1
+  },
+  "violations": [
+    {
+      "rule_id": "R2",
+      "evidence_quote": "I promise that your refund will be credited in 1 day.",
+      "turn_index": 30
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "14843",
+        "topic": "refund_status"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R2"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

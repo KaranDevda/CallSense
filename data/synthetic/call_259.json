@@ -1,0 +1,91 @@
+{
+  "call_id": "call_259",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer care mein aapka swagat hai, mera naam Riya hai. Main aapki kya madad kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, main Ananya Das bol rahi hoon. Mera order 76314 hai, ek mixer grinder jo mujhe aaj milna chahiye tha, par abhi tak deliver nahi hua aur mujhe office ke liye nikalna hai!",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, main samajh sakti hoon aapko urgent hai. Main aapke order 76314 ki details check kar leti hoon, ek minute dijiye.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please thoda jaldi kijiye, tracking mein dikha raha hai ki out for delivery hai subah se, par delivery boy ka phone bhi nahi lag raha.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maine check kiya system mein, order 76314 ke liye aapne 1599 rupaye pay kiye hain aur yeh aaj hi out for delivery mark hua hai local hub se.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin agar aaj nahi mila toh main ghar par nahi rahungi kal, phir delivery kaise hogi? Mera poora schedule kharab ho gaya hai.",
+      "start": 37.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry Ananya ji, main abhi delivery executive ko directly call karke connect karne ki koshish karti hoon ki wo aapke ghar pahunchne se pehle deliver kare.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Agar wo phone nahi uthaye toh kya hoga? Aap log pehle se kyun nahi batate ki delay hone wala hai?",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji aapka gussa hona bilkul sahi hai, traffic ya route ki wajah se kabhi kabhi delay ho jata hai. Main aapki complaint register kar deti hoon jisse priority mile.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, complaint number de dena aur please ensure karo ki aaj hi mil jaye.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main ek ticket create kar rahi hoon jiska number T-8942 hai. Isse delivery partner ko urgent alert jayega.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8942, theek hai note kar liya maine. Please ensure ki wo mujhe call kar le aane se pehle.",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, maine delivery boy ke notes mein mention kar diya hai ki wo aane se pehle aapko phone karega.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, thank you Riya. Main abhi nikal rahi hoon office ke liye, par umeed hai wo aa jaye.",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bahut shukriya ShopKart call karne ke liye. Kya main aapki koi aur sahayata kar sakti hoon?",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi tha, thank you.",
+      "start": 106.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Have a nice day ahead, Ananya ji. Bye bye.",
+      "start": 112.0
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "call_id": "call_235",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, thank you for calling ShopKart support. My name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, actually I have two issues. First, my payment failed for an order of 4 9 9 rupaye, but money got debited. And second, I need to change my delivery address for that same order.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can certainly help you with both of those things, maam. May I please have your registered phone number or order ID to verify your account?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, my order id is 8 1 5 5 3.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Sneha ji. I can see your order 81553 for the mixer grinder here. Let us address the address change first, and then we will look at the payment failure.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes please, my new address is Flat number 4 B, Green Park Apartments, MG Road, Bangalore.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. Let me update that in our system right now. Please give me just one moment... Okay, I have successfully updated the delivery address to Green Park Apartments on MG Road.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That is super fast, thank you so much! Now regarding the payment failure for 499 rupees...",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, for the payment issue of 499 rupaye, I have raised a tracking ticket for you. Your complaint ticket number is T-1234.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, ticket T-1234. When will this money be refunded or updated?",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "As per our company policy, failed payment reconciliations take 5 to 7 working days to reflect back in your original source account.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, understood. Thank you for your help today!",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can assist you with today, Sneha ji?",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Have a good day!",
+      "start": 94.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a wonderful day, goodbye!",
+      "start": 99.0
+    }
+  ]
+}

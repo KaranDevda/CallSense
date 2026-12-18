@@ -1,0 +1,91 @@
+{
+  "call_id": "call_254",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am in a bit of a rush. My payment failed for an order of 1,299 rupaye for a bluetooth speaker, but the money got debited from my bank account.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand your concern, sir. Let me check that for you right away. Could you please share your registered phone number or order ID?",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, my order ID is 31397.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Rohan ji. Let me pull up order number 31397 on my screen. Please give me just a moment.",
+      "start": 23.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, please check quickly because I have a meeting in five minutes.",
+      "start": 29.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the order for the bluetooth speaker here. The payment status is showing as failed at our payment gateway end.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "If it failed, why did the money get debited? How do I get it back?",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry, sir. When bank transactions fail like this while our system records a failure, the amount is automatically reversed by your bank.",
+      "start": 49.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Automatically? How many days will it take? Because last time with another app it took forever.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Typically, it takes 3 to 5 working days for the refund to reflect in your original payment method, sir.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Is there any reference number I should note down in case it doesn't come?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, I am generating a complaint ticket right now for this failed transaction. Your ticket number is T-8942.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8942, got it. Let me write that down.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can assist you with regarding this order today?",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that's all I needed. Thanks for the quick help.",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are most welcome, Rohan ji. Thank you for shopping with ShopKart. Have a great day!",
+      "start": 98.0
+    }
+  ]
+}

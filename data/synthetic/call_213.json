@@ -1,0 +1,121 @@
+{
+  "call_id": "call_213",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart me aapka swagat hai, mera naam Riya hai, main aapki kya madad kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, yaar mera dimag kharab ho rakha hai. Main kitne dino se refund ka wait kar rahi hu aur abhi tak kuch nahi aaya.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajh sakti hu ki aap pareshan hai, main zaroor check karti hu. Aap apna registered mobile number ya order id bata sakte hain?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id hai 98100 aur maine ek cotton kurta order kiya tha jiska amount 1599 rupaye tha.",
+      "start": 22.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji, main 98100 order id check kar rahi hu. Ek minute dijiye please.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi karo na yaar, return pickup hoke do hafte se zyada ho gaya hai.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main dekh sakti hu ki aapka cotton kurta warehouse pahuch gaya tha aur quality check bhi ho gaya hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "To phir paise kyu nahi aaye abhi tak bank account me? Har baar bolte hain aa jayenge.",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main check kar rahi hu ki system me kyu delay hua hai, aap thoda sa hold karengi please?",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan theek hai, par jaldi batao please, mujhe bohot urgent kaam hai.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh pa rahi hu ki refund process initiate toh hua tha par technical error ki wajah se stuck ho gaya hai.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Technical error mera problem thodi na hai! Mujhe mere 1599 rupaye wapas chahiye aaj hi.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki baat samajhti hu, main isko high priority pe escalate kar deti hu finance team ko.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ek ticket number bhi de do taaki main baad me follow up kar saku.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka ticket number hai T-5489. Isse aap status track kar sakti hain.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-5489 note kar liya maine. Par mujhe ye batao ki exact kab tak milega refund?",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji hamara standard policy 5 to 7 working days ka hota hai, par kyunki ye stuck ho gaya tha, main senior se baat karke callback arrange karwa deti hu.",
+      "start": 119.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab karwaogi callback? Mujhe exact time batao.",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko parso subah 10 baje callback mil jayega hamari taraf se.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai parso subah 10 baje ka bol rahi ho toh phone aa jaana chahiye.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, aapko time pe call aa jayega. Aur kuch help chahiye kya aapko Sneha ji?",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas mera refund jaldi se clear karwa do, aur kuch nahi chahiye.",
+      "start": 155.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji, ShopKart me call karne ke liye shukriya, aapka din shubh ho.",
+      "start": 162.0
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "call_id": "call_239",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta namaste. Yeh maine na ek mixer grinder mangwaya tha apne bete ke ghar ke liye, par woh kharab nikla to wapas kiya tha. Uska 3,999 rupaye ka refund abhi tak nahi aaya hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main samajh sakti hoon. Aap pareshan mat hoiye. Kya aap mujhe apna order id bata sakte hain kripya?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id? Ek minute beta, kahin likha tha... haan mil gaya, 38204 hai.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji. 38204. Main check kar rahi hoon system mein. Thoda sa samay dijiye.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan aaram se dekhiye. Mujhe thoda kam samajh aata hai ye sab online ka, mera beta kehta hai ki mummy aap hi baat kar lo.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi uncle ji, main poori help karungi aapki. Aapka ye ordermixer grinder ka hi hai na? 3,999 rupaye amount hai.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, wahi hai. Aur pickup wale le bhi gaye the pichle hafte hi.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, pickup toh ho gaya hai aur quality check bhi complete ho chuka hai. Refund initiate ho gaya hai bank mein.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir paisa mere account mein kyun nahi aaya abhi tak? Bank wala bol raha hai ki kuch code chahiye hoga.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Acha uncle ji, verification ke liye na mujhe aapka woh jo debit card par number hota hai 16 digit ka, aur peeche jo CVV hota hai, woh batana padega.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Debit card ka number? Beta mujhe dar lagta hai ye sab dene mein, theek hai na ye?",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji bilkul safe hai, bas system mein update karna padega tabhi refund aage badhega.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai, card yahi rakha hai... number likha hai 4532... ek minute, aage kya hai...",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sun rahi hoon, boliye aage ka number aur CVV bhi.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta mujhe na thoda ghabrahat ho rahi hai, kya main kisi bade officer se baat kar sakta hoon? Koi supervisor ho toh unse baat kara do.",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul uncle ji, main abhi aapki call apne supervisor ko transfer kar deti hoon. Ek minute line par baniye.",
+      "start": 119.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan theek hai beta, jaldi karao.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji line par rahiye please.",
+      "start": 132.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main sun raha hoon.",
+      "start": 138.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hello, main Riya hi bol rahi hoon wapas. Supervisor abhi busy hain, main hi aapki aage sahayata kar deti hoon.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha beta... woh card wala number baad mein dun kya? Pehle ye batao ki ticket number kya hai iska?",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji iska ticket number T-8942 hai. Aap isko note kar lijiye.",
+      "start": 161.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, T-8942 likh liya maine. Ye refund kab tak aa jayega waise?",
+      "start": 169.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Uncle ji hamara policy 5 se 7 working days ka hota hai, toh uske andar aa jayega.",
+      "start": 177.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay beta, theek hai.",
+      "start": 184.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka complaint register ho gaya hai aur refund process mein hai. Thank you for calling ShopKart, namaste.",
+      "start": 191.0
+    }
+  ]
+}

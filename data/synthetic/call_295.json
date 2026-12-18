@@ -1,0 +1,111 @@
+{
+  "call_id": "call_295",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, yeh main first time order kiya tha app se, running shoes mangwaya tha order 21908.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Welcome to online shopping, Deepak ji! Haan ji, main aapka order 21908 check kar leti hoon. Ek minute dijiye.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine cancel kar diya tha woh shoes, kyunki size galat ho gaya tha, toh mujhe uska refund nahi dikh raha hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main dekh pa rahi hoon ki aapka order running shoes ka 2,499 rupaye ka tha aur woh cancel ho chuka hai.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh refund kab tak aayega? Mujhe app mein kuch samajh nahi aa raha hai, yeh mera pehla baar hai na.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul pareshan mat hoiye Deepak ji, sab theek ho jayega. ShopKart ka standard refund policy 5 to 7 working days ka hota hai.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Accha, toh woh mere bank account mein aayega ya kahin aur?",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Refund aapke original payment method mein hi transfer hoga, jisse aapne 2,499 rupaye pay kiye the.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, payment toh maine UPI se kiya tha toh UPI mein hi aana chahiye na?",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, bilkul usi UPI id ya bank account mein credit hoga jisse transaction hua tha.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur mujhe koi message aayega kya jab refund initiate hoga?",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, jaise hi yahan se process hoga, aapko registered mobile number par SMS aur email notification mil jayega.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, agar 7 din mein nahi aaya toh mujhe kya karna padega?",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar 7 working days ke baad bhi na aaye toh aap dobara call kar sakte hain, main aapko ek complaint ticket number de deti hoon.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket number de dijiye, taaki yaad rahe.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-8821. Aap ise note kar lijiye.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, T-8821 maine note kar liya hai.",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achhe. Kya main aapki kuch aur madad kar sakti hoon aaj?",
+      "start": 157.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi janna tha. Thank you.",
+      "start": 164.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, Deepak ji. Have a wonderful day ahead!",
+      "start": 172.0
+    }
+  ]
+}

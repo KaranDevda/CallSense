@@ -1,0 +1,38 @@
+{
+  "call_id": "call_274",
+  "intent": "address_change",
+  "secondary_intent": "complaint_about_agent",
+  "entities": {
+    "order_id": "53113",
+    "amount": 299,
+    "product": "backpack",
+    "callback_time": "kal shaam 6 baje",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "53113",
+        "topic": "address_change"
+      }
+    },
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "53113",
+        "topic": "complaint_about_agent"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "kal shaam 6 baje"
+      }
+    }
+  ],
+  "tricky": "two_intents",
+  "verified": false,
+  "warnings": []
+}

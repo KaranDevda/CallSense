@@ -1,0 +1,37 @@
+{
+  "call_id": "call_261",
+  "intent": "payment_failure",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "46953",
+    "amount": 899,
+    "product": "mixer grinder",
+    "callback_time": "tomorrow at 6 pm",
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R8",
+      "evidence_quote": "Thank you for contacting ShopKart, goodbye and have a great day.",
+      "turn_index": 23
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "46953",
+        "topic": "payment_failure"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "tomorrow at 6 pm"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

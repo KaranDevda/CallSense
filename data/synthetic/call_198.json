@@ -1,0 +1,121 @@
+{
+  "call_id": "call_198",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart customer support, main Riya baat kar rahi hu. Main aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste Riya ji. Mera shop hai local market me aur maine ek backpack order kiya tha stock ke liye, order id 41252 hai. 899 rupaye ka payment bhi ho gaya tha, par abhi tak deliver nahi hua!",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, main aapka order id 41252 check kar leti hu. Ek minute dijiye mujhe.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Jaldi kijiye please. Mera customer wait kar raha hai us bag ke liye, aapke delivery partner ki wajah se mera business kharab ho raha hai.",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hu aapki pareshani, sir. Main system me dekh pa rahi hu ki aapka backpack wala order dispatch ho gaya tha, par courier hub me hold par hai.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hold par kyu hai? Maine do din pehle hi book kiya tha. Aap log time par deliver nahi kar sakte toh website par kyu likhte ho fast delivery?",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka gussa bilkul jayaz hai sir. Kuch transit issues ki wajah se delay hua hai.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe reason nahi chahiye, mujhe mera parcel chahiye aaj hi. Mera dukan ka naam Tiwari Store hai, waha pahuch jana chahiye.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Tiwari Store par delivery ke liye main priority request raise kar deti hu local hub manager ko.",
+      "start": 66.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna time lagega? Kal tak nahi aaya toh mujhe order cancel karna padega.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar leti hu ki kab tak aayega. Aap please line par baniye.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, jaldi dekho.",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Dhanyawad wait karne ke liye sir. Hub manager se baat hui hai, kal subah 11 baje tak aapka order deliver ho jayega.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal subah tak? Pक्का na? Agar kal nahi aaya toh main consumer forum me complaint karunga.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main poori koshish kar rahi hu sir ki aapko kal subah tak mil jaye.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Koshish nahi, mujhe assurance chahiye.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main iske liye ek complaint bhi register kar deti hu jiska ticket number T-4589 hai. Isse priority tracking milti hai.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, T-4589 note kar liya maine. Agar kal nahi mila toh main dobara call karunga.",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aap kar sakte hain. Aapko ticket SMS par bhi mil jayega.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, dhanyawad.",
+      "start": 152.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hu?",
+      "start": 159.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi, time par deliver karwa dena.",
+      "start": 166.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Zaroor sir. ShopKart me call karne ke liye shukriya, aapka din shubh rahe!",
+      "start": 173.0
+    }
+  ]
+}

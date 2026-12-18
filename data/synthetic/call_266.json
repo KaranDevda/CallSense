@@ -1,0 +1,131 @@
+{
+  "call_id": "call_266",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello ma'am, woh mera ek order tha mixer grinder ka, uska order id 70221 hai. Uska total 1,299 rupaye tha. Mujhe wo cancel karna hai please jaldi.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Imran ji, main aapka order check kar leti hoon. Ek minute dijiye please.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji jaldi karo yaar, mujhe thoda tension ho raha hai kyunki wo shipped dikha raha hai system mein.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh paa rahi hoon ki order number 70221 already dispatch ho chuka hai hamare warehouse se.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dispatch ho gaya? Par maine toh subah hi bola tha cancel karne ko! Ab kya hoga?",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap chinta mat kijiye, jab delivery boy aapke paas aayega product leke, tab aap usse bol sakte hain ki mujhe nahi chahiye, aap return le lo.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe ye sab jhanjhat nahi chahiye ma'am, aap abhi ke abhi raste se wapas bula lo na usko.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir systemically shipped items ko beech raste se cancel karna possible nahi hota hai hamari taraf se.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre yaar, aap aise kaise bol rahe ho? Mera paisa phans jayega na fir bank mein!",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi sir, jaise hi product wapas warehouse pahunchega, aapka poora amount aapke original payment method mein refund ho jayega.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitne din lagenge refund aane mein? Mera college ka kharcha hai wo, mujhe thoda urgent chahiye.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hamari policy ke mutabiq, product warehouse mein receive hone ke baad 5 se 7 working days lagte hain refund process hone mein.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Panch se saat din? Yeh toh bahut jyada hai. Mujhe abhi kisi senior officer ya supervisor se baat karni hai, please mujhe transfer karo call.",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, agar aap chahte hain toh main aapki baat supervisor se kara sakti hoon ya fir ek escalation ticket raise kar sakti hoon.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan supervisor se hi baat karao, unhi ko bolunga main ki mera order turant cancel karein.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapki problem, par abhi saare supervisors dusri calls par hain. Main aapka request note kar leti hoon.",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab tak aayega call fir? Aise thodi na hota hai ki sab busy hain.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapko guarantee de rahi hoon ki parso subah 10 baje tak hamare senior supervisor aapko khud call karenge.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thek hai, parso subah 10 baje call aana chahiye. Aur iska koi ticket number milega kya mujhe?",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapka complaint ticket number hai T-1265. Aap ise note kar sakte hain.",
+      "start": 156.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1265, theek hai. Maine note kar liya hai.",
+      "start": 163.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Imran ji cooperate karne ke liye. Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas, mera kaam ho gaya. Parso subah call karwa dena bas.",
+      "start": 177.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, aapka din shubh ho, ShopKart mein call karne ke liye dhanyawad.",
+      "start": 184.0
+    }
+  ]
+}

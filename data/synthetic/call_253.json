@@ -1,0 +1,141 @@
+{
+  "call_id": "call_253",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Riya hai, mai aapki kya sahayta kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, dekhiye mera ek order tha wireless earbuds ka order id 66458, wo mujhe bohot late mila hai aur upar se box open kiya toh andar se product completely damaged nikla hai yaar.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, mai samajh sakti hu aapka frustration. Delivery delay aur damaged product ke liye mai aapse kshama chahti hu. Ek minute dijiye, mai details check karti hu.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please thoda jaldi kijiye, meri ek meeting hai 15 minute me toh mujhe jaldi nikalna hai.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Deepak ji, mai jaldi se complete kar deti hu. Maine order id 6 6 4 5 8 open kar liya hai, ye wireless earbuds 2,499 rupaye ke the jo ki aapko kal deliver hue hain.",
+      "start": 24.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan kal hi mila hai late evening ko, aur dabha khola toh andar se case tuta hua tha aur chalu bhi nahi ho raha hai.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, verification ke liye kya aap apne registered mobile number se baat kar rahe hain?",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, mera yehi number registered hai.",
+      "start": 43.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir confirm karne ke liye. Mai aapka ye issue note kar leti hu. Kyunki ye damaged product ka case hai, iske liye mai ek complaint ticket raise kar rahi hu.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ticket bana dijiye, par mujhe ye bataiye ki delivery itni late kyu hui? Maine express shipping ke liye extra pay kiya tha.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, delivery partner ki taraf se kuch logistic issues the jiske karan delivery delay hui, uske liye hume khed hai.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, ab iska replacement milega ya refund?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, aap dono me se koi bhi option choose kar sakte hain. Replacement ya fir full refund.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe refund chahiye seedha bank account me. Dubara same item nahi mangwana mujhe.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Deepak ji, maine aapka refund request note kar liya hai.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur haan, wo pickup kab hoga? Mujhe ghar pe rehna padega kya?",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, pickup ke liye delivery executive aayega 24 se 48 ghante me. Wo aapko call karke aayega.",
+      "start": 99.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, aur refund kitne din me aayega mere account me?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Item pickup hone ke baad ShopKart policy ke mutabiq 5 se 7 working days ke andar refund aapke original payment source me credit ho jayega.",
+      "start": 111.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, theek hai.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine aapka complaint ticket generate kar diya hai jiska number hai T-34891.",
+      "start": 122.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, ye ticket number SMS pe bhej dijiyega please.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, registered mobile number par SMS bhej diya gaya hai.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan mil gaya message. Thank you Riya, abhi mujhe meeting ke liye nikalna padega.",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, all the best for your meeting. Kya mai aapki iske alawa aur koi sahayta kar sakti hu?",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi, thank you, bye.",
+      "start": 152.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Aapka din shubh ho, namaste.",
+      "start": 156.0
+    }
+  ]
+}

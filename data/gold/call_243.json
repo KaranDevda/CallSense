@@ -1,0 +1,24 @@
+{
+  "call_id": "call_243",
+  "intent": "payment_failure",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "93358",
+    "amount": 499,
+    "product": "bedsheet set",
+    "callback_time": "kal shaam 6 baje",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "kal shaam 6 baje"
+      }
+    }
+  ],
+  "tricky": "near_violation",
+  "verified": false,
+  "warnings": []
+}

@@ -1,0 +1,111 @@
+{
+  "call_id": "call_234",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Haan suno, main Neha bol rahi hoon. Tumhare ek agent ne mujhse bohot hi badtameezi se baat ki hai aaj subah!",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, main samajh sakti hoon ki aap pareshan hain aur aisi baat sunkar mujhe bhi dukh hua. Kripya aap apna registered mobile number ya order ID bata sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID lo -- 7 4 8 8 0 hai mera order ID. Bedsheet set mangwaya tha 299 rupaye ka, aur uske baad jab maine call kiya toh agent ne phone cut kar diya beech mein hi!",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Neha ji, order ID 74880 confirm ho gaya hai. Bedsheet set ke regarding hi aapki baat hui thi na? Main ek baar system check kar leti hoon.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, wahi bedsheet set. Aur raste mein hoon main abhi toh bohot shor ho raha hai yahan par, par mujhe abhi ke abhi action chahiye us agent ke khilaf!",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main bilkul samajh sakti hoon aapka gussa, Neha ji. Shoring zyada hai toh aap thoda aaram se bataiye, main aapki puri baat sun rahi hoon.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine kaha na ki us agent ne mujhe beech mein hi tok diya aur rudaely baat ki. Main complaint raise karna chahti hoon uske khilaf!",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka complaint hum register kar rahe hain. Main ek complaint ticket number generate kar deti hoon, ek minute dijiye.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi karo, mujhe aur bhi kaam hain. Bahar traffic ki aawaz bhi bohot aa rahi hai.",
+      "start": 69.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki complaint successfully log ho gayi hai Neha ji, aur iska ticket number hai T-98214.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-98214 theek hai. Par mujhe ye batao ki us employee par kya action liya jayega?",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, humari quality team is call recording ko review karegi aur agar agent ki taraf se koi bhi inappropriate behavior paya gaya, toh strict disciplinary action liya jayega.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thik hai, mujhe iska update kab tak milega? Aise toh koi bhi customer se badtameezi karke nikal jayega kya?",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji nahi, hum apne customers ki respect ko sabse upar rakhte hain. Humari team aapko kal shaam 6 baje tak call karke update degi iske baare mein.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal shaam 6 baje? Theek hai, yaad rakhna, agar call nahi aaya na toh main dobara call karungi aur is baar aur bada issue banaungi.",
+      "start": 116.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, main note kar leti hoon. Aapko kal shaam 6 baje tak definitely call mil jayega.",
+      "start": 124.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai, itna hi kehna tha mujhe. Abhi main phone rakh rahi hoon.",
+      "start": 131.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji. ShopKart mein call karne ke liye dhanyawaad. Kya main aapki kuch aur sahayta kar sakti hoon aaj?",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur kuch nahi chahiye. Bye.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji, aapka din shubh rahe. Namaste.",
+      "start": 151.0
+    }
+  ]
+}

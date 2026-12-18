@@ -1,0 +1,161 @@
+{
+  "call_id": "call_243",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart me aapka swagat hai, mera naam Riya hai. Aaj me aapki kya sahayta kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah Riya ji, swagat toh aapka aise ho raha hai jaise red carpet bichaya ho. Par mera paisa jo gayab hua hai na bank se, uska swagat kab hoga?",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir-- matlab mam, me samajh sakti hu aapki pareshani. Aapko payment me kuch issue aa raha hai kya?",
+      "start": 17.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Issue nahi aa raha ji, full disaster ho gaya hai. Small shop chalaati hu, ek ek paisa count karke business chalana padta hai. Mera order id 9 3 3 5 8 hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Lakshmi ji, me details check kar leti hu. Aap apna registered phone number confirm kar sakti hain please?",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Number wahi hai jisse phone lagayi hu. Aur aap system me check nahi kar pa rahi ho ki order id 93358 ke liye 499 rupaye kat gaye mere account se?",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mil gaya hai mujhe. Order for bedsheet set. Let me see... yaha dikha raha hai ki payment status failed hai, par aapke bank account se amount debit ho gaya hai kya?",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah re genius! Wahi toh ro ro ke bata rahi hu ki account se 499 rupaye nikal gaye aur app bol raha hai payment unsuccessful. Dukan pe customer aakar khada hai aur yaha payment ka tamasha chal raha hai.",
+      "start": 59.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry Lakshmi ji. Kai baar bank server ki wajah se transaction atak jata hai beech me. Yeh amount automatic aapke source account me refund ho jata hai.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Automatic! Arre wah, matlab jaise jadoo hota hai na? Kitne dino me hoga yeh jadoo, thoda calendar mark karke rakhu?",
+      "start": 76.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart refund policy ke anusaar, refunds normally take 5-7 working days aur bank may sometimes show it slightly earlier than that.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Paanch se saat din? Acha ji! Tab tak mera dukan ka rent kaun bharega, aapka woh automated system?",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Me samajhti hu aapka gussa, Lakshmi ji. Business ke liye cash flow kitna important hota hai yeh mai jaanti hu.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pata hai toh jaldi theek karo na. Ek toh pehle se mera ek ticket open hai T-1242, uska bhi koi ata pata nahi hai.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye me check karti hu woh open ticket... ji T-1242 delivery delay ke liye tha na? Uspar team kaam kar rahi hai.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kaam kar rahi hai matlab bas file dabakar baithi hai. Ab yeh naya 499 ka kissa shuru ho gaya. Mera bedsheet set order bhi cancel ho gaya kya is chakkar me?",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ji, bedsheet set ka order placed hai kyunki system ne naya payment link generate karne ka option diya hai, but aap chahein toh dobara pay mat kijiye jab tak pehla wala clear nahi hota.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dobara pay karungi toh mera dukan hi band karna pad jayega. Mujhe mera paisa wapas chahiye jaldi se jaldi.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Lakshmi ji. Me is payment failure ke liye ek naya complaint ticket raise kar deti hu jisse finance team isko priority par dekhegi.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye ticket raise kijiye, par mujhe ticket number SMS pe mil jana chahiye. Bas hawai baatein mat karo.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, aapko SMS par ticket number mil jayega. Me yeh bhi kar rahi hu ki payment gateway se status re-verify karne ka request daal deti hu.",
+      "start": 166.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Aur haan, kal subah nahi, kal shaam ko call karke update dena mujhe ki kya status hai.",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji, me note kar leti hu. kal shaam 6 baje me aapko callback karwa dungi.",
+      "start": 182.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye time pe call aana chahiye, nahi toh agli baar dukan ka board lagakar ShopKart ke khilaf prachar karungi.",
+      "start": 190.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa mauka nahi denge Lakshmi ji, aapka complaint number generate ho gaya hai aur background process initiate kar diya hai humne.",
+      "start": 198.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, thoda toh bharosa rakhna hi padta hai aap logo par. Dekhte hain kitni jaldi aata hai paisa.",
+      "start": 206.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, hum puri koshish karenge ki jald se jald resolve ho jaye. Aapka naya complaint ticket number hai T-1246.",
+      "start": 214.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1246, theek hai note kar li. Ab rakhti hu, dukan pe customer aa gaya hai.",
+      "start": 222.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul. ShopKart se baat karne ke liye shukriya. Kya me aapki kuch aur sahayta kar sakti hu iske alawa?",
+      "start": 230.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi kafi hai mere mental peace ke liye. Bye.",
+      "start": 238.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Lakshmi ji, aapka din shubh rahe.",
+      "start": 245.0
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "call_id": "call_210",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Amit. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, my name is Deepak Yadav. I am calling about a refund status for my order.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Mr. Deepak Yadav, I can check that for you right away. What is your 16 digit debit card number and the CVV on the back so I can process the refund directly to your bank account?",
+      "start": 22.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, okay. It is 4532 7812 9043 2165 and the CVV is 482.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you. Let me pull up your account. Your order id 48005 for the phone cover amounting to 499 rupaye--",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, you just told me my order details without asking for my registered phone number first!",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ah, my apologies for that. Let me just confirm, your registered mobile number is ending in 9812, right?",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, that is correct.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for confirming, sir. Now coming back to your refund for the phone cover worth 499 rupaye under order id 48005.",
+      "start": 93.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, when will I get my money back?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "According to our standard ShopKart refund policy, the amount takes 5-7 working days to reflect in your original payment source.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, so 5 to 7 working days. When was the return picked up?",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The return was successfully picked up yesterday from your delivery address.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, excellent. And do I need to do anything else from my side?",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No sir, you do not need to do anything else. The refund will automatically credit to your card.",
+      "start": 162.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Can you please give me a ticket number for this query so I can track it if needed?",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, your complaint reference ticket number is T-9482.",
+      "start": 185.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you, T-9482 is noted down.",
+      "start": 196.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can assist you with today, Mr. Deepak?",
+      "start": 207.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all for now. Thanks for your help.",
+      "start": 218.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a wonderful day!",
+      "start": 229.0
+    }
+  ]
+}

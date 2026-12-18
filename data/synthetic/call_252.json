@@ -1,0 +1,96 @@
+{
+  "call_id": "call_252",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart customer support, my name is Amit. How can I help you today?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. I am calling on behalf of my daughter, Kavita Joshi.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am. To assist you better and protect her account privacy, could you please share the registered mobile number or the order ID?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "The order ID is 43501.",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing that. Just give me one small moment while I pull up the details for order number 43501 on my screen.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see here it is for a mixer grinder amounting to 2,499 rupaye. Am I speaking with Kavita Joshi's mother?",
+      "start": 34.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, I am her mother. She asked me to call because she is busy at her office. We want to cancel this order.",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I completely understand. I can help you with the cancellation request for this mixer grinder right now.",
+      "start": 49.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That is wonderful, thank you so much beta.",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have successfully processed the cancellation for order 43501. Since the payment was prepaid online, the full amount of 2,499 rupaye will be credited back to your original payment source.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "How many days will it take for the money to come back?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "According to ShopKart policy, the refund will reflect in your account within 5 to 7 working days.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, 5 to 7 working days is fine. Will I get a message on my phone about this?",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, you will receive an SMS confirmation on the registered mobile number with your cancellation details and a reference ticket number T-1251 for this request.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That is very helpful. Thank you for your patience with an old person.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arre ma'am, no problem at all, it is our duty. Is there anything else I can help you with today?",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No beta, that is all. Have a good day.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a wonderful day ahead, bye bye!",
+      "start": 121.0
+    }
+  ]
+}

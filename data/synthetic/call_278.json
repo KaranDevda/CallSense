@@ -1,0 +1,111 @@
+{
+  "call_id": "call_278",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye Riya, mera naam Priya Nair hai aur main bahut pareshan hoon. Mera payment cut gaya hai lekin order place nahi hua!",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, main samajh sakti hoon aapki pareshani ko. Main yeh check kar leti hoon. Kya aap apna registered mobile number ya order ID bata sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 1 4 5 1 5 aur amount tha 499 rupaye. Mera backpack ka order tha yeh.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Priya ji, details batane ke liye. Ek minute dijiye, main system me check karti hoon ki 14515 order ka kya status hai.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Jaldi kijiye please, mera paisa account se debit ho chuka hai aur UPI transaction successful tha.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh rahi hoon... aapka transaction 499 rupaye ka gateway par fail dikha raha hai, lekin bank se amount cut gaya hai.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh main bol rahi hoon! Yeh kya bakwaas hai? Mujhko mera backpack chahiye ya fir paisa wapas kijiye abhi.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Priya ji, main aapki gussa samajh sakti hoon. Aise mamle me automatic refund trigger ho jata hai agar bank se amount cut jaye aur merchant ko na mile.",
+      "start": 66.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Automatic refund kitne din me aayega? Mujhe pehle bhi aisi problem aayi thi toh 5-7 working days lage the.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, ShopKart ka standard refund policy 5-7 working days ka hota hai, par main isko high priority pe dal deti hoon.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ek complaint number ya ticket number de dijiye taaki main track kar sakoon.",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Priya ji, aapka complaint ticket number hai T-98765. Main ise note karwa rahi hoon.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur mujhe ek confirmation SMS bhi chahiye ki paisa refund hoga ya nahi.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, jaise hi yeh process complete hoga, aapko registered mobile number par SMS mil jayega.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Agar 5-7 din me nahi aaya toh kya karungi main? Phir se call karna padega?",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar usse pehle update chahiye ho toh aap kal shaam 6 baje hume dobara call kar sakti hain aur yeh ticket number bata sakti hain.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, ummeed hai is baar jaldi ho jayega. Thank you.",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka shukriya Priya ji. ShopKart me call karne ke liye dhanyawad. Kya main aapki kuch aur sahayta kar sakti hoon?",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi tha. Bye.",
+      "start": 152.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, aapka din shubh ho!",
+      "start": 158.0
+    }
+  ]
+}

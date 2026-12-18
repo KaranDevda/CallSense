@@ -1,0 +1,44 @@
+{
+  "call_id": "call_239",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "38204",
+    "amount": 3999,
+    "product": "mixer grinder",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R1",
+      "evidence_quote": "Acha uncle ji, verification ke liye na mujhe aapka woh jo debit card par number hota hai 16 digit ka, aur peeche jo CVV hota hai, woh batana padega.",
+      "turn_index": 10
+    },
+    {
+      "rule_id": "R8",
+      "evidence_quote": "Aapka complaint register ho gaya hai aur refund process mein hai. Thank you for calling ShopKart, namaste.",
+      "turn_index": 26
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "38204",
+        "topic": "refund_status"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R1"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 27 far from target 55"
+  ]
+}

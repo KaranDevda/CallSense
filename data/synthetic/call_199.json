@@ -1,0 +1,191 @@
+{
+  "call_id": "call_199",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart support, my name is Riya. Am I speaking with Aarav Mehta ji?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan ji, hey Riya, yeah that's me",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hi Aarav, how can I help you today with your shopping experience on ShopKart?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Actually yaar I have two issues with my recent order, total 2 4 9 9 rupaye ka tha",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand. Can you please share your order I D so I can pull up the details?",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, it is order number 2 4 3 4 6",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thanks, let me verify that for you. 2 4 3 4 6, for the study table lamp right?",
+      "start": 39.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan exactly, study table lamp wala order hai mera",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Alright Aarav, I have your account and order details open now. What is the first issue you are facing?",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehla problem toh ye hai ki delivery bohot late ho gayi yaar, it took almost ten days to reach",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry for the delay in delivery, Aarav. Sometimes courier partners face unexpected transit issues.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan par itna late thodi hota hai, exam ke time pe chahiye tha mujhe wo",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I totally get your frustration, especially during exams. I am noting this courier delay feedback in our system.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur doosra problem aur bhi bada hai, jab box khola toh lamp andar se damaged nikla",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh no, a damaged product? That is definitely not what we expect when you order from ShopKart.",
+      "start": 93.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, base uska pura crack ho gaya hai and light bhi flicker kar raha hai",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am really sorry to hear that the study table lamp arrived damaged. Don't worry, we will fix this for you right away.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thanks Riya, jaldi se replacement ya refund karwa do please",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Since you received a damaged item along with the delivery delay, I can raise a return and replacement request for you.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Replacement kitne din mein aa jayega?",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Normally our standard return pickup takes two to three days, and once picked up, the new one reaches you in five to seven working days.",
+      "start": 135.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay cool, aur agar main refund chaahoon toh?",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Refund bhi mil sakta haiaarav, aur hamari policy ke mutabiq refund 5 to 7 working days mein process hota hai after pickup.",
+      "start": 149.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main replacement hi prefer karunga taaki study continue rahe",
+      "start": 155.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Perfect choice. I will process a replacement order for the study table lamp under the same order number 2 4 3 4 6.",
+      "start": 163.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek minute, kya mujhe iske liye koi photo upload karna padega app pe?",
+      "start": 170.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Acha sawal hai. Nahi, main yahin se request raise kar rahi hoon, aapko photo upload karne ki zaroorat nahi padegi.",
+      "start": 178.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, tab toh badiya ho gaya",
+      "start": 184.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me create a service complaint ticket for this damaged product issue so you can track it.",
+      "start": 191.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket number de dena",
+      "start": 196.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Your complaint ticket number is T-88421. I repeat, T-88421.",
+      "start": 203.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Note kar liya maine, T-88421",
+      "start": 209.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Wonderful. The pickup executive will visit your address in the next 48 hours to collect the damaged study table lamp.",
+      "start": 216.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main ghar pe hi rahunga kal bhi",
+      "start": 222.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else regarding your delivery delay or this product that I can assist you with today?",
+      "start": 230.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi Riya, bas itna hi tha. Thanks for quick help",
+      "start": 235.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are very welcome, Aarav. Thank you for calling ShopKart, and have a good day!",
+      "start": 242.0
+    }
+  ]
+}

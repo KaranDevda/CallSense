@@ -1,0 +1,221 @@
+{
+  "call_id": "call_226",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai, mera naam Riya hai. Me aapki kya sahayta kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am calling to check the status of my refund for order 7 2 2 2 7.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, order 72227 ke refund status ke liye call karne ke liye shukriya. Ek minute dijiyega, me check karti hu.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, take your time.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, security check ke liye me aapka registered mobile number confirm kar sakti hu?",
+      "start": 23.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it is 9876543210.",
+      "start": 29.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, details match ho gayi hain. Ye 1,299 rupaye ka amount tha running shoes ke liye, right?",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, exactly. 1299 rupees running shoes ke return ke baad abhi tak credit nahi hue.",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, me dekh sakti hu ki aapka item warehouse me successfully receive ho gaya hai.",
+      "start": 49.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, to phir refund me itna time kyu lag raha hai?",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, standard policy ke mutabiq refund process hone me 5 se 7 working days lagte hain.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitne din ho chuke hain abhi tak?",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek second dijiyega sir, me system me date check kar rahi hu jab item pickup hua tha.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, pickup last Tuesday ko hua tha, aur aaj 5th working day hai.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, so today is the fifth day. Toh kya aaj credit ho jayega?",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ho sakta hai sir, par bank holidays ki wajah se kabhi kabhi 7 days tak lag jaate hain.",
+      "start": 99.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, samajh gaya. Par agar agle do din me nahi aaya toh kya karna hoga?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko pareshan hone ki zarurat nahi hai sir, agar 7 working days me amount na aaye toh hum ek complaint raise kar sakte hain.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aap iske liye ek ticket number de sakte hain kya abhi?",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, me aapke is query ke liye ek ticket generate kar deti hu. Aapka ticket number hai T-89234.",
+      "start": 127.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-89234, got it. Note kar liya maine.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achhe sir. Me isko priority par bhi mark kar deti hu.",
+      "start": 140.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, thanks for doing that.",
+      "start": 146.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mention not sir, ye hamari zimmedari hai.",
+      "start": 152.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Waise, kya aap mujhe confirm kar sakti hain ki ye refund kis mode me aayega? Bank account ya original payment source?",
+      "start": 159.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, ye aapke original payment source me hi credit hoga jisse aapne payment kiya tha.",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine UPI se kiya tha toh UPI me hi aayega na?",
+      "start": 173.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, UPI ID par hi refund wapas aayega.",
+      "start": 179.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Perfect, that is very clear.",
+      "start": 185.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya me is regarding aapko parso subah 10 baje ek update call karu?",
+      "start": 192.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, parso subah 10 baje call kar lena, tab tak status clear ho jayega.",
+      "start": 199.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, parso subah 10 baje me khud aapko callback karungi.",
+      "start": 206.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thanks Riya, appreciate your help.",
+      "start": 212.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai sir.",
+      "start": 218.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Is there anything else I need to provide from my side?",
+      "start": 224.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, aur kuch bhi nahi chahiye. Sab details hamare paas hain.",
+      "start": 230.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright then.",
+      "start": 236.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, kya me jaan sakti hu ki iske alawa ShopKart se aapki koi aur sahayta ki ja sakti hai?",
+      "start": 242.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi Riya, filhal aur koi query nahi hai.",
+      "start": 248.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. ShopKart me call karne ke liye dhanyawad, aapka din shubh ho.",
+      "start": 254.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you, bye.",
+      "start": 260.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bye sir, take care.",
+      "start": 265.0
+    }
+  ]
+}

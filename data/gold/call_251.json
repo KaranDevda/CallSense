@@ -1,0 +1,31 @@
+{
+  "call_id": "call_251",
+  "intent": "damaged_product",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "91978",
+    "amount": 299,
+    "product": "phone cover",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R6",
+      "evidence_quote": "Okay. And what is the ticket number or reference number for this complaint?",
+      "turn_index": 11
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "draft_email",
+      "key_args": {
+        "order_id": "91978",
+        "topic": "replacement"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

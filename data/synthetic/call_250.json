@@ -1,0 +1,141 @@
+{
+  "call_id": "call_250",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart customer support me aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta namaste. Wo maine na apne bete ke liye ek order kiya tha, usko bluetooth speaker chahiye tha college ke liye.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, zaroor. Aap bata sakte hain ki ye order kiske naam par tha aur registered mobile number kya hai?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera naam toh Rohan Gupta hai, aur number 9876543210 hai. Lekin order mere bete ke phone se hua tha.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Rohan ji, main aapki details check kar leti hu. Security purpose ke liye, kya aap mujhe apne registered phone number ke last 4 digits bata sakte hain?",
+      "start": 31.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, last ke chaar digit 3210 hain.",
+      "start": 37.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut shukriya confirm karne ke liye. Main dekh pa rahi hu order ID 19269, jisme ek bluetooth speaker hai 899 rupaye ka.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, wahi wala! Jab box khola toh wo andar se poora tuta hua nikla. Plastic side se crack hai.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ohho, main samajh sakti hu sir ki aapko kharab product mila hai aur aapko pareshani hui hai. Iske liye mujhe khed hai.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera beta bahut upset ho gaya, ab wo exam ke baad use karne wala tha. Iska kuch ho sakta hai kya?",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul ho sakta hai sir. Hum iska replacement ya refund arrange kar sakte hain. Aapko iska photo bhejna padega app par.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta photo toh mujhe bhejna nahi aata, mere phone me WhatsApp chalata hu bas. Ye app wala kaam thoda mushkil lagta hai mujhe.",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, main samajhti hu. Main yahan se ek manual complaint raise kar deti hu aapke liye.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Badi kripya hogi beta. Aur ye kitne din me theek hoga?",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapke liye complaint ticket number T-58920 generate kar rahi hu. Iske zariye aapki request aage badh jayegi.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-58920, theek hai. Maine likh liya hai.",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji. Ab isme ek pickup boy aayega jo damaged bluetooth speaker ko collect karke jayega.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pickup wala kab aayega? Mujhe pehle se batana padega kyuki main subah kabhi kabhi walk par chala jata hu.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Wahi main check kar rahi thi sir. Kya main aapko parso subah 10 baje callback karwa sakti hu pickup confirmation ke liye?",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan parso subah 10 baje theek rahega, tab tak main ghar par hi hounga.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achha sir. Parso subah 10 baje aapko callback mil jayega aur pickup schedule ho jayega.",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, bas mera paisa wapas aa jaye ya naya speaker mil jaye.",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, bilkul chinta mat kijiye, aapka kaam ho jayega.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur kuch toh nahi chahiye, tumne sab bata diya acche se.",
+      "start": 166.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aur kuch sahayata kar sakti hu aapki aaj?",
+      "start": 172.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur kuch nahi. Dhanyawad.",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye shukriya, aapka din shubh ho!",
+      "start": 184.0
+    }
+  ]
+}

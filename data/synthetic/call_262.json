@@ -1,0 +1,36 @@
+{
+  "call_id": "call_262",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste ji. Yeh kaunsa number hai? Maine to Zomato pe khana order kiya tha, yeh ShopKart kiska hai?",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji yeh ShopKart e-commerce customer care hai ma'am. Lagta hai aapne galat number dial kar diya hai.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha! Galat number? Tabhi main sochu ki mera butter chicken yahan kyu nahi aa raha, aap log kya kapde ya joota bechte ho?",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, hum fashion, electronics aur household items bechte hain. Zomato ka number alag hota hai ji.",
+      "start": 24.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ohho, sorry ji! Mere phone mein call log se galat touch ho gaya lagta hai. Chaliye, main abhi Zomato pe hi dhoondhti hoon.",
+      "start": 30.0
+    }
+  ]
+}

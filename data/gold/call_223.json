@@ -1,0 +1,23 @@
+{
+  "call_id": "call_223",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "82227",
+    "amount": 1299,
+    "product": "bluetooth speaker",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R8",
+      "evidence_quote": "Thank you for calling ShopKart. Have a nice day.",
+      "turn_index": 18
+    }
+  ],
+  "expected_actions": [],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

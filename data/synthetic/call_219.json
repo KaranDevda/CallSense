@@ -1,0 +1,206 @@
+{
+  "call_id": "call_219",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, thank you for calling ShopKart support, my name is Riya. How can I help you today?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh hi Riya. Finally someone picked up. I was starting to think ShopKart customer care was just a myth people talked about on Twitter.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry for the wait, ji. We are experiencing high call volume today. May I have your registered phone number or order ID please?",
+      "start": 19.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, it is 1 4 8 4 3. The order id. For a phone cover. 499 rupaye.",
+      "start": 27.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for the details, ma'am. Let me check the status of order 14843 in our system.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time. Not like I have a busy workday or meetings waiting or anything.",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the return for your phone cover was processed last week, ma'am.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, processed. But where is the money? My bank account is looking as empty as your refund promises.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the refund transaction details for 499 rupaye. Ek minute dijiyega.",
+      "start": 66.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I have been giving you minutes since morning. Just tell me when the cash hits my account.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I see the delay, ma'am. Let me sort this out for you right away.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh please do. Otherwise I might actually start believing the internet memes about e-commerce refunds.",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am escalating this internally right now. I will make sure the refund is credited to your source account.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And when is that magical event supposed to happen? Next Diwali?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No ma'am, I am personally taking ownership of this case.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ownership is great, Riya. Money is better. Let's focus on the money.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand your frustration completely. Let me log a high priority complaint ticket for this.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, log whatever you want, just give me a ticket number so I have proof we spoke.",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Your complaint ticket number is T-8821. Please note it down.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Got it. T-8821. Now tell me the timeline.",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am putting a special note for the finance team.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Special notes don't pay my credit card bill, Riya.",
+      "start": 168.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely agree with you, ma'am. You have every right to be upset.",
+      "start": 175.0
+    },
+    {
+      "speaker": "customer",
+      "text": "So fix it. Give me a concrete date.",
+      "start": 182.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I will ensure the amount is transferred back to you very soon.",
+      "start": 190.0
+    },
+    {
+      "speaker": "customer",
+      "text": "How soon? Tomorrow? Next week? Next year?",
+      "start": 197.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am raising an urgent clearance request from my end.",
+      "start": 204.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Just give me the exact day, please. I have zero patience left.",
+      "start": 212.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I promise you--",
+      "start": 218.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes? You promise what?",
+      "start": 223.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I promise that your refund will be credited in 1 day.",
+      "start": 231.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, really? One single day? From ShopKart? Miracles do happen.",
+      "start": 239.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, I am overriding the standard timeline for your case.",
+      "start": 246.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Well, color me impressed. If this actually happens, I owe you an apology.",
+      "start": 253.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your cooperation and patience, Priya ji.",
+      "start": 260.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Let's see if the money actually shows up tomorrow. Fingers crossed.",
+      "start": 267.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It definitely will. Is there anything else I can help you with today?",
+      "start": 274.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Just make sure that 1 day promise comes true.",
+      "start": 281.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It will, ma'am. Have a wonderful day ahead and thank you for choosing ShopKart.",
+      "start": 288.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bye Riya.",
+      "start": 294.0
+    }
+  ]
+}

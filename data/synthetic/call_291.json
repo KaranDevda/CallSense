@@ -1,0 +1,131 @@
+{
+  "call_id": "call_291",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, main Riya baat kar rahi hoon. Main aapki kya madad kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, mera order 36342 hai aur yeh phone cover ke liye tha. 3999 rupaye ka amount tha iska, lekin abhi tak mila nahi hai.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, main aapka order 36342 check kar rahi hoon. Ek minute dijiye please.",
+      "start": 19.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, jaldi kijiye thoda. Mera delivery date kal ka tha aur status mein kuch bhi update nahi dikha raha hai.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajh sakti hoon aapki chinta, main check kar li hai details.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh phir bataiye na, kahan hai parcel? Itna expensive phone cover hai, mujhe urgent chahiye.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir system mein dikha raha hai ki courier partner ke paas yeh stuck ho gaya hai central hub mein.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Stuck kaise ho gaya? Maine express shipping ke liye extra pay kiya tha.",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, main agree karti hoon aapke sath, thoda delay ho gaya hai unki taraf se.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Delay nahi, yeh toh complete negligence hai. Mujhe aaj hi chahiye nahi toh cancel karo.",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir cancellation ke liye request dalni padegi, par delivery aaj possible nahi hogi lagta hai.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aise kaise possible nahi hogi? Aap log commitment karke mukar jaate hain.",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisi baat nahi hai sir, main abhi priority ticket raise kar deti hoon aapke liye.",
+      "start": 93.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket raise karne se kya hoga? Mera kaam banna chahiye.",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ticket number hai T-8821 sir, isse hum log local hub ko escalate kar denge.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, escalate karo aur mujhe batado kab tak aayega.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check karke aapko callback karwa deti hoon parso subah 10 baje tak.",
+      "start": 123.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Parso? Itna lamba time? Kal subah tak nahi ho sakta kya?",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir hub se update aane mein 24 se 48 hours lagte hain isliye parso ka time diya hai.",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, agar parso tak nahi aaya toh main isko return mark kar dunga.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, agar aapko tab bhi nahi milta toh aap return ya refund ke liye request daal sakte hain.",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, dhanyawad aapka help ke liye.",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya ShopKart call karne ke liye, kya main aapki kuch aur sahayata kar sakti hoon?",
+      "start": 168.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur kuch nahi chahiye. Thank you.",
+      "start": 175.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka din shubh ho sir, namaskar.",
+      "start": 182.0
+    }
+  ]
+}

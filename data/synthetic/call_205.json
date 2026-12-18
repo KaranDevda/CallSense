@@ -1,0 +1,126 @@
+{
+  "call_id": "call_205",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, namaste. Mera naam Manoj Tiwari hai. Maine ek steel water bottle order kiya tha, order 5 0 8 9 3, jiska daam 299 rupaye tha.",
+      "start": 11.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, main aapka order 50893 check kar leti hoon. Ek minute dijiye please.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mujhe order dikh raha hai. Yeh cancel ho gaya tha aur iska refund process hua tha.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh baat hai beta, refund abhi tak mere bank account mein nahi aaya hai. Isliye maine phone kiya.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajh sakti hoon. ShopKart ka refund policy 5-7 working days ka hota hai, toh aapko thoda wait karna padega.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, 10 din ho gaye hain. Abhi tak kuch nahi mila. Main ek retired teacher hoon, mujhe yeh sab chizein pareshan karti hain.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh achha, main check karti hoon ki kahan delay hua hai. Aapko thoda aur samay dena hoga.",
+      "start": 57.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka system hi kharab hai beta. Aur pichle hafte jab maine call kiya tha, toh ek agent ne mujhe beech mein hi phone kaat diya tha. Uske khilaf bhi mujhe complaint karni hai.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki complaint note kar leti hoon pichle agent ke baare mein. Main ek nayi ticket bana deti hoon iske liye.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please, aur mujhe ek senior officer ya supervisor se baat karni hai, kyuki aap theek se jawaab nahi de rahi hain.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul Manoj ji, main aapko supervisor ke paas call transfer kar deti hoon. Ek minute line par baniye.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main line par hoon.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, supervisor ki line abhi thodi busy chal rahi hai. Kya main aapki yeh ticket T-9841 register karke aage bhej doon?",
+      "start": 106.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-9841 theek hai. Lekin supervisor se baat karwayein na?",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki request escalate kar rahi hoon supervisor ke liye, woh aapko jaldi hi contact karenge.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitne din lagenge refund aane mein aur supervisor ke call aane mein?",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Refund aapko agle 2 se 3 working days mein mil jana chahiye hamare naye update ke mutabik.",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai beta. Aapne ticket number T-9841 diya na?",
+      "start": 143.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, T-9841 aapka ticket number hai jo refund aur pichle agent ki complaint dono ke liye hai.",
+      "start": 151.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Aur kuch toh nahi puchna mujhe.",
+      "start": 157.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aur kuch sahayata kar sakti hoon aapki aaj?",
+      "start": 164.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, bas itna hi tha. Dhanyawad.",
+      "start": 170.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya ShopKart mein call karne ke liye. Aapka din shubh ho, namaste.",
+      "start": 177.0
+    }
+  ]
+}
