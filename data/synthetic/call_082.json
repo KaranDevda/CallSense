@@ -1,0 +1,131 @@
+{
+  "call_id": "call_082",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello thank you for calling ShopKart support my name is Pooja how may I help you today sir or madam?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Finally someone picked up. Look, I am getting late for office and I need an update on my cotton kurta order right now.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam I can totally understand your frustration. Don't worry I will check that for you. Can you please share your registered phone number or order ID?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "My order id is 89447. The amount was 2,499 rupaye. It was supposed to reach by yesterday.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing that mam. Let me open order number 89447 on my screen. Please give me one small moment.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah please be fast because I have cab waiting downstairs.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the details here mam. Your cotton kurta was dispatched from our Mumbai warehouse on Tuesday.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dispatched Tuesday? Today is Friday! Why is it still not delivered? This is pathetic service.",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am extremely sorry for this delay mam. Actually there is some local transit strike happening in your delivery area due to which the courier partner got stuck.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That is not my problem! If there was a strike you should have informed me earlier. I ordered this for a family function this weekend.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely realize how important this is for your family function mam. I am raising an urgent priority ticket with our delivery hub right now.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Will it come today or not? Just give me a straight answer.",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Delivery today might be difficult due to the strike conditions mam, but I am marking it as high priority so it reaches you by tomorrow morning first thing.",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Tomorrow morning? That is useless for me! I needed it today evening. Can I cancel it and get a refund immediately?",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Since the package is already out with the local delivery agent, we cannot cancel it right this second mam.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Then what do you want me to do? Keep staring at an empty box?",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Once the delivery attempt happens tomorrow, you can simply refuse to accept the package, and our standard 5-7 working days refund policy will kick in once it returns to our warehouse.",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 to 7 days? That is ridiculous. I am never shopping on ShopKart again.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am truly sorry to lose you as a customer mam. I have noted your feedback regarding this delay.",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Just give me the ticket number for this complaint so I have proof.",
+      "start": 175.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes mam, your complaint ticket number is T-84920. You can use this for any future reference.",
+      "start": 184.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine. T-84920. Noted. Bye.",
+      "start": 192.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Before you disconnect mam, is there anything else I can assist you with today?",
+      "start": 198.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No nothing, just fix my delivery. Bye.",
+      "start": 205.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart mam. Have a good day.",
+      "start": 212.0
+    }
+  ]
+}

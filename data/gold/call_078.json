@@ -1,0 +1,39 @@
+{
+  "call_id": "call_078",
+  "intent": "complaint_about_agent",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "68097",
+    "amount": 2499,
+    "product": "steel water bottle",
+    "callback_time": "tomorrow at 6 pm",
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R6",
+      "evidence_quote": "Yes, please check! That agent cut my call in between and did not listen to my problem at all. I want to register a formal complaint against him.",
+      "turn_index": 3
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "68097",
+        "topic": "complaint_about_agent"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "tomorrow at 6 pm"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 17 far from target 50"
+  ]
+}

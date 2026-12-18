@@ -1,0 +1,171 @@
+{
+  "call_id": "call_092",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bhaiyya mera naam Manoj Tiwari hai aur maine ek order kiya tha bluetooth speaker order ID 78578 hai mera, uska address change karna hai urgent mein.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, main aapka address change karne mein madad karta hoon. Ek minute dijiye main system check kar leta hoon.",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi karo yaar, meri shop ka address dena tha. Maine galti se ghar ka daal diya aur delivery wahan chali gayi toh fir mera dhandha ruk jayega.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul samajh sakta hoon sir, aapki shop ke liye hai toh zaroori hoga. Order ID 78578, bluetooth speaker, 1599 rupaye ka amount hai, right?",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan wahi hai. Jaldi se iska delivery address meri shop wale address pe update kar do.",
+      "start": 34.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir main check kar raha hoon, order already dispatch ho chuka hai aur hamare system ke anusar abhi dispatch ke baad address modify nahi ho sakta.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya matlab dispatch ho gaya hai? Maine subah hi order kiya hai, itni jaldi kaise dispatch ho gaya bhai?",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir hamara automated warehouse system hai, 78578 order turant pack hoke nikal gaya hai near by hub ke liye.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ajeeb baat hai yaar, mujhe address change chahiye hi chahiye. Kuch toh jugad hoga na aapka?",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir main aapki pareshani samajh raha hoon small business wale hain aap, par dispatch ke baad courier partner ka lock lag jata hai system mein.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh ab main kya karu? Delivery boy aayega ghar pe, ghar pe koi nahi rehta subah se shaam tak, main dukan pe hota hoon.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek option hai sir, jab delivery executive aapko call karega jab woout for delivery hoga, toh aap usko direct call karke bol sakte hain ki address thoda change kar le.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wo log sunte kahan hain ji? Wo seedha bolte hain ki pin code alag hai toh hum nahi aayenge, return kar dete hain.",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa nahi hoga sir, delivery partner ka number hum aapko SMS pe bhejwa denge jab wo out for delivery hoga, aap usko pehle se hi bata dena.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehle se bata dunga fir bhi wo kya guarantee hai ki wo leke aayega?",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir main yahan se ek note bhi daal raha hoon delivery team ke liye ki customer ko call karke hi deliver karein.",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai note daal do bhai, par agar mera order cancel hua ya return gaya na, toh mera nuksan ho jayega bluetooth speaker ka.",
+      "start": 116.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajhta hoon sir, aapka order safe rahega aur hum priority delivery mark kar rahe hain ispe.",
+      "start": 122.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chal theek hai, agar delivery boy ka number aa jaye time pe toh main baat kar lunga usse.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, jaise hi wo out for delivery hoga aapko SMS mil jayega.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur koi rasta nahi hai kya address badalne ka? Koi warehouse se baat ho sakti hai kya?",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, ek baar shipment truck mein load ho jati hai toh warehouse se bhi parcel alag nahi kiya ja sakta.",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai yaar, jo ho sakta hai wo karo bas mera order time pe mil jaye.",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki request par ek ticket bhi generate kar deta hoon, T-98765 aapka complaint ticket number hai.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ticket number note kar liya maine, T-98765 hai na?",
+      "start": 166.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, bilkul sahi. T-98765 ticket number hai.",
+      "start": 172.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bas mera kaam ho jana chahiye bhai, dukan ke liye item chahiye tha mujhe.",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aapki sahayata karne mein hum poori koshish karenge.",
+      "start": 184.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Amit ji, dekhte hain ab delivery ke time kya hota hai.",
+      "start": 190.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki kuch aur sahayata kar sakta hoon aaj?",
+      "start": 196.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas aur kuch nahi chahiye, dhanyawad.",
+      "start": 201.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad sir, aapka din shubh ho.",
+      "start": 207.0
+    }
+  ]
+}

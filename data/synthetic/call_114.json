@@ -1,0 +1,131 @@
+{
+  "call_id": "call_114",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, main Priya Nair bol rahi hoon. Mujhe aapke pichle customer care agent ke khilaaf ek complaint karni hai. Kal raat main call par thi aur usne mujhe beech mein hi hold par daal kar phone cut kar diya.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, mujhe yeh sunkar bahut dukh hua Priya ji ki aapko aisi pareshani uthani padi. Aap please apna order ID bata sakte hain kya?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 96541 aur product ek bedsheet set hai jo 1,299 rupaye ka tha.",
+      "start": 22.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Priya ji, main check kar rahi hoon... haan, aapka order number 96541 hai, jisme aapne bedsheet set order kiya tha 1,299 rupaye ka, jo ki last week hi deliver hua hai.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait a minute, aapne bina mera phone number ya registered details verify kiye mere order ki baatein batani shuru kar di? Yeh toh security issue hai.",
+      "start": 37.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arey nahi ma'am, aapne khud hi order ID bataya toh maine bas confirm kiya. Lekin aapki complaint yeh thi ki pichle agent ne call disconnect kar di thi?",
+      "start": 45.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, wahi toh! Main poori baat samjha rahi thi ki delivery boy ne mujhe wrong package diya, aur us agent ne bina sunne hi call cut kar diya. Main office ke liye late ho rahi hoon, jaldi se action lo is par.",
+      "start": 53.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapka gussa Priya ji. Main aapki yeh complaint note kar rahi hoon ki pichle agent ne rudely call cut kiya aur aapko galat product mila.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe ek reference number ya ticket number de do taaki main baad mein follow-up kar sakoon.",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, maine system mein aapki complaint darj kar di hai. Iska resolution aapko jaldi mil jayega.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin aapne mujhe koi ticket number nahi diya! Complaint ID kya hai iski?",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, aapko message par update aa jayega, alag se ticket number ki zaroorat nahi padegi system mein save ho gaya hai.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe written mein ya SMS par ticket number chahiye hota hai, yeh kaisa system hai aapka?",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki baat samajhti hoon, par hamare portal se direct registered mobile par SMS chala jata hai complaint register hote hi.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thik hai agar SMS aa jayega toh chalega, par us agent ke khilaaf strict action hona chahiye.",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Priya ji, humne us agent ki call recording bhi review ke liye flag kar di hai.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur woh wrong bedsheet jo aayi hai uska kya? Mujhe return ya replacement chahiye.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, uske liye main ek nayi replacement request create kar deti hoon aapke order 96541 ke liye.",
+      "start": 135.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitne din lagenge replacement aane mein?",
+      "start": 142.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Replacement 3 se 5 working days mein aapke address par deliver ho jayegi.",
+      "start": 149.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, itna toh chalega.",
+      "start": 156.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 163.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi, thank you.",
+      "start": 170.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho!",
+      "start": 177.0
+    }
+  ]
+}

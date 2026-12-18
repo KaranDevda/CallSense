@@ -1,0 +1,141 @@
+{
+  "call_id": "call_100",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart customer support me aapka swagat hai, mera naam Riya hai, main aapki kya madad kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello ma'am, main Rahul Khanna bol raha hu. Mera ek order tha running shoes ka, 6 1 4 2 7 wala, wo abhi tak nahi aaya yaar!",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Rahul ji, main samajh sakti hu ki aapko pareshani ho rahi hai. Order details verify karne ke liye kya aap apna registered phone number bata sakte hain?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan number hai 9 8 7 6 5 4 3 2 1 0.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji, main details check kar rahi hu. Ek minute dijiye.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Jaldi karo please, meri shop par customer wait kar raha hai us item ke liye, ye business order hai mera.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh pa rahi hu, order id 61427 hai aur amount 3999 rupaye hai running shoes ke liye. Ye delivery partner ke paas hai abhi.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin app me toh kal ka hi dikha raha hai ki out for delivery hai! Kal se out for delivery hi chal raha hai.",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji main check kar sakti hu ki kuch transit delay ho gaya hai local hub par, isliye thoda time lag raha hai.",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Transit delay? Aise kaise chalega? Main chota shop owner hu, agar time par maal nahi milega toh mera nuksan hoga na!",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main bilkul samajhti hu Rahul ji aapki chinta, business me delivery late hona bohot stressful hota hai.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir kuch karo na! Mera paisa bhi phasa hai 3999 rupaye.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main abhi ek priority ticket raise kar deti hu aapke is delivery issue ke liye.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket toh theek hai, par kab tak milega package ye batao.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka complaint ticket number hai T-89241.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai T-89241 note kar liya maine. Delivery kab tak hogi confirm?",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hamare system ke mutabiq ye kal shaam tak deliver ho jana chahiye, humne delivery partner ko high priority mark kar diya hai.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal shaam tak? Agar kal nahi aaya toh main kya karunga?",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar kal tak nahi milta hai, toh aap ishi ticket number T-89241 ke sath dobara call kar sakte hain aur hum refund process initiate kar denge.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, chalo theek hai, koshish karna ki kal subah hi aa jaye.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main zaroor delivery team ko note bhej deti hu ki morning slot me deliver karein.",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, thank you aapki help ke liye.",
+      "start": 155.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi shukriya ShopKart me baat karne ke liye.",
+      "start": 162.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan bas wahi hai ki time par aa jaye.",
+      "start": 169.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul. Kya main aapki koi aur sahayata kar sakti hu iske alawa?",
+      "start": 176.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas aur kuch nahi chahiye abhi.",
+      "start": 183.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Rahul ji, ShopKart me call karne ke liye dhanyawad, aapka din shubh rahe!",
+      "start": 190.0
+    }
+  ]
+}

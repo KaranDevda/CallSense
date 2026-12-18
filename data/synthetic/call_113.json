@@ -1,0 +1,111 @@
+{
+  "call_id": "call_113",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Amit. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit, I am calling about my order for running shoes. The order ID is 94339.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for providing the order ID, Mr. Mehta. Let me pull up the details for your running shoes worth 499 rupaye.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure. The issue is that the delivery was promised by yesterday, but the tracking status hasn't updated since three days.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I apologize for the delay in delivery. Let me check the exact status with our courier partner right now.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please do. I need them urgently because I have a marathon this weekend.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand your urgency, sir. Let me check the system logs for order 94339.",
+      "start": 39.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time, but I need a concrete answer on when it will arrive.",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It looks like the package was delayed at the local transit hub due to heavy rain. However, it has been dispatched this morning.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "So when will it actually reach my address?",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It should reach you by tomorrow evening. Let me raise a priority delivery request with the logistics team to ensure it's delivered on time.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, please make sure it is marked high priority. Can you also share a ticket number for this follow-up?",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, absolutely. Your complaint and priority delivery ticket number is T-8921.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8921, noted. Will I get an SMS confirmation once the logistics team reviews it?",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, you will receive an SMS update on your registered mobile number as soon as the hub manager assigns it for out-for-delivery.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And just to be sure, if it doesn't arrive tomorrow, what should I do?",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "If it does not reach you, I can arrange a callback for you. I will schedule a callback time for tomorrow at 6 pm to check on the delivery status.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That sounds fair. I appreciate your help with this Amit.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are very welcome, Mr. Mehta. Is there anything else I can assist you with today?",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that's all for now. Have a good day.",
+      "start": 132.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for contacting ShopKart, and good luck with your marathon! Goodbye.",
+      "start": 139.0
+    }
+  ]
+}

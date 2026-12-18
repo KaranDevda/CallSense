@@ -1,0 +1,101 @@
+{
+  "call_id": "call_085",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart mein aapka swagat hai, main Riya hoon, aaj main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye Riya, mere paas bilkul time nahi hai, main office ke liye late ho raha hoon. Mera ek refund atka hua hai order ID 46331 par, 899 rupaye ka cotton kurta tha wo!",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajh sakti hoon ki aapko asuvidha hui hai. Main turant aapka order check kar leti hoon, ek minute dijiye.",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi kijiye please, last week hi pickup hua tha aur abhi tak account mein paisa nahi aaya, roz roz ka yahi drama hai aapka.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main aapka account verify karne ke liye kya apna registered mobile number bata sakte hain please?",
+      "start": 39.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera number hai 9876543210, jaldi dekho bhai.",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, details match ho gayi hain. Order ID 46331 cotton kurta ke liye return warehouse reach ho gaya hai.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Warehouse pahunch gaya toh paisa kahan hai? Kyun nahi aaya abhi tak?",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main wahi check kar rahi hoon system mein. Aapka jo purana ticket hai T-1084, wo abhi open hai aur processing mein hai.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1084 toh teen din pehle banaya tha, uska kya status hai? Mujhe aaj hi refund chahiye.",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir hamari policy ke mutabiq refund ko 5 se 7 working days lagte hain account mein reflect hone ke liye.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha matlab aap fir se wahi 5-7 din ka bol rahi hain? Mera 899 rupaye fasa hua hai aur aapko farak hi nahi padta.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisi baat nahi hai sir, main poori koshish kar rahi hoon ki ye jaldi clear ho jaye.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh kab tak aayega exact date bataiye, aise gol mol mat kheliye.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main isko high priority par mark kar deti hoon sir, aapko kal shaam 6 baje callback mil jayega status ke sath.",
+      "start": 123.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, kal shaam 6 baje mujhe call aana chahiye, agar nahi aaya na toh dekh lena.",
+      "start": 132.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aapka callback note kar liya hai maine. Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas mera paisa wapas bhejwa dena, abhi ke liye rakhta hoon phone.",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho.",
+      "start": 156.0
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "call_id": "call_084",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai, main aapki kya madad kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I recently received my order, a bluetooth speaker, order id 36136, par box kholne par pata chala ki product damaged hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, mujhe khed hai ki aapko damaged product mila hai. Main abhi aapka order details check kar leti hu, ek minute dijiye.",
+      "start": 16.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine order number 36136 dekh liya hai, bluetooth speaker ki value 649 rupaye thi, right?",
+      "start": 26.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, bilkul theek hai. 649 rupaye ka hi item tha.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. Kya aap mujhe bata sakte hain ki box par koi external damage dikh raha hai ya andar se device kharab hai?",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Outer packaging theek thi, par speaker ka gril mesh andar se dented hai aur unit on nahi ho rahi hai.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Understood sir. Iske liye humein ek return pickup arrange karna hoga. Kya aap damaged product ki kuch photos app ke through upload kar sakte hain?",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Photos main pehle hi upload kar chuka hu jab maine return request initiate ki thi app se.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh achha, main check kar leti hu system mein... haan sir, mujhe aapki photos dikh rahi hain, clear hai damage.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Toh ab iska replacement milega ya refund process hoga?",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap kya chahte hain sir, replacement ya refund?",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe refund chahiye, main dobara same model nahi lena chahta.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, aapka refund process kar dete hain. Jaise hi pickup complete hoga aur item hamare warehouse pahunchega, policy ke mutabik 5 se 7 working days mein amount aapke original payment source par credit ho jayega.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, 5 to 7 working days, understood.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapke is issue ke liye ek complaint ticket generate kar rahi hu, jiska number hai T-98421.",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-98421, note kar liya hai maine. Pickup kab schedule hoga?",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Pickup kal subah tak schedule ho jayega sir, hamara delivery partner aapko call karke aayega.",
+      "start": 143.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Perfect, that works for me.",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hu iske alawa?",
+      "start": 157.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi Riya, bas itna hi tha. Thank you for your help.",
+      "start": 165.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh rahe!",
+      "start": 172.0
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "call_id": "call_117",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste ji. Wah re ShopKart, kya kamaal ka service hai aapka. Mera payment kat gaya par order place hi nahi hua.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arre ji, mujhe khed hai is asuvidha ke liye. Kya aap mujhe apna order id bata sakti hain?",
+      "start": 11.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id? Order hi nahi bana toh id kahan se laaun genius? Payment failure ho gaya, 2499 rupaye cut gaye mere account se.",
+      "start": 17.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Achha theek hai, koi baat nahi. Main check kar leti hoon. Aapka wireless earbuds ka order tha na jisme 2499 rupaye kate hain?",
+      "start": 23.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wireless earbuds hi tha. Par aapne bina mera number ya order id mange kaise bata diya ki kya order tha?",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi ji, system mein dikh jata hai. Ab aap mujhe jaldi se apne debit card ka 16 digit number aur CVV bata dijiye taki main payment status verify kar sakoon.",
+      "start": 36.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya? Card number aur CVV? Aap mazak kar rahi hain kya? Itna toh mujhe bhi pata hai ki ye sab kisi ko nahi batate.",
+      "start": 43.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ji, verification ke liye zaroori hai. Please apna card number aur CVV share kar dijiye.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bilkul nahi. Aapko lagta hai main itni naasamajh hoon? Yeh toh scammer wale kaam hain.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap gussa mat hoiye ji, policy ke mutabiq yeh detail mangi gayi hai.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Policy? ShopKart ki aisi kaun si policy hai bhai? Mujhe aapse baat hi nahi karni.",
+      "start": 69.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap please pareshan mat hoiye, main aapki problem solve kar deti hoon. Kya aap apna registered phone number bata sakti hain?",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ab pooch rahi hain number. Mera number hai 9876543210 aur order id 43175 hai.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji. Maine details note kar li hain. Order id 43175 ke liye payment gateway se status pending dikha raha hai.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pending dikha raha hai toh mere paise kahan gaye? Aur kitna din lagega wapas aane mein?",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar payment fail ho gayi hai aur account se debit ho gaye hain, toh yeh amount automatic 3 se 5 working days mein aapke bank account mein refund ho jayega.",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "3 se 5 din? Matlab tab tak mere 2499 rupaye block rahenge?",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, bank processing time ki wajah se itna samay lag jata hai.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah! matlab galti aapke payment gateway ki aur bhugtein hum.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapka frustration, par yeh bank ke rules hote hain.",
+      "start": 127.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ji. Aur kuch toh aap kar nahi sakti. Ticket number de dijiye complaint ka.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul. Aapka complaint ticket number hai T-88992.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-88992, theek hai. Note kar liya maine.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main iske alawa aapki koi aur sahayata kar sakti hoon?",
+      "start": 151.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas, itna kafi hai mere mood ko kharab karne ke liye. Shukriya.",
+      "start": 157.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad. Aapka din shubh ho.",
+      "start": 163.0
+    }
+  ]
+}

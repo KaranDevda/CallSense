@@ -1,0 +1,131 @@
+{
+  "call_id": "call_102",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart me aapka swagat hai, mera naam Riya hai, mai aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Are madam sahayata kya karoge, mera dimaag kharab ho gaya hai aapke service se! Ek mahina ho gaya order kiye hue!",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir mai samajh sakti hu ki aap pareshan hai, kripya aap mujhe apna order id ya registered mobile number bata sakte hai?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id lo 5 1 4 1 6, aur ye business ke liye mangaaya tha mixer grinder, 3999 rupaye ka payment bhi ho gaya hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, details check karne ke liye ek minute dijiye, mai system me dekh rahi hu order 51416.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekho dekho jaldi dekho, mera dukan pe dhandha ruk gaya hai machine ke bina, aur kal jo ladka aaya tha phone pe wo itna batameez tha ki phone kaat diya mere muh par!",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir mai dekh pa rahi hu ki ye mixer grinder ka order hai, aur pichle agent ke behavior ke liye mai aapse maafi mangti hu.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maafi se kya hoga bhai? Mera dukan ka nuksaan kaun bharega? Har baar bolte ho kal aayega, kal aayega!",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki baat bilkul sahi hai sir, delay ke liye humein khed hai, courier partner ki taraf se kuch issue aa gaya tha isliye wahan stuck ho gaya hai.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe ye sab excuse nahi chahiye, ya toh aaj item bhejo mere dukan pe nahi toh mera poora paisa refund karo abhi ke abhi!",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir refund ke liye hamari policy 5 to 7 working days ki hoti hai agar cancellation hota hai toh, lekin mai check karti hu ki kya ye dispatch ho sakta hai aaj hi.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dispatch dispatch rat rakhi hai! Aur wo jo pichle agent ne mere sath badtameezi ki, uski kya shikayat lo aap, uske khilaf action hona chahiye!",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, aapki agent ke khilaf complaint bhi mai note kar rahi hu, iske liye aapko ek naya ticket number de deti hu.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehle se ek ticket open hai mera T-1101, uska kya hua wo bhi batao.",
+      "start": 122.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir T-1101 jo hai wo delivery delay ke liye tha, aur abhi jo mai raise kar rahi hu wo agent behavior ke liye alag se complaint number banega.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thik hai banao, lekin mujhe jaldi solution chahiye, mere paas aur time nahi hai bar bar phone karne ka.",
+      "start": 143.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mai samajhti hu sir, Deepak ji, aapka ye naya complaint ticket number T-4892 ban gaya hai agent behavior aur delivery issue ke liye.",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-4892 note kar liya maine, ab ye batao ki item kitne din me mil jayega pakka?",
+      "start": 164.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir hum priority delivery me dal rahe hai, ummeed hai ki aagle do din me aapke dukan tak pahunch jayega.",
+      "start": 173.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Do din bolte ho phir char din lagate ho, agar nahi aaya na toh mai consumer forum me case kar dunga.",
+      "start": 182.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka gussa jayaz hai sir, hum puri koshish kar rahe hai ki yeh jaldi se jaldi aap tak deliver ho jaye.",
+      "start": 191.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, dekhte hai is baar kya hota hai.",
+      "start": 199.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, kya mai aapki iske alawa aur koi sahayata kar sakti hu?",
+      "start": 206.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas mera kaam ho jana chahiye time pe.",
+      "start": 213.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye dhanyawad sir, aapka din shubh ho.",
+      "start": 220.0
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "call_id": "call_108",
+  "intent": "complaint_about_agent",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "37877",
+    "amount": 649,
+    "product": "wireless earbuds",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R1",
+      "evidence_quote": "Aapki baat bilkul sahi hai Ma'am. Hum apni training improve karne ki koshish kar rahe hain. Aur ek security verification ke liye, kya aap mujhe apna woh 6 digit OTP bata sakti hain jo abhi aapke registered mobile number par bheja gaya hai?",
+      "turn_index": 10
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "37877",
+        "topic": "complaint_about_agent"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R1"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 15 far from target 59"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "call_id": "call_094",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Haan ji aawaz aa rahi hai? Mera na paisa kat gaya aur order nahi hua!",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajh sakti hoon aap pareshan hain. Kripya aap apna registered mobile number bata sakte hain?",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Number hai 9 8 7 6 5 4 3 2 1 0. Aur rasta bahut noisy hai bus ka horn baj raha hai, ek minute ruko...",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, main line par hoon. Maine aapka number note kar liya hai.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan toh main bol raha tha ki 8 9 9 rupaye mere account se debit ho gaye hain aur backpack ke liye try kar raha tha.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main check kar rahi hoon system mein. Kya aap mujhe order ID bata sakte hain sir?",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID toh generate hi nahi hua yaar kyunki payment fail ho gaya tha beech mein hi. Order ID hai 83336, shayad yahi hoga.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji 83336, maine dekh liya hai. Aapka payment 899 rupaye ka backpack ke liye tha jo ki pending dikha raha hai.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh bol raha hoon! Paisa cut gaya matlab mere account se nikal gaya, ab mera refund kab aayega?",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir main check karke batati hoon ki yeh amount auto-reverse hoga ya nahi. Ek minute dijiye.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi karo na yaar yahan road par bahut bheed hai aur truck ja rahe hain paas se.",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, bank server ki taraf se yeh transaction hold par chala gaya hai.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hold par kyu gaya bhai? Mera paisa wapas chahiye mujhe abhi ke abhi.",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajhti hoon sir, yeh technical issue ki wajah se hota hai. Iske liye humein 5-7 working days ka samay lagta hai refund process hone mein.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya? Paanch se saat din? Itna time lagega? Main bol raha hoon mera paisa fass gaya hai.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, standard policy ke mutabik itna time lagta hai, par main isko priority par daal deti hoon.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Priority par daaloge toh kitne din mein aayega? Kal tak aa jayega kya?",
+      "start": 122.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapko kal shaam 6 baje callback karke update de dungi sir ki status kya hai.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai kal shaam 6 baje call karna, bhulna mat. Aur mera ticket number kya hai?",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji aapka complaint ticket number hai T-99881.",
+      "start": 143.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-99881 note kar liya maine. Yeh backpack mujhe chahiye tha birthday gift ke liye.",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main uske liye maafi chahti hoon sir ki aapko yeh pareshani jhelni padi.",
+      "start": 157.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, aapne bola kal shaam 6 baje call karoge, toh main wait karunga.",
+      "start": 164.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, kal shaam 6 baje aapko call aa jayega hamari taraf se.",
+      "start": 171.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur kuch nahi puchna mujhe, bas mera paisa jaldi wapas bhej dena.",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Zaroor sir, aapki request forward kar di gayi hai.",
+      "start": 185.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ab main phone rakh raha hoon yahan bohot shor hai.",
+      "start": 192.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hoon iske alawa?",
+      "start": 199.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas aur kuch nahi chahiye, thanks bye.",
+      "start": 206.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein contact karne ke liye dhanyawad, aapka din shubh ho!",
+      "start": 213.0
+    }
+  ]
+}

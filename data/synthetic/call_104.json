@@ -1,0 +1,141 @@
+{
+  "call_id": "call_104",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support me aapka swagat hai. Mera naam Riya hai, main aapki kya madad kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, Namaste Riya ji. Mera naam Priya Nair hai. Maine ek order place kiya tha apne small shop ke liye, par mujhe use cancel karna hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, main samajh sakti hu. Order cancel karne ke liye kya aap mujhe apna order ID bata sakti hai?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 9 7 9 6 9.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Priya ji. Ek minute dijiye, main system me check karti hu... Ji, order ID 97969, steel water bottle, 649 rupaye ka amount hai.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wala. Mujhe actually stock mil gaya hai local market se sasta, isliye abhi ye nahi chahiye.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi Priya ji. Aapka ye order abhi 'packing in progress' stage par hai, toh main isko yahin se cancel request daal deti hu.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bohot achha. Aur payment maine online UPI se kiya tha, toh uska refund kab tak aayega?",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Cancellation successful hone ke baad, hamara standard policy ke mutabiq 5 se 7 working days me aapke original payment source me refund credit ho jayega.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, 5 se 7 din. Par kya ye refund thoda jaldi ho sakta hai? Kyunki business ka paisa hai toh mujhe hisaab rakhna padta hai.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki problem samajh sakti hu Priya ji, par system ka process 5 se 7 working days ka hi time leta hai, isse pehle process nahi ho payega.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, theek hai agar system limit hai toh. Kya aap mujhe is complaint ya cancellation ka koi ticket number de sakti hai?",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul. Aapka cancellation ticket number hai T-88214.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-88214, note kar liya maine. Waise Riya ji, kya main aapke kisi supervisor se baat kar sakti hu? Mujhe bulk order ke baare me bhi thodi baat karni thi.",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, bilkul. Main aapka call apne supervisor ke paas transfer kar deti hu, ek minute hold kijiye please.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan theek hai, main hold par hu.",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hello, main Amit hu, ShopKart supervisor. Priya ji, Riya ne bataya aapko bulk ordering ke baare me kuch janna hai?",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji Amit ji, Namaste. Main ek chhota shop run karti hu aur hume aage bhi regular items mangwane hote hain.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Namaste Priya ji. ShopKart ka ek alag se B2B wholesale division bhi hai jo small business owners ke liye special discounts deta hai.",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah, ye toh bohot acchi baat hai. Mujhe wahi process janna tha ki kaise register kar sakte hain.",
+      "start": 143.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Uske liye aapko hamari website par 'ShopKart Business' wale tab me jaakar GST number aur shop details deni hongi.",
+      "start": 151.0
+    },
+    {
+      "speaker": "customer",
+      "text": "GST number toh hai mere paas. Main aaj hi ghar jakar check karti hu.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahot badhiya. Aur bataiye, jo water bottle ka order cancel kiya tha T-88214 ke antargat, uske alawa koi aur sahayata chahiye kya?",
+      "start": 166.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi Amit ji, bas wahi cancel karwana tha aur business account ke baare me janna tha. Aapne sab clear kar diya.",
+      "start": 173.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Priya ji. Agar aur koi bhi sawaal ho toh aap kabhi bhi humein call kar sakti hain.",
+      "start": 180.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shukriya. Have a good day.",
+      "start": 187.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi din shubh rahe. Thank you for calling ShopKart.",
+      "start": 194.0
+    }
+  ]
+}

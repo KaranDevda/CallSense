@@ -1,0 +1,39 @@
+{
+  "call_id": "call_088",
+  "intent": "complaint_about_agent",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "79898",
+    "amount": 1299,
+    "product": "backpack",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R7",
+      "evidence_quote": "Ji mam, 79898 wala order backpack ka hai 1,299 rupaye ka, aur pichli call Pooja Patil ji ki profile se lagti hai connect ho gayi thi.",
+      "turn_index": 6
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "79898",
+        "topic": "complaint_about_agent"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R7"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 17 far from target 59"
+  ]
+}

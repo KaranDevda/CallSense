@@ -1,0 +1,71 @@
+{
+  "call_id": "call_077",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai. Main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am Neha Kulkarni. Main ek order track karna chahti hoon. Mera order id 18305 hai, ek steel water bottle hai usme, 499 rupaye ka.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, main check kar leti hoon. 18305 order id aur steel water bottle, 499 rupaye. Ek minute dijiyega.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please thoda jaldi kijiye, mujhe office meeting ke liye nikalna hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul, main system check kar rahi hoon. Aapka order dispatch ho chuka hai lekin courier partner ke yahan thoda delay chal raha hai.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Delay? Lekin website par toh dikha raha tha ki aaj deliver ho jayega. Mujhe yeh urgent chahiye tha weekend ke trip ke liye.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapki pareshani, Neha ji. Local hub mein kuch traffic issues ki wajah se delivery mein ek ya do din ka samay aur lag sakta hai.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aise kaise chalega? Aap log hamesha last moment par bolte ho delay ho gaya. Mujhe abhi ke abhi iska koi definitive status chahiye, ya fir aap mujhe apne kisi supervisor se connect karo.",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main aapki baat samajhti hoon ki aapko yeh jaldi chahiye, par aap thoda sa wait karenge toh courier boy aapko khud call kar lega delivery se pehle.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine bola na ki mujhe supervisor se baat karni hai, yeh kya tarika hai?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki yeh complaint note kar leti hoon, iska ticket number hai T-9821. Aapko aur koi jankari chahiye kya?",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi chahiye, theek hai.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyavad, aapka din shubh ho.",
+      "start": 101.0
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "call_id": "call_101",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste Riya ji. Main Isha Malhotra bol rahi hoon. Mera order itna late kyun ho gaya hai, aur mere paise kab tak wapas milenge?",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Isha ji, aapko pareshani ke liye khed hai. Kripya aap mujhe apna order ID bata sakte hain?",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera order ID hai 67949. Aur maine wireless earbuds order kiye the jo abhi tak nahi aaye.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji, 67949. Ek minute dijiye main check karti hoon ki system mein kya status dikha raha hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi check kijiye. Delivery partner ne pehle hi bol diya tha ki aayega, par koi update nahi hai.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine check kiya hai ji. Aapke wireless earbuds ki delivery mein logistic issue ki wajah se thoda delay ho gaya hai, iske liye humein khed hai.",
+      "start": 40.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe delay ke baare mein nahi sunna, mujhe mera refund chahiye kyunki maine cancel kar diya tha.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main samajh sakti hoon. Aapne order cancellation ke liye request daali thi, jiska amount 649 rupaye hai.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi amount. Wo 649 rupaye mere bank account mein kab tak aayenge?",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ki policy ke anusaar, cancellation ke baad refund 5 se 7 working days ke andar aapke original payment method mein credit ho jata hai.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, 5 se 7 working days. Par agar tab tak nahi aaya toh main kya karungi?",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap chinta mat kijiye ji. Agar 7 working days mein amount nahi milta hai, toh aap ishi ticket number T-84920 ke sath humein dobara contact kar sakti hain.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, maine ticket number note kar liya hai. Ummeed hai is baar delay nahi hoga.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka refund process kar diya gaya hai. Kya main aapki kuch aur sahayata kar sakti hoon?",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi Riya ji, bas mera refund jaldi se bhej dijiye. Dhanyawad.",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, aapka din shubh rahe.",
+      "start": 116.0
+    }
+  ]
+}

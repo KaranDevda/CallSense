@@ -1,0 +1,91 @@
+{
+  "call_id": "call_078",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart customer support, my name is Riya, how can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, I am very much angry. Your previous agent was so rude to me when I called about my steel water bottle order 6 8 0 9 7 for 2499 rupaye!",
+      "start": 5.2
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry to hear that you had a bad experience, ma'am. Let me check the details for order number 68097 right away.",
+      "start": 12.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, please check! That agent cut my call in between and did not listen to my problem at all. I want to register a formal complaint against him.",
+      "start": 18.5
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration, Sneha ji. I am noting down your complaint regarding the rude behavior of my colleague.",
+      "start": 26.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, please make sure strict action is taken against him. Also, what about my steel water bottle delivery update?",
+      "start": 33.4
+    },
+    {
+      "speaker": "agent",
+      "text": "I have successfully logged your complaint about the agent's behavior into our system for review by the quality team.",
+      "start": 40.8
+    },
+    {
+      "speaker": "customer",
+      "text": "So what is my ticket number for this complaint? Please give me the reference number so I can track it.",
+      "start": 48.1
+    },
+    {
+      "speaker": "agent",
+      "text": "Your complaint has been registered with our higher management team and they will look into it very soon.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ji, but you did not give me any ticket number or reference ID! How will I quote this complaint next time?",
+      "start": 62.3
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry, ma'am, our team has all the notes attached to your registered phone number in our database.",
+      "start": 69.5
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, if you say so. Can you also tell me when my steel water bottle will arrive?",
+      "start": 76.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the shipping status. It is currently out for delivery and will reach you tomorrow at 6 pm.",
+      "start": 83.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, thank you for checking that properly.",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today, Sneha ji?",
+      "start": 95.4
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all for now. Thank you.",
+      "start": 100.1
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for shopping with ShopKart, have a wonderful day ahead!",
+      "start": 105.0
+    }
+  ]
+}

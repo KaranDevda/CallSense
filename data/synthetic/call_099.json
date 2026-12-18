@@ -1,0 +1,201 @@
+{
+  "call_id": "call_099",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "thank you for calling shopkart, my name is riya, how can i help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "hello? yeah hi. can you hear me over all this traffic? i am standing on a very loud road right now.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "yes sir i can hear you. could you please share your registered phone number or order id so i can access your account?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, the order id is 25941. did you get that? 25941.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you aarav ji, i see order 25941 for a phone cover costing 649 rupaye.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "exactly, that phone cover. now listen carefully because i might change my mind in two seconds, but for now i need to change the delivery address.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "i can certainly help you update the delivery address for your order. what is the new address?",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "wait, let me check where i am. okay, the new address is flat 402, green valley apartments, mg road, bangalore.",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, flat 402, green valley apartments, mg road, bangalore. let me note that down.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "actually no, wait. do not ship it there. ship it to my office address instead. are you noting this down?",
+      "start": 104.0
+    },
+    {
+      "speaker": "agent",
+      "text": "haan ji sir, i am updating it. please tell me the office address.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "office address is tech park tower b, phase 1, whitefield, bangalore. let me repeat, tech park tower b, phase 1, whitefield.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect, i have updated the delivery address to tech park tower b, phase 1, whitefield, bangalore.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "good. but wait, what if i am not in office tomorrow? you know what, let's change it back to my home address.",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem sir, which home address? the green valley one or your original address?",
+      "start": 162.0
+    },
+    {
+      "speaker": "customer",
+      "text": "the green valley one. flat 402, green valley apartments. i keep changing my mind because traffic is driving me crazy.",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "it is completely fine sir. i am changing it back to flat 402, green valley apartments, mg road, bangalore.",
+      "start": 185.0
+    },
+    {
+      "speaker": "customer",
+      "text": "wait, let me think. no, my office is better because courier guys never find my flat easily. let's put it back to tech park.",
+      "start": 197.0
+    },
+    {
+      "speaker": "agent",
+      "text": "understood sir, changing it to tech park tower b, phase 1, whitefield.",
+      "start": 208.0
+    },
+    {
+      "speaker": "customer",
+      "text": "are you sure you updated it? because last time i ordered on shopkart, nobody listened to my address change.",
+      "start": 219.0
+    },
+    {
+      "speaker": "agent",
+      "text": "i assure you sir, it is updated in our system right now.",
+      "start": 230.0
+    },
+    {
+      "speaker": "customer",
+      "text": "great. wait, what if i just cancel the whole thing? no, keep the order, just change the address. wait, let me repeat the address one more time so you don't mess it up.",
+      "start": 243.0
+    },
+    {
+      "speaker": "agent",
+      "text": "please go ahead sir, i am listening.",
+      "start": 254.0
+    },
+    {
+      "speaker": "customer",
+      "text": "tech park tower b, phase 1, whitefield, bangalore 560066. did you get the pincode too?",
+      "start": 266.0
+    },
+    {
+      "speaker": "agent",
+      "text": "yes sir, pincode 560066 is also noted.",
+      "start": 277.0
+    },
+    {
+      "speaker": "customer",
+      "text": "wonderful. hold on, a bus just passed by and honked right in my ear. can you hear that?",
+      "start": 288.0
+    },
+    {
+      "speaker": "agent",
+      "text": "yes sir, it sounded quite loud. are you able to hear me clearly?",
+      "start": 299.0
+    },
+    {
+      "speaker": "customer",
+      "text": "barely, but yeah. anyway, about order 25941, is the address change confirmed or will it bounce around like a football?",
+      "start": 312.0
+    },
+    {
+      "speaker": "agent",
+      "text": "it is fully confirmed sir. the shipping label will reflect the new address.",
+      "start": 323.0
+    },
+    {
+      "speaker": "customer",
+      "text": "fantastic. you know what, i actually want to change it one last time to my mom's house.",
+      "start": 335.0
+    },
+    {
+      "speaker": "agent",
+      "text": "sir, the order has already been processed for dispatch with the office address. further changes might delay delivery.",
+      "start": 348.0
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, really? dispatch already? wow, that was fast. okay fine, leave it at tech park then.",
+      "start": 359.0
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for understanding sir. it will be delivered to tech park tower b.",
+      "start": 370.0
+    },
+    {
+      "speaker": "customer",
+      "text": "perfect. just to be 100 percent sure, can you call me tomorrow at 6 pm to confirm it is out for delivery?",
+      "start": 383.0
+    },
+    {
+      "speaker": "agent",
+      "text": "i can arrange a callback for you. i will ensure someone calls you tomorrow at 6 pm.",
+      "start": 395.0
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome. thanks for bearing with my constant changing of mind on this noisy street.",
+      "start": 406.0
+    },
+    {
+      "speaker": "agent",
+      "text": "you are very welcome aarav ji. is there anything else i can help you with today?",
+      "start": 418.0
+    },
+    {
+      "speaker": "customer",
+      "text": "no that is all. bye.",
+      "start": 427.0
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for choosing shopkart, have a wonderful day, goodbye!",
+      "start": 435.0
+    }
+  ]
+}

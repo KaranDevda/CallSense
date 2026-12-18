@@ -1,0 +1,141 @@
+{
+  "call_id": "call_116",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, main Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Haan ji awaaz aa rahi hai? Arre yahan raste pe bohot shor hai, ek minute truck jaane do-- haan, mujhe order cancel karna hai!",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, main samajh sakti hoon. Order cancellation mein aapki madad kar deti hoon. Kya aap mujhe apna order ID bata sakti hain?",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID? Ek minute, message mein dekhne do. Haan, 2 8 7 4 0 hai order number.",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Neha ji. Main check kar leti hoon, order ID 28740... ji yeh bluetooth speaker ka order hai jiska amount 1,299 rupaye hai.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wahi! Bluetooth speaker hi hai. Mujhe wo nahi chahiye abhi, cancel karna hai usko.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am, main aapka order cancel karne ke liye request daal deti hoon. Kya aap reason bata sakti hain cancellation ka?",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Reason ye hai ki mujhe delivery mein zyada din lag rahe hain, maine dusri jagah se le liya hai.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon ma'am, delay ke liye khed hai. Main cancellation request process kar rahi hoon.",
+      "start": 57.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi karo bhai, yahan signal bhi weak ho raha hai aur baahar bohot traffic hai.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, bas ek step aur hai. Kyunki ye order already dispatch ho gaya hai warehouse se, isko cancel karne ke liye thoda time lagega.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dispatch ho gaya? Par maine toh kal hi kiya tha order! Aise kaise dispatch ho gaya?",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, hamare yahan kuch items fast ship ho jaate hain. Lekin chinta mat kijiye, main courier partner ko return to origin ke liye mark kar dungi.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe bas mera paisa wapas chahiye. Kitne din mein aayega refund?",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ki policy ke anusaar, cancellation ke baad refund 5 se 7 working days mein aapke original payment method mein credit ho jaata hai.",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 working days? Itna time kyu lagta hai aajkal sab online me?",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji banking processing time hota hai isliye thoda samay lagta hai ma'am.",
+      "start": 117.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai, par please ensure karna ki wo paisa jaldi aa jaye, warna mujhe fir se call karna padega.",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, main aapke liye ek complaint ticket generate kar deti hoon. Aapka ticket number hai T-89421.",
+      "start": 131.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-89421... theek hai, note kar liya maine. Aur wo callback ka kya hai? Aapne bola tha na callback karoge?",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, cancellation aur refund status confirm karne ke liye humari team aapko parso subah 10 baje call karegi.",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Parso subah 10 baje? Theek hai, uss time main free rahungi. Please yaad se call kar lena.",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul, note kar liya hai maine system mein. Parso subah 10 baje aapko update mil jayega.",
+      "start": 161.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo accha hai. Aur kuch puchna nahi hai mujhe, bas yahi cancel karna tha.",
+      "start": 168.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am. Kya main kuch aur sahayata kar sakti hoon aapki?",
+      "start": 174.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas aur kuch nahi chahiye. Thank you.",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho!",
+      "start": 187.0
+    }
+  ]
+}

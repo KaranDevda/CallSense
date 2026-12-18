@@ -1,0 +1,106 @@
+{
+  "call_id": "call_103",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support me aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello yaar, mera na dimag kharab ho rakha hai! Mera order number 1 9 5 0 8 ka bedsheet set cancel hua tha, uska 3999 rupaye ka refund abhi tak nahi aaya mere account me!",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, main samajh sakti hu aapki pareshani, aap please thoda shant rahiye, main check kar leti hu.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shant kaise rahu haan? Do hafte ho gaye hain roz roz bolte hue! Paisa mera hai, koi mazaak thodi chal raha hai yahan par, jaldi se check karo warna...",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main bilkul samajh rahi hu aapka gussa Ananya ji, but main aapko poori tarah se assure karti hu ki aapka paisa secure hai. Ek minute dijiye main system me status dekhti hu.",
+      "start": 31.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan toh jaldi karo na yaar, itna time kyu lagate ho tum log? Har baar same dialogue bolte ho.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for waiting, Ananya ji. Maine check kiya hai, aapka jo refund hai woh 1 9 5 0 8 order ke against process ho chuka hai hamari taraf se.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Process ho chuka hai matlab? Mere bank account me ek rupaya bhi nahi aaya hai abhi tak, mujhe bewakoof mat banao!",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji nahi, main aapko bewakoof nahi bana rahi hu. ShopKart ki policy ke anusaar refund ko reflect hone me 5 se 7 working days ka samay lagta hai bank ki taraf se.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehle kyu nahi bataya ye sab? Mujhe abhi ke abhi mera paisa chahiye, kuch karo iska!",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki yeh baat samajh sakti hu ki aapko urgent hai, par banking channels ke jo rules hote hain usko hum override nahi kar sakte.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe ye sab excuse nahi sunna hai, tumhara manager kahan hai? Usse baat karao meri abhi ke abhi!",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji agar aap chahti hain toh main aapki baat apne senior se karwa sakti hu, kya aap line par hold karengi?",
+      "start": 93.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan karo hold, jaldi se transfer karo.",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye, main call transfer kar rahi hu... Hello, main Riya hi baat kar rahi hu, manager ki line abhi thodi busy chal rahi hai. Kya aap two minutes wait kar sakti hain ya main ek nayi complaint raise kar du?",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Complaint raise kar do bhai, aur kya hi kar sakte hain ab.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Ananya ji, maine aapki ek nayi complaint register kar di hai aur iska ticket number T-88992 hai.",
+      "start": 123.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai note kar liya maine. Kab tak aayega paisa phir?",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yeh ticket number se aap status track kar sakti hain, aur 5 se 7 working days me amount aapke source account me credit ho jayega.",
+      "start": 138.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki kuch aur sahayata kar sakti hu?",
+      "start": 145.0
+    }
+  ]
+}

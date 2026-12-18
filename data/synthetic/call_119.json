@@ -1,0 +1,101 @@
+{
+  "call_id": "call_119",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart mein aapka swagat hai, main Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sunie beta, main Vikram Singh bol raha hoon. Yeh kya bakwaas service hai tumhari? Mere bete ne ek bedsheet set mangaaya tha, aur woh poora phata hua nikla hai!",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Vikram ji, main samajh sakti hoon ki aapko asuvidha hui hai aur aap naraz hain. Main bilkul help kar deti hoon. Aap mujhe order id bata sakte hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id 7 1 3 0 7 hai. 1299 rupaye ka aaya tha woh kachra! Iska paisa waapas karo abhi ke abhi, nahi toh theek nahi hoga.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, thank you order id batane ke liye. Main check kar rahi hoon system mein... 71307, bedsheet set, 1,299 rupaye. Ji, yeh order aapke bete ke naam par hai?",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Are naam jo bhi ho, ghar pe toh mere hi aaya hai na! Phata hua kapda bhej diya hai, aur tum log aaram se pooch rahi ho. Dimag kharab mat karo mera!",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main aapka gussa samajh sakti hoon, lekin please aap thoda shant rahiye, hum aapki problem solve karne ke liye hi baithe hain.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shant kaise rahun haan? Tumhare ghar pe hota toh pata chalta! Ek toh ghatiya maal bhejte ho, upar se gyaan dete ho ki shant raho!",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, main bilkul gyaan nahi de rahi hoon, main bas yeh keh rahi hoon ki hum aapka yeh issue resolve kar denge. Main ek complaint register kar deti hoon.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Complaint nahi chahiye mujhe, mujhe mera paisa aur naya item chahiye. Tum log bas aashwasan dete ho aur kuch nahi hota.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main aapka dukh samajh sakti hoon. Maine aapke is damaged product ke liye complaint ticket T-1118 update kar di hai, jo already open thi.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ab yeh batao ki kab tak yeh kachra uthane koi aayega aur naya kab tak milega?",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, pickup ke liye hamara delivery executive parso subah 10 baje aapke ghar aayega. Main uska schedule confirm kar rahi hoon.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekho agar parso subah nahi aaye na, toh main consumer court mein case kar dunga tum sabke khilaf.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajh sakti hoon aapka gussa bilkul jayaz hai. Parso subah 10 baje tak executive zaroor pahunch jayega, iski main assurance deti hoon.",
+      "start": 124.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, agar nahi aaye na toh dekh lena. Abhi phone rakh raha hoon.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, kya main kuch aur sahayata kar sakti hoon aapki?",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur kuch nahi chahiye.",
+      "start": 148.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ShopKart mein call karne ke liye, aapka din shubh ho.",
+      "start": 154.0
+    }
+  ]
+}

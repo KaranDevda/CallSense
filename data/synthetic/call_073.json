@@ -1,0 +1,111 @@
+{
+  "call_id": "call_073",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart customer support me aapka swagat hai, mera naam Amit hai, main aapki kya sahayta kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello sir, namaste. Main Pooja Patil bol rahi hoon. Maine na pehli baar online kuch order kiya hai app se aur mujhe samajh nahi aa raha ki mera payment hua ya nahi.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Pooja ji, bilkul pareshan mat hoiye, main check kar leta hoon. Sabse pehle kya aap apna registered mobile number ya order ID bata sakti hain?",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera order ID hai 76547 aur maine ek steel water bottle order kiya tha 1,599 rupaye ka.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you order ID batane ke liye Pooja ji. Ek minute dijiye, main system me order 76547 details verify kar leta hoon.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, thik hai. Main wait kar rahi hoon.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine order check kar liya hai. Aapka order ID 76547 hai, jiska amount 1,599 rupaye hai aur product steel water bottle hai. System me dikha raha hai ki payment failed ho gaya hai.",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh achha! Payment fail ho gaya? Mere bank account se toh paise kat gaye hain lekin.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakta hoon Pooja ji, yeh thoda pareshani wala hota hai. Agar aapke bank account se amount debit ho gaya hai aur yahan failed dikha raha hai, toh yeh amount automatic refund ho jata hai 3 se 5 working days me.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin mujhe toh bottle chahiye thi sir. Agar payment fail ho gaya toh mera order cancel ho gaya kya?",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, payment unsuccessful hone ki wajah se order automatically cancel ho chuka hai. Aap chahen toh same product ke liye dobara order place kar sakti hain.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehli baar use kar rahi hoon na app, isliye mujhe yeh sab itna clear nahi hai. Mujhe dar lag raha hai ki mere paise doob na jayein.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Pooja ji aap bilkul chinta mat kijiye, ShopKart ekdum safe platform hai. Aapke paise bank me ya hamare gateway ke paas safe hain, aur agar deduct hue hain toh 100 percent wapas aa jayenge.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thik hai sir, par kya main kisi senior officer ya supervisor se baat kar sakti hoon? Mujhe thoda aur detail me samajhna hai ki agli baar ye sab kaise avoid karun.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki baat samajh raha hoon Pooja ji. Agar aap chahti hain, toh main aapki call ko supervisor ke paas transfer kar sakta hoon ya fir ek callback schedule kar sakta hoon kyuki abhi saare supervisors busy chal rahe hain.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, aap callback schedule kar dijiye parso subah 10 baje tak.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai, main aapka callback parso subah 10 baje ke liye note kar leta hoon. Iske alawa main aapke is payment issue ke liye ek complaint ticket bhi generate kar deta hoon, jiska number hai T-58921.",
+      "start": 123.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-58921, theek hai note kar liya maine.",
+      "start": 131.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Great. Kya main iske alawa aapki koi aur sahayta kar sakta hoon?",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi sir, filhal aur kuch nahi chahiye. Thank you so much.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya ShopKart me call karne ke liye, apka din shubh ho.",
+      "start": 152.0
+    }
+  ]
+}

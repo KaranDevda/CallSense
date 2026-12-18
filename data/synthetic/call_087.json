@@ -1,0 +1,121 @@
+{
+  "call_id": "call_087",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, welcome to ShopKart customer support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, see I am very angry. I ordered one bluetooth speaker from your app and today when I open the box, it is totally broken from side. What is this nonsense?",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry to hear that your bluetooth speaker arrived damaged, Rohan ji. I can understand your frustration. Let me help you with this right away.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Frustration? Brother, my hard earned money is wasted. This is my first time ordering on ShopKart and you are sending broken things. I want my money back immediately.",
+      "start": 29.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, please don't worry. We will definitely sort this out for you. Could you please share your order I D or the registered mobile number so I can check the details?",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order I D is 76605 and the amount was 649 rupaye.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Rohan ji. Let me pull up order number 76605 in our system. Just give me one small moment, please.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, check fast. I am holding.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have your order details here. It is for the portable bluetooth speaker delivered yesterday. I sincerely apologize again for the condition it arrived in.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Now what should I do? Your app is so confusing, I don't even know how to return or replace anything. Every button goes to some other page.",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand, the app can be a bit tricky for first time users. You don't need to worry about doing it on the app yourself, I can raise the return request right from my end.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, you can do it? Please do it now. And I want full refund, I don't want replacement because now I have zero trust.",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Noted, sir. I will process this as a return for a full refund to your original payment method. Let me create a complaint ticket for this issue first.",
+      "start": 124.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, give me the ticket number also so I have proof.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Your complaint ticket number is T-89421. I have logged it under damaged product delivery.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-89421, noted. When will pickup happen?",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The pickup partner will come to your address within 24 to 48 hours to collect the damaged bluetooth speaker.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And when will my money come back into my account?",
+      "start": 169.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Once the pickup is completed and the item reaches our warehouse for quality check, your refund will be processed according to our standard policy within 5 to 7 working days.",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Make sure it comes fast, okay? Otherwise I will delete this application and never use it.",
+      "start": 192.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I assure you, Rohan ji, our team will handle this on priority. Is there anything else I can assist you with today?",
+      "start": 201.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that's all. Just fix this issue.",
+      "start": 210.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for contacting ShopKart support. Have a good day ahead, sir.",
+      "start": 217.0
+    }
+  ]
+}

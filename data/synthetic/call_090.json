@@ -1,0 +1,81 @@
+{
+  "call_id": "call_090",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Amit, how can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit, I am Neha Kulkarni. I received my order today, which is running shoes for 3999 rupaye, but the box was crushed and the left shoe has a visible tear near the sole.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, I am sorry to hear that your running shoes arrived damaged. Can you please share your order i d so I can check the details?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, the order id is 76552.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for providing 76552, Neha ji. Ek minute dijiye, let me check the system for your running shoes order.",
+      "start": 40.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time. I am just a bit confused because the outer packaging looked fine, but the shoe itself inside was damaged.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, sometimes transit damage happens during sorting. I see your order 76552 placed on ShopKart for 3999 rupaye. To process this properly, can you please upload photos of the damaged running shoes on our app?",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I already tried uploading them, but the app kept giving an error. That is why I am calling you directly.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ah, koi baat nahi, technical issue ho sakta hai app me. Let me create a manual complaint ticket for you right now so our team can pick it up.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, please do that. What is the ticket number?",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Your complaint ticket number is T-8821. I have registered it against order 76552.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Got it. When will someone come to pick up the damaged shoes?",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Our delivery executive will schedule a pickup, and I will arrange a callback for you day after tomorrow at 10 am to confirm the status.",
+      "start": 132.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, day after tomorrow at 10 am works for me. Thanks for your help, Amit.",
+      "start": 144.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for contacting ShopKart, goodbye.",
+      "start": 155.0
+    }
+  ]
+}

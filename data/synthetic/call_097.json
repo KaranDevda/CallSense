@@ -1,0 +1,61 @@
+{
+  "call_id": "call_097",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, mera naam Riya hai. Main aapki kya help kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am calling regarding my order number 27974 for wireless earbuds. It was supposed to be delivered yesterday, par abhi tak status out for delivery hi dikha raha hai.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Kavita ji, main check kar leti hoon. Ek minute dijiye mujhe.",
+      "start": 17.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka order 299 rupaye ka hai aur ye aaj shaam tak deliver ho jana chahiye delivery partner ke through. Par security verification ke liye, kya aap mujhe apna 6 digit ka OTP bata sakti hain jo abhi aapke registered mobile number par bheja gaya hai?",
+      "start": 26.0
+    },
+    {
+      "speaker": "customer",
+      "text": "OTP? Wait, why do you need an OTP just to check a delivery delay? That sounds completely unnecessary and unsafe.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maaf kijiye, par system verification ke liye ye zaroori hai sir-- mera matlab ma'am.",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, I am not sharing any OTP. Just tell me if the courier is coming today or not.",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Kavita ji, main bina OTP ke bhi check kar sakti hoon. Aapka package local hub mein reach ho gaya hai aur delivery executive out for delivery hai. Aaj raat aath baje se pehle mil jayega.",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki complaint ke liye main ticket number T-8942 register kar rahi hoon tracking update ke liye.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, thanks for the ticket number. I will wait till evening then.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai, thank you for calling ShopKart. Have a nice day.",
+      "start": 89.0
+    }
+  ]
+}

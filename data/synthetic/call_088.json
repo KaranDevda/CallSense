@@ -1,0 +1,91 @@
+{
+  "call_id": "call_088",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care se mai Amit baat kar raha hu, bataiye kaise sahayta kar sakta hu aapki?",
+      "start": 5.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello bhaiya, mera ek shikayat tha ki pichle hafte jo customer care executive se meri baat hui thi na, unka behavior bilkul theek nahi tha.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam, mai samajh sakta hu ki aapko inconvenience hui, aap mujhe apna order id ya registered mobile number bata sakti hai kya?",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan order id hai 79898, aur mera naam Ananya Das hai.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Ananya ji, mai ek second check kar leta hu system me ki pichli baar kis agent se aapki call connect hui thi.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai check kariye, kyunki wo itna rude tha ki phone hi kaat diya beech me.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam, 79898 wala order backpack ka hai 1,299 rupaye ka, aur pichli call Pooja Patil ji ki profile se lagti hai connect ho gayi thi.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pooja Patil kaun hai? Mera naam toh Ananya Das hai, aap kisi aur ka details kyu bata rahe ho?",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh sorry mam, wo galti se system me dusra record khul gaya tha, Ananya ji aapka hi order open hai abhi.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ye toh bohot galat baat hai bhai, aap aise kisi aur customer ka naam aur details kaise bol sakte ho mere samne?",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Apologies mam, wo screen refresh karte waqt misread ho gaya tha, mai aapki complaint note kar leta hu agent behavior ke against.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan kariye aur mujhe ticket number bhi chahiye iska.",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapki complaint ke liye ticket number T-8821 generate ho gaya hai.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, is par action lena chahiye un agent par.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul mam, strict action liya jayega internal team dwara, aur kuch sahayta kar sakta hu kya mai aapki?",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi complaint darz karani thi, shukriya.",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye dhanyawad, apka din shubh ho.",
+      "start": 117.0
+    }
+  ]
+}

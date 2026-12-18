@@ -1,0 +1,116 @@
+{
+  "call_id": "call_086",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste Riya ji. Maine ek bluetooth speaker order kiya tha order number 69289, jiska amount 3,999 rupaye tha. Maine return kiya tha product kyunki woh kharab nikla, lekin abhi tak mera refund nahi aaya hai.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajh sakti hoon aapki pareshani. Main yeh order details check kar leti hoon. Ek minute dijiye please.",
+      "start": 22.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, please check kijiye. Bahut din ho gaye hain return pick up huye.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for waiting, Vikram ji. Maine aapka order 69289 check kar liya hai. Aapka return warehouse mein successfully receive ho gaya hai.",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Agar receive ho gaya hai, toh phir 3,999 rupaye mere account mein kyun nahi aaye abhi tak?",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main dekh sakti hoon ki system mein refund process initiate ho gaya hai lekin kuch technical delay ki wajah se pending dikha raha hai.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Technical delay? Har baar yahi sunne ko milta hai. Mujhe please jaldi se yeh clear karke dijiye.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main bilkul samajhti hoon Vikram ji, aapka frustration jayaz hai. ShopKart ka standard refund policy 5 se 7 working days ka hota hai.",
+      "start": 85.0
+    },
+    {
+      "speaker": "customer",
+      "text": "7 working days toh kab ke nikal chuke hain, tabhi toh main call kar raha hoon aapko.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main abhi isko priority par flag kar deti hoon. Aapke is issue ke liye main ek naya complaint ticket generate kar rahi hoon.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ticket number bata dijiye aur mujhe kisi senior officer ya supervisor se baat karni hai, please unko call transfer kijiye.",
+      "start": 116.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapka ticket number T-8921 hai. Supervisor se baat karne ke liye main abhi aapki call escalate kar sakti hoon, kya main aapko hold par rakh sakoon?",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, theek hai, hold par rakh lijiye par meri baat kara dijiye supervisor se.",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for holding, Vikram ji. Maine internal team ko high priority alert bhej diya hai aur aapka refund 48 hours ke andar process ho jayega.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, agar 48 hours mein nahi aaya toh main fir se call karunga.",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon sir. Aapka ticket number T-8921 note kar lijiye, yeh future reference ke kaam aayega.",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan note kar liya hai maine T-8921.",
+      "start": 180.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut shukriya Vikram ji apna samay dene ke liye. ShopKart call karne ke liye dhanyawad.",
+      "start": 188.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, thank you.",
+      "start": 195.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hoon aaj?",
+      "start": 202.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi. Mera kaam ho gaya.",
+      "start": 210.0
+    }
+  ]
+}

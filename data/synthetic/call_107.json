@@ -1,0 +1,121 @@
+{
+  "call_id": "call_107",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste welcome to ShopKart support my name is Riya how can I help you today sir",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya ji, first of all I am a lady, not a sir. Second of all, your app is just fantastic. Absolute masterpiece of frustration.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aah sorry maam my apologies for that. What issue are you facing with the application today",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh nothing much. Just tried to buy some stock for my shop. cotton kurta, order ID 19584, amount 499 rupaye debited from my account, but your system says payment failed. Very nice business model you have.",
+      "start": 28.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can understand your frustration maam. Let me check this for you right away. Can you please confirm your registered mobile number",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "My registered mobile number is 9 8 7 6 5 4 3 2 1 0. Please check fast, my customers are waiting.",
+      "start": 47.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for confirming maam. Let me check the details for order 1 9 5 8 4 in our system. Just give me one small moment please.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time. Not like my business depends on daily cash flow or anything.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have checked your account details maam. I can see that the amount of 499 rupaye for the cotton kurta has been deducted from your bank end, but due to a gateway timeout, the order placement failed.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wow. Shocking discovery. And what happens to my money now? Does it go to charity or into your pocket?",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No no maam not at all. The amount is completely safe. When a payment fails due to gateway error, it is automatically reversed by the banking network.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Automatically. Magic word. How many days does this automatic magic take to reach my bank account?",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "As per our ShopKart policy, the refund for failed online transactions takes 5-7 working days to reflect back in your source account.",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven working days. Brilliant. Next time I will tell my wholesaler also to wait 7 days for payment.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I really understand how inconvenient this is for your shop business maam. I am registering a priority complaint ticket for this transaction so our finance team keeps an extra eye on it.",
+      "start": 132.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please do. At least some paperwork will happen.",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Your complaint has been successfully registered and your ticket number is T-8842. You will receive an SMS confirmation shortly.",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, ticket number noted. T-8842. Anything else I need to do from my side?",
+      "start": 156.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No need to do anything else maam. The failed transaction will automatically reverse within 5-7 working days.",
+      "start": 165.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine. Let's hope it actually comes back without me having to call back.",
+      "start": 173.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It will surely be processed. Is there anything else I can assist you with today maam?",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Thank you for your help, Riya.",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart maam. Have a wonderful day ahead and great success for your shop!",
+      "start": 196.0
+    }
+  ]
+}

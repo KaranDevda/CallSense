@@ -1,0 +1,141 @@
+{
+  "call_id": "call_076",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart support. Mera naam Amit hai, main aapki kya help kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello bhaiya, wo maine na ek bluetooth speaker order kiya tha kal, par mujhe samajh nahi aa raha cancel kaise karna hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapka order cancel kar deta hoon. Pehle aap mujhe apna registered mobile number ya phir order ID bata sakte hain please?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 1 3 6 5 2 aur mobile number wahi hai jo call pe aa raha hai.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Fatima ji. Main check kar raha hoon system mein. Order ID 13652, bluetooth speaker, 649 rupaye ka amount hai right?",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, wahi wala. Mujhko actually ek doosra wala pasand aa gaya toh yeh wala nahi chahiye ab.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi Fatima ji, aapka yeh order abhi dispatch nahi hua hai toh ye easily cancel ho jayega.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sachi? Bohot achha hai phir toh. Mujhe laga tha ki cancel karne pe charges lagenge kuch.",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi Fatima ji, hamari taraf se cancellation bilkul free hota hai jab tak product dispatch na ho.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great! Toh fir jaldi se cancel kar do na please.",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main process kar raha hoon. Ek chota sa ticket generate ho raha hai, jiska number hai T-89421.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, note kar liya maine T-89421.",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka order successfully cancel ho gaya hai ji.",
+      "start": 93.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha aur wo jo mera paisa kata tha online, wo kab tak wapas aayega?",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maam, refund standard policy ke mutabiq 5 se 7 working days ke andar aapke original payment source mein credit kar diya jayega.",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 din? Thoda jaldi nahi ho sakta kya? Mujhe wo doosra wala order bhi karna hai jaldi se.",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakta hoon aapki problem Fatima ji, par banking process mein itna time lag hi jata hai normally.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe aapke senior se baat karni hai, dekho na shayad kuch jaldi ho sake refund ka.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main bilkul aapki baat ek senior supervisor se karwa deta hoon, aap line par hold kijiye ek minute.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan theek hai, jaldi connect karo please.",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hello, main Sameer hoon, ShopKart se supervisor. Aapki kya query hai maam?",
+      "start": 157.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello sir, maine order cancel kiya hai 13652 wala, par refund 5-7 din bol rahe hain. Kuch jaldi mil sakta hai kya?",
+      "start": 165.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Fatima ji, main aapki feeling samajhta hoon, par bank ke rules ke hisaab se 5 se 7 working days minimum lagte hain. Hamare paas isko bypass karne ka option nahi hota.",
+      "start": 173.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai phir, agar koi aur rasta nahi hai toh wait hi karna padega.",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji shukriya aapke cooperation ke liye. Kya main aapki kisi aur cheez mein help kar sakta hoon aaj?",
+      "start": 189.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi tha, thank you so much bhaiya aur sir.",
+      "start": 197.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a great day ahead, bye bye!",
+      "start": 205.0
+    }
+  ]
+}
