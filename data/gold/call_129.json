@@ -1,0 +1,25 @@
+{
+  "call_id": "call_129",
+  "intent": "payment_failure",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "77581",
+    "amount": 299,
+    "product": "wireless earbuds",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "77581",
+        "topic": "payment_failure"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

@@ -1,0 +1,176 @@
+{
+  "call_id": "call_125",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support me aapka swagat hai. Mera naam Pooja hai, main aapki kya sahayta kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. Mera naam Rahul Khanna hai. Maine ek bedsheet set order kiya tha, order id 97534, aur wo maine return kar diya tha kyunki quality achhi nahi thi. Lekin abhi tak mera paisa wapas nahi aaya hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Khanna sahab, main samajh sakti hu ki aap pareshan hain. Main aapka order 97534 check kar leti hu. Ek minute dijiye please.",
+      "start": 16.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, mujhe order mil gaya hai. Bed sheet set, 1,599 rupaye ka amount tha. Aapne isko 12 tareekh ko return initiate kiya tha.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, pickup boy do din baad aaya tha aur saman le gaya tha. Warehouse me bhi receive ho gaya hoga, mujhe message aaya tha.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, system me dikha raha hai ki warehouse me item 16 tareekh ko mil gaya tha aur quality check bhi pass ho gaya hai.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "To phir abhi tak refund mere account me kyun nahi aaya? Main retired teacher hu beta, mujhe ye sab chizon me bahut chinta hoti hai baar baar check karne ki.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki chinta samajhti hu Khanna ji. Aap bilkul fikar mat kijiye, aapka paisa safe hai.",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Paisa safe hai par meri jeb me thodi hai abhi. Kitna din lagega isme? Koi toh fix time hona chahiye.",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, hamari policy ke mutabiq, jab item warehouse me receive ho jata hai, toh uske baad refund process hone me 5 to 7 working days lagte hain.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 working days? Lekin ye toh pehle hi ho chuke hain na? Kitne din ho gaye return karke?",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main abhi calculate karti hu sir. Aaj wednesday hai, aur warehouse me item ko aaye hue aath din ho gaye hain.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh main keh raha hu! Aath din ho gaye hain aur aap log keh rahi hain ki 5 se 7 din. Phir abhi tak message kyun nahi aaya bank ka?",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki baat bilkul sahi hai sir, ye thoda delay ho gaya hai system ki taraf se. Main isko abhi check karti hu ki kahan atka hai.",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, zara dhyan se dekho. Hum jaise buzurgon ko ye sab online transaction me bahut takleef hoti hai.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hu Khanna ji. Ek second main apna backend system refresh kar rahi hu.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main line par hu. Jaldi se dekho kya problem hai.",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, maine check kiya. Yahan par ek minor technical error ki wajah se refund approval hold par chala gaya tha automatically.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hold par? Bina kisi reason ke? Agar main phone nahi karta toh kya mera paisa wahan fasa rehta?",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, aisi baat nahi hai. Humari team waise periodic check karti hai, par aapne call karke bataya toh humne turant dekh liya.",
+      "start": 163.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye achha hua maine phone kar liya. Ab iska kya solution hai? Mera 1599 rupaye kab tak milega?",
+      "start": 171.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine abhi aapke account ke liye refund request ko manually override karke approve kar diya hai sir.",
+      "start": 180.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, manual approval kar diya hai? Phir toh theek hai. Ab kitna samay lagega bank me aane me?",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jaise hi main yahan se approve karti hu, bank apni taraf se 24 se 48 ghante me credit kar deta hai.",
+      "start": 196.0
+    },
+    {
+      "speaker": "customer",
+      "text": "To kya main yeh maan kar chalun ki Friday tak mere account me paise aa jayenge?",
+      "start": 204.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan Khanna ji, kal ya parso tak yaani Friday evening tak aapke original payment method me amount reflect ho jayega.",
+      "start": 213.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta. Mujhe ek complaint number ya ticket number de dijiye taaki agar na aaye toh main reference de sakoon.",
+      "start": 222.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor sir. Aapka ticket number hai T-88421. Main ise repeat kar deti hu - T for Tango, 88421.",
+      "start": 231.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-88421. Maine note kar liya hai. Isko sambhal kar rakhunga.",
+      "start": 239.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achhe sir. Kya main iske alawa aapki koi aur sahayta kar sakti hu?",
+      "start": 247.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur koi kaam nahi hai. Bas mera paisa time par aa jaye, yahi umeed hai.",
+      "start": 255.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aapka paisa jaldi aa jayega. ShopKart me call karne ke liye dhanyawad. Aapka din shubh ho!",
+      "start": 263.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shukriya beta, namaste.",
+      "start": 271.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Namaste sir.",
+      "start": 276.0
+    }
+  ]
+}

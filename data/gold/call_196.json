@@ -1,0 +1,39 @@
+{
+  "call_id": "call_196",
+  "intent": "payment_failure",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "15663",
+    "amount": 1599,
+    "product": "mixer grinder",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Sir system mein aapka number registered hai toh show ho gaya. Aapka 1599 rupaye ka amount deduct hua hai bank se.",
+      "turn_index": 6
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "15663",
+        "topic": "payment_failure"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 19 far from target 53"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "call_id": "call_133",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care mein aapka swagat hai, mera naam Riya hai, main aapki kya madad kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji namaste Riya ji. Mera naam Rohan Gupta hai. Main ek shop run karta hu aur maine ek bedsheet set order kiya tha order number 35656 par.",
+      "start": 9.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Uska amount 1599 rupaye tha jo maine advance pay kar diya tha. Lekin pichle call par jo aapka doosra agent tha, usne mujhse bahut hi badtameezi se baat ki aur phone cut kar diya!",
+      "start": 16.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Rohan ji, main samajh sakti hu aapka gussa, aur main aapse maafi chahti hu agar hamare kisi bhi representative ne aapse theek se baat nahi ki toh.",
+      "start": 23.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bhai sahab, main dukaan chaltha hu, mere paas time nahi hota faltu baaton ka. Mera wo delivery kab tak aayega aur us agent ke khilaaf action kya loge aap?",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aapki yeh shikayat humne note kar li hai. Ek minute dijiye main check karti hu order 35656 ki details.",
+      "start": 37.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan check karo jaldi. 1599 rupaye fas gaye hain mere, aur agar waqt par nahi mila toh mera business ka nuksaan ho jayega.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh rahi hu system mein. Aapka order dispatch ho chuka hai aur kal shaam tak aapke paas pahunch jayega.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal shaam tak? Pehle wale agent ne bola tha aaj subah aa jayega. Tum log alag alag bolte ho, isliye mujhe anxiety hoti hai.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki pareshani samajhti hu Rohan ji. Thoda sa transit delay ho gaya hai courier partner ki taraf se, isliye ek din ka extra time lag raha hai.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, par us badtameez agent ka kya? Usne mujhe beech mein hi bol diya ki jao jo karna hai kar lo. Ye koi tareeka hai kya baat karne ka?",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji nahi, bilkul nahi. Main aapki yeh formal complaint register kar rahi hu ek naye ticket number ke antargat.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket number zaroor dena, warna mujhe pata kaise chalega ki aapne action liya bhi hai ya nahi.",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir. Aapka complaint ticket number hai T-89421. Is par internal review baithaya jayega us agent ke khilaaf.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-89421 theek hai. Aur iska status mujhe kab pata chalega? Mujhe update chahiye iska.",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko 48 ghante ke andar SMS ke zariye update mil jayega hamari quality team ki taraf se.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai agar action ho raha hai toh. Par mera bedsheet set wala order pakka kal aa jana chahiye.",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Rohan ji, kal shaam tak definitely deliver ho jayega. Main khud isko track par rakhungi.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, aapne dhyan se baat suni uske liye shukriya. Mera kaam ho gaya hai.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya Rohan ji ShopKart par call karne ke liye. Kya main aapki kuch aur sahayata kar sakti hu?",
+      "start": 131.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas aur kuch nahi chahiye, dhanyawad.",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka din shubh rahe, namaste.",
+      "start": 142.0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "call_id": "call_140",
+  "intent": "damaged_product",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "82620",
+    "amount": 1299,
+    "product": "steel water bottle",
+    "callback_time": "कल शाम 6 बजे",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "82620",
+        "topic": "damaged_product"
+      }
+    },
+    {
+      "tool": "draft_email",
+      "key_args": {
+        "order_id": "82620",
+        "topic": "replacement"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "कल शाम 6 बजे"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "callback_time phrase not found verbatim"
+  ]
+}

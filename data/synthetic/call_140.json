@@ -1,0 +1,121 @@
+{
+  "call_id": "call_140",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "नमस्कार ShopKart कस्टमर केयर में आपका स्वागत है, मेरा नाम अमित है, मैं आपकी क्या सहायता कर सकता हूँ?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "नमस्ते अमित, सुनो मेरे पास बिल्कुल टाइम नहीं है, ऑफिस के लिए निकलना है। मैंने एक steel water bottle मंगाई थी, order id 82620 है, पर वह पूरी तरह dented निकली.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "जी Priya जी, मैं समझ सकता हूँ कि आपको टूटी हुई या dented चीज़ मिलने से परेशानी हुई होगी। Ek minute dijiye main check kar leta hu.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "हाँ जल्दी करो यार, मीटिंग है मेरी.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "जी शुक्रिया रुकने के लिए। आपका order id 82620 है, जिस पर 1,299 rupaye ka steel water bottle deliver hua hai kal.",
+      "start": 34.0
+    },
+    {
+      "speaker": "customer",
+      "text": "हाँ कल ही आया है और डब्बे से निकालते ही देखा कि साइड से पिचक रखा है पूरा.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "बिल्कुल, मैं आपकी बात नोट कर रहा हूँ। क्या आपने इस damaged bottle की कुछ photos click ki hain?",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "हां फोटो खींच ली है मैंने, पर मुझे बार बार फॉर्म भरने का मत बोलना, सीधा रिफंड कराओ.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Priya ji, process ke mutabik hume system me photo upload karni padti hai verification ke liye, par aap tension mat lo main yahan se ticket raise kar deta hu.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "चलो ठीक है, ticket number jaldi se batao aur yeh bhi batao ki yeh kab tak theek hoga.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka complaint ticket number T-44891 hai. Main isko high priority pe dal raha hu.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aur refund kab tak aayega mere account mein?",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ki policy ke anusar, pickup hone ke baad 5-7 working days lagte hain refund process hone mein.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5-7 working days? Itna time? Chalo theek hai jo bhi hai, pickup kab hoga par?",
+      "start": 116.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Delivery executive kal subah aapse contact karega pickup ke liye.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal subah main ghar par nahi houng-- office me rahungi, afternoon me bhejo.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai, main pickup timing afternoon ke liye update kar deta hu system me.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Aur kuch karna padega mujhe?",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ji, bas bottle ko original box me pack karke rakh lijiye.",
+      "start": 156.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay fine, thank you.",
+      "start": 163.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, kya main aapki koi aur sahayata kar sakta hu?",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha, thanks.",
+      "start": 177.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye dhanyavad, aapka din shubh ho!",
+      "start": 184.0
+    }
+  ]
+}

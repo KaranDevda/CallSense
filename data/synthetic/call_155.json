@@ -1,0 +1,171 @@
+{
+  "call_id": "call_155",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care mein aapka swagat hai. Main Riya hoon, aaj main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello madam. Voh main Vikram Singh bol raha hoon. Ek samasya ho gayi hai. Maine app se kuch order karne ki koshish ki thi par samajh nahi aa raha kya hua.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Vikram ji, bilkul pareshan mat hoiye. Main check kar leti hoon. Aapne kya order karne ka try kiya tha aur kya dikkat aa rahi hai?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine na wireless earbuds dekh the. 499 rupaye ke the. Voh mujhe khareedne the pehli baar online, toh thoda dar lag raha hai ki paise kat gaye ya nahi.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon sir ki pehli baar mein thoda confusion ho jata hai. Kya aap mujhe apna registered mobile number bata sakte hain taaki main aapka account check kar sakun?",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, mera number hai 9876543210. Ek minute, aapko order id bhi chahiye kya? Voh screen pe 44808 dikha raha tha.",
+      "start": 37.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji order ID 44808 mil gaya hai mujhe. Main system mein dekh rahi hoon. Ek chota sa security verification karna hoga sir, kya aap confirm kar sakte hain ki aapka registered email address kya hai?",
+      "start": 45.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Email? Haan, vikram dot singh at gmail dot com hai. Par yeh batao mere paise wapas aayenge ya nahi? Payment fail ho gaya tha shayad.",
+      "start": 53.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Verification successful ho gaya hai Vikram ji. Main aapki order history check kar rahi hoon. Order ID 44808 ke liye wireless earbuds ka payment status pending dikha raha hai.",
+      "start": 61.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pending matlab? Mere bank account se toh message aa gaya ki 499 rupaye cut gaye hain! Phir yeh pending kyu hai?",
+      "start": 69.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa aksar tab hota hai jab bank server aur hamare payment gateway ke beech mein connection mein thodi der ho jati hai sir. Aap bilkul chinta mat kijiye.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin mujhe kuch samajh nahi aata yeh sab. Yeh app bhi na bada mushkil hai. Mujhe order chahiye ya mere paise wapas karo.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki baat samajh rahi hoon. Kyunki yeh aapka pehla experience hai, main aapko step-by-step sab samjha deti hoon. Agar bank se paise cut gaye hain aur yahan pending hai, toh yeh automatic reconcile ho jata hai.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna time lagega isme? Agar order confirm nahi hua toh kya hoga?",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar payment hamare system tak nahi pahunchi aur bank mein fas gayi hai, toh bank ki taraf se 3 se 5 working days mein aapke account mein apne aap refund ho jayega sir.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur agar payment success ho gayi aur order lag gaya, toh kab tak aayega ear bud?",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar payment confirm ho jati hai, toh hamara system automatically order process kar dega aur 4 se 5 din mein aapke address par deliver ho jayega.",
+      "start": 123.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Par main agli baar se online order karne mein darrunga. Bahut jhanjhat hai.",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka darr samajh sakti hoon sir. Agli baar aap chahe toh Cash on Delivery ka option bhi chun sakte hain, jisse aapko online payment ka tention nahi rahega.",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, Cash on Delivery bhi hota hai kya? Voh kaise karte hain?",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji jab aap checkout karte hain, toh payment page par alag-alag options aate hain. Vahan par 'Pay on Delivery' ka ek box hota hai, usko select karna hota hai.",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm. Chalo yeh toh achhi baat hai. Par is waale 499 rupaye ka kya karu jo faste hue lag rahe hain?",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Iske liye aapko kuch nahi karna sir. Main yahan se ek ticket generate kar deti hoon taaki hum is transaction par dhyan rakh sakein.",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket number milega kya mujhe? SMS pe aayega?",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, aapka complaint ticket number hai T-98765. Yeh aapke registered mobile number par SMS ke zariye bhi bhej diya jayega.",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai T-98765 note kar liya maine. Agar do din mein kuch nahi hua toh main dobara call kar sakta hu na?",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aap kabhi bhi humein is ticket number ke sath call kar sakte hain. Hamari team 24 ghante uplabdh rehti hai.",
+      "start": 196.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye, aapne acche se samjha diya toh thoda sukoon mila. Pehli baar mein thoda ghabra gaya tha.",
+      "start": 203.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki pareshani ke liye hum khed chahte hain sir, aur ShopKart par aapka swagat hai. Hum koshish karenge ki aapka agla anubhav aur bhi behtar ho.",
+      "start": 211.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shukriya Riya ji. Bas mera paisa ya toh wapas aa jaye ya order lag jaye.",
+      "start": 218.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, dono hi sthiti mein hum aapki puri sahayta karenge. Kya main iske alawa aapki koi aur sahayta kar sakti hoon?",
+      "start": 226.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi madam, filhal aur kuch nahi chahiye. Dhanyawaad.",
+      "start": 233.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawaad Vikram ji, aapka din shubh ho!",
+      "start": 240.0
+    }
+  ]
+}

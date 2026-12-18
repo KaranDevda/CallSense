@@ -1,0 +1,131 @@
+{
+  "call_id": "call_172",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart mein aapka swagat hai. Main Riya bol rahi hoon, bataiye main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, main Ananya Das bol rahi hoon. Mera ek complaint hai aapke pichhle support agent ke khilaf. Usne mera call beech mein hi kaat diya tha jab main apna issue explain kar rahi thi.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, I am really sorry for that inconvenience Ananya ji. Main samajh sakti hoon yeh frustrating hoga. Kya aap mujhe apna order id bata sakti hain?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, order id hai 46577. Aur yeh ek backpack ke baare mein tha jo mujhe mila tha.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji, main details check kar rahi hoon. Order 46577, backpack, 899 rupaye ka amount hai. Ek minute dijiye main verify kar leti hoon.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, jaldi kariye.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, maine aapka account dekh liya hai. Security check ke liye, kya aap mujhe apna 6-digit OTP bata sakti hain jo aapke registered mobile number par bheja gaya hai?",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, OTP? Kyun? Aapko OTP kyon chahiye? Yeh toh against policy hai na?",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki identity verify karne ke liye mam, taaki hum aapke complaint par aage ki karyawahi kar sakein.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe malum hai ki support agents ko OTP ya PIN nahi maangna chahiye. Main yeh share nahi karoongi.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap sahi keh rahi hain mam, par yeh sirf internal verification ke liye zaroori hota hai. Chaliye koi baat nahi, main bina OTP ke bhi aapka ticket raise kar deti hoon.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, wahi behtar hoga. Pichhla agent bhi aisi hi faltu baatein kar raha tha aur fir cut kar diya. Mujhe us agent ke khilaf strict action chahiye.",
+      "start": 77.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Ananya ji, main aapki yeh complaint note kar rahi hoon. Ek formal ticket generate kar deti hoon aapke pichhle call ke behavior ke liye.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please make sure ki us agent ko proper feedback mile. Customers ke saath aisa behave nahi kiya jata.",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajhti hoon. Aapka ticket number hai T-8942. Iski priority high kar di gayi hai.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, T-8942 note kar liya hai maine. Is par update kab tak milega?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Iska resolution 24 se 48 ghante ke andar mil jayega mam.",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Aur koi callback arrange ho sakta hai kya senior se?",
+      "start": 119.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, main team lead ka callback arrange karwa deti hoon aaj raat 8 baje.",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Perfect, aaj raat 8 baje mujhe call karwa dijiyega.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, aapka callback schedule ho gaya hai.",
+      "start": 140.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya, thank you help ke liye.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi dhanyawad ShopKart mein call karne ke liye. Kya main aapki kuch aur madad kar sakti hoon?",
+      "start": 154.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur kuch nahi chahiye. Bye.",
+      "start": 161.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, aapka din shubh rahe, bye bye.",
+      "start": 167.0
+    }
+  ]
+}

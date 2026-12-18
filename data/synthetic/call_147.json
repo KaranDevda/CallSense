@@ -1,0 +1,141 @@
+{
+  "call_id": "call_147",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello bhaiya, namaste. Maine ek order kiya tha phone cover, order id 91779 hai. Uska price 1,299 rupaye hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, main check kar raha hoon order id 91779. Phone cover hai 1,299 rupaye ka. Boliye kya help chahiye?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bhaiya mujhe uska delivery address change karwana tha. Woh galti se mera purana address daal gaya.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Address change ho jayega madam, koi problem nahi hai. Bas ek chhota sa verification karna padega security ke liye.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji bataiye, kya verify karna hai?",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Madam, aapke phone par ek OTP aaya hoga, aap woh OTP aur apne debit card ka CVV number bata dijiye please.",
+      "start": 40.0
+    },
+    {
+      "speaker": "customer",
+      "text": "OTP toh aaya hai, par CVV kyu chahiye? Yeh toh galat baat hai na?",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji system validation ke liye maang rahe hain, par theek hai agar aapko problem hai toh koi baat nahi.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe pehle bhi kisi ne CVV ke liye nahi pucha. Par aap mera address change kar do na please, humara naya address note kar lo.",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai madam, aap naya address bataiye. Main system mein update kar deta hoon.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Flat number 402, Sai Kripa Apartments, MG Road, Pune - 411001.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye madam... Flat 402, Sai Kripa Apartments, MG Road, Pune 411001. Maine note kar liya hai.",
+      "start": 81.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya yeh address order dispatch hone se pehle update ho jayega? Mera order kab deliver hoga?",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, dispatch hone se pehle update ho jayega. Order kal tak ship ho jayega naye address par.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha theek hai. Mujhe thoda darr lag raha tha kyunki woh gift hai mere bete ke liye.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Pareshan mat hoiye Neha ji, aapka address successfully change ho gaya hai system mein.",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya mujhe koi message ya confirmation milega iska?",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, call disconnect hote hi aapke registered mobile number par ek SMS aa jayega updated address ke sath.",
+      "start": 122.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut-bahut dhanyawad bhaiya. Aapne meri bahut badi tension door kar di.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai ji. ShopKart par call karne ke liye thank you.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, bas yahi puchna tha.",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main kuch aur sahayata kar sakta hoon aapki?",
+      "start": 146.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bhaiya, aur kuch nahi chahiye. Thank you.",
+      "start": 152.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji, aapka din shubh ho. Namaste.",
+      "start": 158.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste.",
+      "start": 164.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, bye.",
+      "start": 168.0
+    }
+  ]
+}

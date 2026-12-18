@@ -1,0 +1,151 @@
+{
+  "call_id": "call_154",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support. My name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. I am calling about... let me see my paper here... yes, a refund. I returned a backpack last week.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I can definitely check that for you. Could you please share your registered mobile number or the order ID?",
+      "start": 22.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, the order ID. It is 2 1 0 1 8.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, ma'am. Let me pull up order 21018 on my screen. Please give me just a moment.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time beta. No hurry at all.",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the backpack was picked up by our delivery partner three days ago. Let me check the refund status for 1599 rupaye.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, exactly 1599 rupaye. My grandson bought it for me, but the zip was broken so I had to send it back.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry about that defective item, Ananya ji. I see the quality check is still pending at our warehouse.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pending? But the boy took it away days ago. Why does it take so long?",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your concern, ma'am. Once the item reaches our warehouse and clears the quality check, the refund gets initiated automatically.",
+      "start": 114.0
+    },
+    {
+      "speaker": "customer",
+      "text": "How many days does that usually take? I am getting old, you know, I forget these things easily.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Our standard refund policy takes 5 to 7 working days from the date of pickup to reflect in your original payment method.",
+      "start": 140.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, 5 to 7 days. Today is Tuesday, so by next Monday or Tuesday it should come?",
+      "start": 152.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, exactly. By early next week it should be credited to your bank account.",
+      "start": 164.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, let me write this down in my diary. My pen is... where did I keep my pen...",
+      "start": 176.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Take all the time you need, ma'am. I am right here.",
+      "start": 188.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, got the pen. So order number 21018, backpack, 1599 rupaye. Refund in 5 to 7 working days.",
+      "start": 199.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Perfect notes, ma'am. You are very organized.",
+      "start": 212.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Being a schoolteacher for thirty years teaches you a few things, beta!",
+      "start": 222.0
+    },
+    {
+      "speaker": "agent",
+      "text": "That is wonderful, ma'am. We respect teachers a lot.",
+      "start": 234.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Now tell me, what if it does not come by next week? Who should I call then?",
+      "start": 245.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You can call back on this same number, ShopKart support, and quote your existing open ticket ID, which is T-1153.",
+      "start": 258.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Let me note down T-1153. T... 1... 1... 5... 3. Got it.",
+      "start": 272.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Very good, ma'am. Is there anything else I can assist you with today?",
+      "start": 284.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No beta, that is all I wanted to know. You explained it very nicely.",
+      "start": 296.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you so much for your kind words, Ananya ji. Have a wonderful rest of your day.",
+      "start": 308.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you too, goodbye.",
+      "start": 320.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Goodbye, take care!",
+      "start": 330.0
+    }
+  ]
+}

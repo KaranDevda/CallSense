@@ -1,0 +1,161 @@
+{
+  "call_id": "call_197",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji namaste. Riya ji mera na ek order tha running shoes ka, 79063 number hai usko kitne din ho gaye return karke, abhi tak refund nahi aaya mera 2499 rupaye ka.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Namaste ma'am, main samajh sakti hoon aapki chinta ko. Aapka order id 79063 hai na? Ek minute dijiye main check karti hoon system mein.",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji wahi hai. Bahuth pareshani ho rahi hai, bache ke liye mangaye the, return pickup bhi jaldi ho gaya tha par paise pata nahi kahan atak gaye.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am, main dekh rahi hoon. Aapka registered phone number wahi hai na jis se aapne call kiya hai?",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, mera number dusra hai, last mein 89 hai.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Achha, theek hai ma'am, main aapka order detail match karne ke liye ek baar order id 79063 aur registered name confirm kar sakti hoon?",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera naam Neha Kulkarni hai, aur order id 79063 hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut shukriya Neha ji. Maine details verify kar li hain. Aapka return item hamare warehouse mein 3 din pehle hi receive ho gaya tha.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan woh to mujhe message aa gaya tha warehouse pahunchne ka, par bank mein abhi tak paisa nahi aaya na.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main check kar pa rahi hoon ki pehle se hi aapka ek open ticket bana hua hai system mein, T dash 1196.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, woh ticket parसों banwaya tha maine jab aapke customer care pe phirse phone kiya tha.",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am, wahi ticket number hai T-1196. Usme status update ho raha hai ki quality check clear ho gaya hai.",
+      "start": 77.0
+    },
+    {
+      "speaker": "customer",
+      "text": "To quality check ke baad kitna time lagta hai bank account mein aane ke liye?",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ki policy ke anusaar, refund process hone ke baad aapke bank mein reflect hone mein standard 5 se 7 working days lagte hain ma'am.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Panch se saat din? Arey baap re, itna lamba time? Pehle toh jaldi aa jata tha.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki baat samajhti hoon Neha ji, lekin ye bank ki processing window hoti hai, hamari taraf se initiate ho chuka hai.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka system yeh bata sakta hai kya ki kaun se account mein gaya hai? Mere do accounts linked hain app par.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh leti hoon. Yeh jo 2499 rupaye ka refund hai, yeh aapke ussi source account mein ja raha hai jis se aapne online payment kiya tha order ke samay.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, UPI se kiya tha main, to wahi UPI id mein aayega na?",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji ma'am, jis UPI handle se payment debit hua tha, usi bank account mein credit hoga.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar 7 working days mein nahi aaya toh main kya karun? Phir se yahi ticket number chalega?",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, agar 7th working day tak bhi nahi aata hai, toh aap T-1196 reference dekar dobara call ya chat kar sakti hain.",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay Riya ji, aapne details toh bata di hain achhe se, par thoda jaldi ho sake toh karwayiye na please.",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main request note mein daal deti hoon ma'am ki customer ne jaldi refund ke liye bola hai, but final timeline bank ki vajah se 5-7 din hi rehti hai.",
+      "start": 162.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main wait kar leti hoon phir is hafte ke ant tak.",
+      "start": 168.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, aapko thoda dhairya rakhna padega, main aasha karti hoon ki yeh jald se jald aapke account mein aa jaye.",
+      "start": 174.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, ummeed toh wahi hai. Chaliye koi baat nahi.",
+      "start": 180.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hoon iske alawa, Neha ji?",
+      "start": 186.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi janna tha ki kahan tak pahuncha mera refund. Dhanyawad aapka.",
+      "start": 192.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi bahut dhanyawad ShopKart mein call karne ke liye. Aapka din shubh ho!",
+      "start": 198.0
+    }
+  ]
+}

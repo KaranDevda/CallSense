@@ -1,0 +1,161 @@
+{
+  "call_id": "call_149",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, mera naam Sameer hai, ShopKart customer support se. Main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste. Main Lakshmi Menon bol rahi hoon. Mujhe ek bohot badi shikayat karni hai aapke ek agent ke khilaf.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Lakshmi ji, aapko kis baat ki pareshani hui hai? Kripya mujhe batayein taaki main madad kar saku.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal maine call kiya tha ek study table lamp ke liye jiska order id 77143 hai aur daam 299 rupaye hai. Uss agent ne mujhse baat karne ke dauran bohot rude tarike se baat ki aur beech mein hi phone kaat diya!",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakta hoon ki aapko asuvidha hui hai, aur main iske liye khed prakat karta hoon ji.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aise rude log agar company mein rahenge toh koi aap se kuch nahi kharidega. Maine bas apna refund status poocha tha aur usne mujhe daant diya.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki yeh baat bilkul galat hai, hum is tarah ki vyavahar ko bardasht nahi karte hain. Main turant aapki complaint darj kar leta hoon.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please iske khilaf action lijiye. Mujhe ticket number bhi chahiye.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main ek minute mein aapki pehchan verify karne ke liye aur aage ki process ke liye ek OTP bhej raha hoon, aap apna OTP bataiye please.",
+      "start": 73.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya? OTP kyun chahiye abhi? Mera issue agent ke rude behavior par hai, koi naya transaction thodi kar rahi hoon.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ma'am, bas security ke liye pooch raha tha, agar aap OTP share nahi karna chahti toh koi baat nahi, main bina OTP ke bhi aage badh sakta hoon.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aage se aisi cheezein mat manga kariye call par. Yeh safe nahi hai.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Lakshmi ji, main aapki baat samajh gaya aur aage se dhyan rakhunga. Main aapki yeh shikayat darj kar raha hoon.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Meri ticket number kya hai woh bataiye.",
+      "start": 122.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki is complaint ke liye naya ticket number T-99881 generate ho gaya hai ma'am.",
+      "start": 130.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-99881, theek hai maine note kar liya hai. Us agent ka naam kya tha jo kal tha?",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek second dijiye, main kal ki history check karta hoon ki 77143 par kisne baat ki thi.",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Jaldi kariye please.",
+      "start": 155.0
+    },
+    {
+      "speaker": "agent",
+      "text": "System thoda slow chal raha hai ma'am, bas ek chhota sa moment dijiye.",
+      "start": 162.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main line par hi hoon.",
+      "start": 170.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mil gaya ji, kal wahan Amit naam ke agent ki shift thi. Lagta hai unse hi aapki baat hui hogi.",
+      "start": 177.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, shayad wahi naam tha uska. Usne bohot badtameezi se baat ki thi.",
+      "start": 186.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main Amit ke supervisor ko yeh feedback forward kar raha hoon taaki uspar appropriate action liya ja sake.",
+      "start": 195.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe iska written update bhi email par chahiye ki kya action liya gaya.",
+      "start": 204.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, jaise hi is par investigation poori hogi, aapke registered email par update bhej diya jayega ma'am.",
+      "start": 213.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, mujhe bas yhi ensure karna tha ki aage se kisi aur ke sath aisa na ho.",
+      "start": 222.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka yeh feedback hamare liye bohot mahatvapurna hai. Hum aisi galti dobara nahi hone denge.",
+      "start": 231.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Sameer, shukriya aapka baat sunne ke liye.",
+      "start": 240.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakta hoon aaj?",
+      "start": 247.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur koi kaam nahi hai. Dhanyawad.",
+      "start": 255.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, aapka din shubh rahe!",
+      "start": 262.0
+    }
+  ]
+}

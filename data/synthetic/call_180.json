@@ -1,0 +1,171 @@
+{
+  "call_id": "call_180",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, main Riya hoon, main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Haan ji, aawaz aa rahi hai? Bahut shor hai yaar raste par. Mera order kahan hai?",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapki aawaz aa rahi hai mujhe. Thoda background noise hai par koi baat nahi. Kya aap apna registered phone number ya order ID bata sakte hain?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID? Ek minute, phone mein dekhta hoon... haan, order number hai 2 1 6 0 8. Jaldi batao running shoes kab aayenge?",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, order ID 21608 verify ho gaya hai. Aapke running shoes ka order hai 2499 rupaye ka, right?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan 2499 rupaye ka hi hai. Par delivery bahut late ho gayi hai bhai, mujhe kal hi chahiye tha.",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar rahi hoon system mein order status. Ek second dijiye sir.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi dekho na yaar, road pe khada hu main bus ke peeche, bahut aawaz hai idhar.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main dekh pa rahi hoon ki courier partner ki taraf se thoda delay hua hai weather issues ki wajah se.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Weather issues? Yahan toh dhoop nikli hai bhai! Aisa thodi hota hai, mera delivery kab hoga?",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir yeh regional hub pe transit delay dikha raha hai. Main samajh sakti hoon aapka anxiety.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap samajh rahi ho par shoes nahi mil rahe na! Aur suno, mera ek aur sawaal hai, mujhe refund status bhi check karwana hai.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Refund status? Sir, is order ke liye koi refund request pehle se initiate nahi hui hai. Aap kis refund ki baat kar rahe hain?",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre woh pichla wala order jo cancel kiya tha maine, uska refund status kya hai? Mera paisa abhi tak nahi aaya!",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Achha pichla order! Uske liye aapke paas already ek open ticket hai T-1179, yaad hai aapko?",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1179? Haan haan, wahi ticket number hai. Uska paisa kab tak aayega woh batao mujhe.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check karti hoon T-1179 ka status... sir, yeh ticket abhi finance department mein pending hai.",
+      "start": 169.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pending hai? Kitne din se pending hai yaar! Mujhe mera paisa wapas chahiye jaldi.",
+      "start": 180.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajhti hoon, ShopKart ka standard refund policy 5 se 7 working days ka hota hai process hone mein.",
+      "start": 190.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 working days toh kab ke nikal gaye! Phir bhi nahi aaya paisa.",
+      "start": 201.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, main isko priority mark kar deti hoon aapke liye.",
+      "start": 211.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan priority mark karo aur running shoes bhi jaldi bhejo, dono kaam ek saath karo.",
+      "start": 221.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, running shoes wala order jo 21608 hai, woh aapko parso tak mil jayega pakka.",
+      "start": 231.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Parso tak? Pakka na? Phir se delay nahi hona chahiye warna main bahut gussa ho jaunga.",
+      "start": 242.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main khud is shipment ko track karungi sir. Aur refund ke liye bhi main update karwa deti hoon.",
+      "start": 252.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe call back karke bata dena ki kya status hai.",
+      "start": 262.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, main aapko parso subah 10 baje callback karungi aur dono cheezon ka update dungi.",
+      "start": 272.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Parso subah 10 baje? Theek hai, yaad se call karna, main raste pe hoon abhi.",
+      "start": 283.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, zaroor. Tab tak ke liye aap thoda dhyaan rakhiye apna.",
+      "start": 293.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan theek hai, rakhta hoon phone abhi.",
+      "start": 301.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki kuch aur sahayata kar sakti hoon?",
+      "start": 309.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi tha, thank you, bye.",
+      "start": 317.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho!",
+      "start": 325.0
+    }
+  ]
+}

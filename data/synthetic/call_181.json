@@ -1,0 +1,101 @@
+{
+  "call_id": "call_181",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. Oh, where do I even begin? Your wonderful app sent me a phone cover that is completely broken. Truly stellar service for my first time ordering online.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry to hear that your phone cover arrived damaged, Aarav ji. Let me check this right away for you. Can you please share your order ID?",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "The order ID is 4 4 1 5 1. And it cost me 899 rupaye. For a cracked plastic piece, what an absolute bargain.",
+      "start": 28.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing that. Let me look up order number 44151 in our system. Ek minute dijiye please.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take all the time you need. I'm just sitting here staring at my shattered little plastic accessory.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the order details here for the phone cover worth 899 rupaye. I completely understand your frustration regarding the damage.",
+      "start": 57.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, do you? Because your app was so confusing to navigate in the first place, and now this. It's like a comedy of errors.",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki baat bilkul theek hai, navigation mein thodi problem aa sakti hai new users ko, main samajh sakti hoon. Let me create a replacement or refund request for you.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Well, a refund would be lovely, assuming your system doesn't crash while processing it.",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa nahi hoga sir, our app is quite secure. To process this, I need to raise a formal complaint ticket first. Your ticket number is T-9481.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-9481. Duly noted. I shall cherish this ticket number forever.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir. Now, since our policy states that refunds take 5 to 7 working days to reflect back in your original payment source, it will reach you within that timeframe.",
+      "start": 117.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven working days. Of course it does. Why make things fast when you can make them take a week?",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I apologize for the standard processing time, but rest assured, the refund of 899 rupaye has been successfully initiated against ticket T-9481.",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, wonderful. Thrilled to have spent my money on a broken piece of plastic.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "We truly regret the bad experience on your very first online order with us, Aarav ji. Is there anything else I can assist you with today?",
+      "start": 156.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Goodbye.",
+      "start": 165.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a good day, sir.",
+      "start": 172.0
+    }
+  ]
+}

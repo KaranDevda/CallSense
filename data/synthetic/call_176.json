@@ -1,0 +1,156 @@
+{
+  "call_id": "call_176",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart me aapka swagat hai. Mera naam Riya hai, mai aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, mujhe ek order cancel karna hai. Maine kl hi running shoes book kiye the.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, cancellation me mai aapki help kar deti hu. Kya aap mujhe apna registered phone number ya order id bata sakte hain?",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id hai 1 9 4 9 1, aur mera phone number same hai jo is call pr hai.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, details verify karne ke liye ek minute dijiye...",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Vikram Singh sir, aapka order id 19491, running shoes ke liye hai, jiska amount 499 rupaye hai. Correct?",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan bilkul exact wahi order hai. Mujhe ye nahi chahiye abhi.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thik hai sir, mai dekh rahi hu ki order abhi packed status me nahi gaya hai, toh ye easily cancel ho jayega.",
+      "start": 45.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, jaldi se cancel kar do. Pura dimag kharab ho rakha hai inka delivery time dekh ke.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mai samajh sakti hu sir, aapka frustration. Kyi baar logistics issue ki wajah se delay ho jata hai.",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bhai mujhe reason se koi matlab nahi hai, bs mera order cancel karke confirmation do.",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, process kar rahi hu. Payment aapne online kiya tha ya cash on delivery?",
+      "start": 73.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Online payment kiya tha UPI se. Refund mere bank me aana chahiye.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Okay sir, online payment hai toh refund aapke original payment source me hi process hoga.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna time lagega refund aane me? Pura 1 hafte mat lagana.",
+      "start": 94.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir hamari policy ke mutabiq refund 5-7 working days me credit hota hai aapke account me.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, 5 to 7 days chlega. Bs jald se jald cancel kardo isko.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapke samne hi request submit ho rahi hai sir. Ek ticket bhi generate kar deti hu future reference ke liye.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket number zaroor bhej dena SMS pr.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapka ticket number T-84920 hai. Note karna chahenge ya SMS chala jayega?",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "SMS aa jayega toh thik hai, waise sun liya maine T-84920.",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut badiya sir. Order cancellation ki request successfully place ho chuki hai.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek baar mail pe bhi confirmation mangwa dena.",
+      "start": 148.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji registered email address pr cancellation email within 10 minutes mil jayegi sir.",
+      "start": 155.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, itna kaam ho gaya toh shukriya.",
+      "start": 162.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai sir. ShopKart par call karne ke liye dhanyawad.",
+      "start": 169.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan theek hai, bye.",
+      "start": 175.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya mai aapki koi aur sahayata kar sakti hu iske alawa?",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas aur kuch nahi chahiye.",
+      "start": 187.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, aapka din shubh ho.",
+      "start": 193.0
+    }
+  ]
+}

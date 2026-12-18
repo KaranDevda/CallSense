@@ -1,0 +1,91 @@
+{
+  "call_id": "call_171",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, main Imran Sheikh bol raha hoon. Mujhe ek complaint raise karni hai aapke ek customer care executive ke khilaf jo kal mujhse bohot hi rude tareeqe se baat kiya.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Imran ji, main aapki baat samajh sakti hoon aur aapse aisi kashth ke liye kshama chahti hoon. Kya aap mujhe apna order ID bata sakte hain please?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 21725, aur maine bluetooth speaker order kiya tha jo 1599 rupaye ka tha.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Imran ji, detail match ho gayi hai. Bluetooth speaker ke regarding hi pichli call thi aapki?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan pichli call usi ke delivery delay ko lekar thi, par us agent ne bina meri baat sune phone cut kar diya aur bohot arrogant tone use kiya.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main bilkul samajh sakti hoon ji, ye hamare standard of conduct ke khilaf hai. Main iski ek formal complaint darj kar deti hoon.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe ek ticket number bhi de dijiye taki main baad mein follow up kar sakoon.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka complaint ticket number hai T-8921. Main isko priority par mark kar rahi hoon.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shukriya Riya. Lekin main chahta hoon ki aapke supervisor is matter ko personally dekhein. Kya main kisi senior se baat kar sakta hoon?",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajhti hoon. Abhi turant live call transfer nahi ho payegi kyuki wo meeting mein hain, par kya main unka call aapko parso subah 10 baje arrange karwa doon?",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan parso subah 10 baje theek rahega. Wo mujhe call back kar lein.",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul note kar liya hai, parso subah 10 baje aapko supervisor ka call aa jayega.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, thank you.",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hoon is vishay mein?",
+      "start": 158.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi main complaint darj karwana chahta tha.",
+      "start": 169.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Imran ji, ShopKart mein call karne ke liye dhanyavad, aapka din shubh ho.",
+      "start": 178.0
+    }
+  ]
+}

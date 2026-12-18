@@ -1,0 +1,91 @@
+{
+  "call_id": "call_132",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji, namaste. Beta mera na ek order tha wireless earbuds ka, usko cancel kiye huye bahut din ho gaye hain par abhi tak paisa nahi aaya account mein.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main check kar leti hoon. Kya aap apna registered mobile number ya order ID bata sakti hain?",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 6 5 2 1 7.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Fatima ji. Ek minute dijiye main system mein order number 65217 check kar rahi hoon.",
+      "start": 23.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, dekh lijiye please. Mera 649 rupaye kata tha, bohot tension ho rahi hai ki kahan gaya paisa.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, mil gaya order. Wireless earbuds ka return successfully process ho chuka hai aur 649 rupaye ka refund pending dikha raha hai.",
+      "start": 37.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir itna time kyu lag raha hai? Main kabse wait kar rahi hoon.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapki pareshani, Fatima ji. Aapka ticket number T-8921 hai. Main abhi turant isko expedite kar deti hoon.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please jaldi kara dijiye, mujhe woh paisa wapas chahiye apne bank account mein.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam, main aapko yeh firmly promise karti hoon ki aapka refund sirf 1 din mein aapke account mein aa jayega.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sach mein sirf ek din mein? Pakka aa jayega na?",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, bilkul pakka. Maine high priority note daal diya hai, aaj raat 8 baje tak aapko update bhi mil jayega callback ke through.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, agar aaj raat 8 baje tak nahi aaya toh fir main dubara call karungi.",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul aap kar sakti hain. Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi janna tha, shukriya.",
+      "start": 97.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyavad, aapka din shubh ho.",
+      "start": 102.0
+    }
+  ]
+}

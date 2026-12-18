@@ -1,0 +1,37 @@
+{
+  "call_id": "call_187",
+  "intent": "delivery_delay",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "25948",
+    "amount": 1599,
+    "product": "bluetooth speaker",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R5",
+      "evidence_quote": "Madam, ab courier wala jab aayega tabhi milega na, itna load kyun le rahi hain aap?",
+      "turn_index": 6
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "25948",
+        "topic": "delivery_delay"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R5"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

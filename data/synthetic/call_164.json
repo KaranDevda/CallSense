@@ -1,0 +1,116 @@
+{
+  "call_id": "call_164",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Amit. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh finally someone picked up. I want to cancel an order before it magically ships itself.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can definitely help you with that cancellation sir. Could you please share your registered phone number or order ID?",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID is 63208. It is a bedsheet set costing 3,999 rupaye.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for providing the order ID Arjun ji. Let me check the status of your bedsheet set order.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please check fast, I am actually in the middle of a work meeting.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I see that your order 63208 has already been packed and handed over to our delivery partner, sir.",
+      "start": 39.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Packed? Wow, supersonic speed only when the customer wants to cancel. Can you stop it or not?",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Since it is already dispatched from the warehouse, I cannot cancel it directly from my system right now.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Brilliant. Absolutely brilliant service. So what do I do now, wait for it to arrive and then start another epic saga of returns?",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I apologize for the inconvenience sir. You can simply refuse delivery when the delivery executive brings it to your address.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And then when will I get my money back? After three business working centuries?",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No sir, once the item reaches back to our warehouse, the refund will be processed as per our policy which takes 5-7 working days.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wonderful. 5 to 7 working days. Just what my bank account always dreamed of.",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have noted down your refusal request in our system under complaint ticket number T-89421 so that pickup is marked automatically.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Make sure nobody calls me ten times asking why I refused it.",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand your time is valuable sir. I will add a note that you are busy with work.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you. Please ensure the refund hits my account without me having to chase your support team again.",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I will personally monitor this ticket and arrange a callback tomorrow at 6 pm to confirm the return initiation if required.",
+      "start": 124.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine, tomorrow at 6 pm works. Just don't call me during my client pitch.",
+      "start": 131.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Noted sir. Is there anything else I can assist you with today?",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No that's all. Bye.",
+      "start": 144.0
+    }
+  ]
+}

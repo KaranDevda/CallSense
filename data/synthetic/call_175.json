@@ -1,0 +1,81 @@
+{
+  "call_id": "call_175",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart customer support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am trying to order running shoes from the app, but my payment failed and money was debited.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry, I can check this for you. May I please have your order ID or registered phone number to verify your account?",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "My order ID is 6 5 7 4 7.",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Lakshmi ji. Let me check the details for order ID 65747 regarding your running shoes worth 299 rupaye.",
+      "start": 26.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, exactly. The amount was 299 rupaye.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see here that the transaction failed at the gateway level, which is why the order was not created successfully.",
+      "start": 40.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh okay, so what will happen to my money?",
+      "start": 47.0
+    },
+    {
+      "speaker": "agent",
+      "text": "If the amount has been debited, it will be automatically refunded back to your source account by your bank within 5-7 working days.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Is there any ticket number I should note down just in case?",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, of course. Your complaint reference number is T-8821.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8821. Got it. Thank you so much for your help.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are most welcome. Is there anything else I can help you with today?",
+      "start": 81.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Have a good day.",
+      "start": 87.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a wonderful day ahead!",
+      "start": 93.0
+    }
+  ]
+}

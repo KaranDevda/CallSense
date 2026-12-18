@@ -1,0 +1,116 @@
+{
+  "call_id": "call_178",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart support. My name is Sameer. How can I help you today sir?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Sameer ji. Bhai mere shop ke liye mai ne order kia tha steel water bottle, 1599 rupaye ka aur paisa account se kat gaya par order nahi hua.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Okay sir, can you please tell me your registered phone number or order ID so I can check?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 12206. Bhai jaldi dekho na mera dhandha chal raha hai shop pe customer wait kar rahe hain stock ke liye.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check this 1 2 2 0 6 in the system. Please hold for a moment.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan jaldi kariye please, ye 1599 rupaye mera fas gaya hai beech me.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the transaction failed from bank side, but amount is debited.",
+      "start": 49.0
+    },
+    {
+      "speaker": "customer",
+      "text": "To abhi kya hoga? Mera paisa wapas kab tak aayega? Mujhe order fir se place karna padega kya?",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, payment failed hua to isme hamari koi galti nahi hai, bank ka server kharab hoga toh hum kya karein, thoda dimag lagaya karo.",
+      "start": 66.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap kya bol rahe hain? Aise kaise baat kar rahe hain aap mere se? Mera paisa gaya hai aur aap bol rahe hain dimag lagao?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Look sir, I am just saying it is bank issue, just wait automatically it will come back.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Automatic kab aayega? Mujhe koi proof chahiye ya complaint number do mujhe iska.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Complaint number ki koi zaroorat nahi hai, bas 5 se 7 working days wait karo paisa aa jayega.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aise kaise complaint number nahi doge? Mera itna bada amount fasa hai, mujhe written me ya ticket number do.",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap baar baar pareshan mat kijiye, humne bol diya na ki refund ho jayega toh ho jayega.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "This is very bad service. Main abhi supervisor se baat karna chahta hu, connect karo.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Supervisor abhi available nahi hai sir, aap khud se baad me try kar lena.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka naam kya hai? Sameer hai na? I am going to complaint against you.",
+      "start": 142.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jo karna hai kar lijiye sir, mera kaam bataana tha maine bata diya.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Very unprofessional behavior. Is this how you treat small business owners?",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Anything else I can help you with today?",
+      "start": 166.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, kuch nahi chahiye aapse, bye.",
+      "start": 173.0
+    }
+  ]
+}

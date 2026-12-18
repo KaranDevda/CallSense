@@ -1,0 +1,141 @@
+{
+  "call_id": "call_186",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Main Riya baat kar rahi hu. Aaj mai aapki kya madad kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, ji namaste. Maine pehli baar online shopping kiya hai is app se, aur mujhe samajh nahi aa raha ki mera refund kab aayega.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul pareshan mat hoiye, Lakshmi ji. Main aapki poori sahayata karungi. Kya aap mujhe apna order ID bata sakti hain?",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 44662. Aur maine wireless earbuds order kiye the jo maine return kar diye the.",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Lakshmi ji. Main system me check kar rahi hu order number 44662. Ek chhota sa minute dijiye mujhe.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aaram se kijiye. Main naye app se thoda confuse ho gayi hu, isliye call karna pada.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi, ye hota hai shuru me. Maine details dekh li hain. Aapne wireless earbuds ke liye return request dali thi.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, product kharab nikla tha to maine wapas kar diya. Delivery boy le gaya tha do din pehle.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sahi hai. Item hamare warehouse me successfully receive ho gaya hai aaj subah hi.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha! To fir mera paisa jo 299 rupaye tha, wo kab tak wapas milega mere account me?",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ke policy ke mutabik, refund item pickup hone ke baad 5 se 7 working days me process hota hai.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha 5 se 7 din. Ye bank account me aayega ya app ke wallet me?",
+      "start": 83.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapne jis payment method se payment kiya tha, matlab UPI ke through, usi original source par refund credit hoga.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe UPI me hi chahiye tha. Kya mujhe iska koi tracking number ya ticket number milega?",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, main aapke is refund status ke liye ek service request ticket generate kar deti hu. Aapka ticket number hai T-8942.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8942, theek hai. Maine note kar liya hai. Kya mujhe kuch aur bhi karna padega?",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi Lakshmi ji, aapko aur kuch nahi karna hai. Bas 5 se 7 working days wait kijiye.",
+      "start": 122.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe samajh aa gaya. Pehli baar kiya tha to darr lag raha tha ki paise doob na jaye.",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi, ShopKart pe aapke paise poori tarah safe hain. Aapka trust hamare liye bahut zaroori hai.",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bohot achha laga aap se baat karke. Aapne bade aaram se sab samjha diya.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ye to mera kaam hai, ji. Mujhe bhi khushi hui aapki help karke.",
+      "start": 152.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, bas yahi puchna tha ki kab tak aayega refund.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji. Agar 7 working days ke baad bhi amount reflect na ho, toh aap dobara call kar sakti hain ya isi ticket number se chat kar sakti hain.",
+      "start": 165.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main dhyan rakhungi is baat ka.",
+      "start": 173.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Great. Kya main aapki kisi aur cheez me madad kar sakti hu?",
+      "start": 179.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur koi sawaal nahi hai mera. Mera kaam ho gaya.",
+      "start": 186.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Lakshmi ji, ShopKart me call karne ke liye dhanyawad. Aapka din shubh ho!",
+      "start": 193.0
+    }
+  ]
+}

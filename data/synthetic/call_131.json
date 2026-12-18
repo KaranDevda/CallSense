@@ -1,0 +1,101 @@
+{
+  "call_id": "call_131",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar! ShopKart customer support mein aapka swagat hai. Mera naam Riya hai. Main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste beta. Haan ji, main Manoj Tiwari bol raha hoon. Maine ek mixer grinder order kiya tha, order id 54448 hai, please usko cancel karna hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, main aapka order check kar leti hoon. Ek minute dijiye please.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, jaldi kariye thoda. Asal mein mujhe dusra model pasand aa gaya hai, isliye yeh wala nahi chahiye.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine order ID 54448 open kar liya hai. Yeh ek mixer grinder hai jiski value 3,999 rupaye hai, aur yeh abhi dispatch nahi hua hai.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wohi toh, dispatch nahi hua tabhi toh phone kiya maine. Kripya isko cancel kar dijiye.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Manoj ji, aapka order successfully cancel ho gaya hai system mein.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre wah, accha hua. Aur jo mera paisa kata tha online payment se, uska kya hoga beta?",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Payment aapki online hui thi toh refund aapke original payment method mein hi aayega.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitne din lagenge paisa wapas aane mein? Koi idea hai?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, hamari policy ke mutabik refund aane mein 5 se 7 working days lagte hain.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, 5 se 7 din. Theek hai. Koi message ya confirmation aayega kya mobile par?",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, cancellation aur refund details ka SMS aapke registered mobile number par thodi der mein aa jayega.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut bahut dhanyawad beta. Main pareshan ho gaya tha ki cancel kaise hoga.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi Manoj ji, yeh hamari duty hai. Aapko ek ticket number de deti hoon reference ke liye, T-8821.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8821, theek hai, main note kar leta hoon.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aur kuch sahayata kar sakti hoon aapki?",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur koi kaam nahi hai. Mera kaam ho gaya, shukriya.",
+      "start": 132.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad. Aapka din shubh ho!",
+      "start": 139.0
+    }
+  ]
+}

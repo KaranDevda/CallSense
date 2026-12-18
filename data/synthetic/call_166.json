@@ -1,0 +1,181 @@
+{
+  "call_id": "call_166",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, namaste Riya ji. Main Pooja Patil bol rahi hoon. Mera ek order tha running shoes ka, order number 80333 hai. Uska refund aana tha 3999 rupaye, par abhi tak aaya nahi hai aur main bahut pareshan hoon kyunki yeh mera business ka paisa hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Pooja ji, main samajh sakti hoon aapka anxiety. Ek minute dijiye, main check karti hoon... aapka order 80333 hai, running shoes ke liye 3,999 rupaye ka refund process mein hai.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, wahi toh main pooch rahi hoon ki kab tak aayega woh paisa? Bank account mein reflect nahi hua hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main dekh rahi hoon system mein ki aapka refund 3999 rupaye ka initiate ho gaya tha do din pehle.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin bank mein kuch nahi aaya, message bhi nahi aaya hai.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Acha aap mujhe apna registered phone number bata sakti hain kya?",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera registered number hai 9823456789.",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Pooja ji, number update ho gaya hai system mein. Main ek baar dobara check kar leti hoon.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi check kijiye please, mera shop ka working capital phasa hua hai usme.",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir-- matlab Pooja ji, main samajh sakti hoon. Business ke paise ka matter hai toh tension hoti hai.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi toh. Aap please bataiye ki exact kab tak credit hoga?",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ka policy ke hisaab se refund mein 5-7 working days lagte hain.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pichli baar bhi maine jab order cancel kiya tha tab bhi der hua tha. Is baar kuch jaldi ho sakta hai kya?",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka request priority par mark kar deti hoon backend team ke liye.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai priority par mark kar dijiye, par mujhe ek ticket number bhi chahiye.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapko ek complaint ticket number de deti hoon. Aapka ticket number hai T-8921.",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8921, note kar liya hai maine. Yeh bataiye ki kya mujhe bank se bhi baat karni padegi?",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi bank se baat karne ki zaroorat nahi padegi, kyunki humare end se payment gateway ko instruction ja chuki hai.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir itna din kyun lag raha hai? Aaj kal toh instant transfer hota hai sab jagah.",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, bank holidays aur weekend ki wajah se kabhi kabhi clearing mein thoda time lag jata hai.",
+      "start": 158.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, weekend ki baat hai toh theek hai. Par aap confirm karke bataiye na ki kab tak aayega.",
+      "start": 166.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main abhi apne senior se discuss karke aapko update karwati hoon.",
+      "start": 174.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please, mujhe call back kar lena. Main wait kar rahi hoon.",
+      "start": 182.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapko aaj raat 8 baje callback karungi.",
+      "start": 190.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, aaj raat 8 baje aap call karna mujhe.",
+      "start": 198.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Zaroor Pooja ji, main khud call karungi aapko.",
+      "start": 206.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur haan, mere paas ek aur order ka bhi issue tha, par pehle yeh wala solve ho jaye toh better hai.",
+      "start": 214.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji samajh gayi. Us doosre order ke liye bhi aap baad mein call kar sakti hain.",
+      "start": 222.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main uske liye baad mein dekh lungi.",
+      "start": 230.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hoon aaj?",
+      "start": 238.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi main issue tha, 3999 rupaye ka refund jaldi mil jaye bas.",
+      "start": 246.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Pooja ji, aapka ticket T-8921 note ho gaya hai aur aaj raat 8 baje aapko callback mil jayega.",
+      "start": 254.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you so much Riya ji, time par call kar dena please.",
+      "start": 262.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Welcome ji. ShopKart mein call karne ke liye dhanyawad, aapka din shubh rahe.",
+      "start": 270.0
+    }
+  ]
+}

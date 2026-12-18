@@ -1,0 +1,101 @@
+{
+  "call_id": "call_142",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre madam, horn baj raha hai yahan pe, sunai de raha hai kya? Main Sanjay Verma bol raha hoon. Ek study table lamp mangaya tha aur mujhe usko cancel karna hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sanjay ji, main aapki baat samajh rahi hoon. Thoda shor ho raha hai background mein, par aapka order cancel karne mein hum aapki poori madad karenge. Aap apna order ID bata sakte hain please?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 67731. Haan ji, 67731 hai aur iska amount hai 2,499 rupaye. Abhi ke abhi cancel karo yaar.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Sanjay ji order ID batane ke liye. Main check kar rahi hoon system mein... Ji, order number 67731, study table lamp, 2,499 rupaye ka, jo ki aapne kal hi place kiya tha.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah! Itni jaldi check kar liya? Sarcasm nahi samajhte toh kya hi bolun. Haan, wahi wala lamp jo kal order kiya tha, usko cancel karna hai mujhe.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki bhavna samajh rahi hoon. Aapka order abhi packing stage mein nahi gaya hai, toh hum isko easily cancel kar sakte hain. Main cancellation request daal deti hoon.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "To daal do na fir! Kiska intezaar kar rahe ho? Road pe hoon main, truck nikal rahe hain bagal se, jaldi karo thoda.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapke paas samay kam hai aur shor bhi zyada hai. Bas ek chota sa step hai, mujhe reason update karna hoga ki aap kyu cancel karna chahte hain?",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Reason? Reason yeh hai ki mujhe market mein sasta mil gaya aur mujhe abhi ke abhi cancel karna hai. Kitna reason poochoge bhai?",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Sanjay ji, maine reason mein mention kar diya hai ki customer ko dusri jagah better option mil gaya hai. Abhi main cancellation confirm kar rahi hoon.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo achhi baat hai. Aur haan, yeh batao ki mera paisa refund kab tak aayega? Kal shaam ko call kar lena agar kuch bacha ho toh.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Paisa aapke original payment source mein 5-7 working days ke andar credit ho jayega sir. Aur callback ke liye aapne kaha toh main kal shaam 6 baje aapko update ke liye call karwa dungi.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, kal shaam 6 baje call kar lena aur confirm kar dena ki paisa process ho gaya hai. Abhi raste mein hoon main.",
+      "start": 116.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Sanjay ji, maine ticket number T-89421 generate kar diya hai aapki is request ke liye. Aapka order successfully cancel ho gaya hai.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo badhiya hai, ticket mil gaya toh aur kya chahiye. Shukriya aapka.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi dhanyawad ShopKart mein call karne ke liye. Kya main aapki kuch aur sahayta kar sakti hoon aaj?",
+      "start": 140.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi nahi, aur kuch nahi chahiye. Bye.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, aap apna dhyan rakhiye raste mein. Have a good day, bye!",
+      "start": 154.0
+    }
+  ]
+}

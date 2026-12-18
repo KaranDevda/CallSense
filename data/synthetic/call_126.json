@@ -1,0 +1,101 @@
+{
+  "call_id": "call_126",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Riya. Aapki kya sahayata kar sakti hoon aaj?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya. Mera order 39322 abhi tak deliver nahi hua hai. Expected date kal thi.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam, main check kar leti hoon. Ek minute dijiye mujhe.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please check kijiye. Ye steel water bottle thi, 2499 rupaye ka amount tha, aur urgent chahiye thi.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam, order ID 39322, steel water bottle, 2,499 rupaye. System me show ho raha hai ki ye local hub tak pahunch gaya hai.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Local hub par do din se pada hai. Move nahi ho raha hai aage. Kyun delay ho raha hai?",
+      "start": 47.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mam, lagta hai kuch delivery issue hoga courier partner ki taraf se. Main dekh rahi hoon.",
+      "start": 57.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe reason chahiye ki delay kyun hai. Main software engineer hoon, mujhe precise status chahiye, aise vague answers mat dijiye.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry mam. Actually heavy rain ki wajah se logistics thoda slow ho gaya hai aapke area me.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Rain to last week tha, abhi to clear weather hai. Ye excuse valid nahi hai.",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajh sakti hoon aapka frustration. Main ek priority ticket raise kar deti hoon iske liye.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket raise kijiye aur mujhe ticket number bataiye.",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mam, aapka ticket number hai T-88421.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai T-88421. Kab tak deliver hoga ye product?",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mam, ye kal subah tak aapke address par pahunch jana chahiye. Humne delivery partner ko high priority mark kar diya hai.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Agar kal nahi aaya toh kya hoga?",
+      "start": 142.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar kal tak nahi milta hai, toh aap ishi ticket number par call karke direct refund ya replacement request kar sakti hain.",
+      "start": 152.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, main kal tak wait kar leti hoon. Thank you.",
+      "start": 161.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a nice day.",
+      "start": 170.0
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "call_id": "call_143",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am Deepak Yadav. I need an update on my order 12370, which is a bluetooth speaker. It was supposed to be delivered yesterday but it has not arrived yet.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hi Deepak ji, I can definitely check that for you. Let me pull up your order details.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please check quickly, I have a client meeting in ten minutes so I am in a bit of a rush.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand completely sir. I am checking the status of order 12370 for 649 rupaye. It seems there is a slight transit delay from our courier partner's end.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Transit delay again? This is really frustrating. Can you tell me when it will actually reach my address?",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The system shows it reached the local hub this morning. It should be delivered by tomorrow evening.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, but can you make sure it comes before 2 PM tomorrow because I will be stepping out after that?",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I will put a special delivery note for the courier executive, but I cannot guarantee the exact hour.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fair enough. Will I get a call from the delivery boy before he arrives?",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes sir, the delivery partner always calls before making the delivery.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright. Please ensure it happens. Thanks for checking.",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today?",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Thank you, bye.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a great day ahead!",
+      "start": 104.0
+    }
+  ]
+}

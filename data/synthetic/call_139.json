@@ -1,0 +1,131 @@
+{
+  "call_id": "call_139",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta... mera naam Aditya Rao hai. Main ye call kar raha hoon kyunki mera ek order time par deliver nahi hua hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Aditya ji, main samajh sakti hoon ki delay hone par aapko pareshani hui hogi. Kripya aap mujhe apna order ID ya registered mobile number bata sakte hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 54299. Maine ek pair running shoes order kiye thay, 2499 rupaye ke.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Aditya ji, details provide karne ke liye. Ek minute dijiyega, main system mein check kar rahi hoon order number 54299.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aaram se check kariye. Lekin ye bataiye ki delivery date kal ki thi, aur abhi tak status out for delivery bhi nahi dikha raha.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine details open kar li hain sir. Aapke running shoes ka order dispatch ho chuka hai, aur courier partner ke paas hai.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dispatch ho chuka hai matlab? Mujhe toh kal subah tak har haal mein chahiye tha. Mere morning walk ke liye zaroori tha wo.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki frustration samajh rahi hoon sir. Thoda sa transit delay ho gaya hai local hub par kuch operational issue ki wajah se.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Operational issue hamari problem thodi na hai! Aap log promise karte hain timely delivery ka, aur phir jab zaroorat hoti hai tab time par nahi pahunchta.",
+      "start": 87.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka gussa bilkul jayaz hai sir. Hum is inconvenience ke liye maafi chahte hain. Main abhi ek priority tag mark kar deti hoon aapke order par.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Priority tag lagane se kya aaj hi mil jayega? Agar aaj nahi aaya toh mujhe order cancel karna padega.",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, aaj evening delivery ka toh guarantee nahi de sakti kyunki delivery agent already route par nikal chuke hain, par kal pehle pehar mein aapko mil jayega.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal pehle pehar matlab kitne baje tak? Main poora din ghar par nahi baith sakta, mujhe kuch zaroori kaam bhi hote hain.",
+      "start": 131.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajhti hoon sir. Delivery agent ka direct contact number main aapko SMS par bhej deti hoon, aap unse baat karke apna convenient time fix kar sakte hain.",
+      "start": 143.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, wo number bhej dijiye. Aur ek aur baat, kya main is delay ke liye koi compensation expect kar sakta hoon?",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, main iske liye aapko ek complaint ticket generate karke de rahi hoon. Ticket number hai T-89421. Iske through aapko update milta rahega.",
+      "start": 166.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-89421... theek hai, maine note kar liya hai. Compensation ke baare mein kya kaha aapne?",
+      "start": 177.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Compensation ke roop mein main aapke account mein 100 ShopKart coins add kar sakti hoon as a goodwill gesture, jo aap next purchase mein use kar sakte hain.",
+      "start": 188.0
+    },
+    {
+      "speaker": "customer",
+      "text": "100 coins? Thike hai, chaliye wo bhi theek hai. Bas aap yeh ensure kijiye ki kal bina kisi fail ke ye shoes deliver ho jayein.",
+      "start": 200.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Aditya ji, maine note kar liya hai aur local hub manager ko bhi alert kar diya hai ki aapka order priority par deliver ho.",
+      "start": 210.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, aapne baat acche se suni iske liye shukriya. Main intezaar karta hoon kal subah tak.",
+      "start": 220.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi bahut dhanyawad sir itna patience rakhne ke liye. Kya main aapki kuch aur sahayta kar sakti hoon is vishay mein?",
+      "start": 230.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur kuch nahi chahiye. Bas mera samaan sahi salaamat pahunch jaye.",
+      "start": 239.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, zaroor pahunchega. ShopKart se jude rehne ke liye shukriya, aapka din shubh rahe!",
+      "start": 247.0
+    }
+  ]
+}

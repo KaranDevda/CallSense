@@ -1,0 +1,61 @@
+{
+  "call_id": "call_158",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai, main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. Wah kya timing hai. Mera order 33796 abhi tak ship nahi hua toh maine socha ki cancel hi kar doon.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main check kar leti hoon ek minute dijiye, aapka order 33796 cotton kurta ke liye hai na?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, wahi 2499 rupaye wala kurta jo pichle paanch din se warehouse mein sleep kar raha hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka yeh attitude na apne doston ke paas rakhiye, faltu mein apna dimag mat kharab kariye mera.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Excuse me? Aapne abhi kya bola? Yeh customer service hai ya raste ka koi jhagda?",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jo sunna wahi bola maine, cancel karna hai ya nahi woh bataiye jaldi se.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main abhi iski complaint daal rahi hoon, itni badtameezi! Mera order cancel karo turant.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai, order 33796 cancel kar diya hai. Refund aapke source account mein 5-7 working days mein aa jayega.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket number kya hai iska?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number T-9988 hai. Aur kuch chahiye ya chalein ab?",
+      "start": 85.0
+    }
+  ]
+}

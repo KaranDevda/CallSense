@@ -1,0 +1,36 @@
+{
+  "call_id": "call_179",
+  "intent": "payment_failure",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "93157",
+    "amount": 649,
+    "product": "bedsheet set",
+    "callback_time": "kal shaam 6 baje",
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Ji Ananya ji, aapka bedsheet set ka order id 93157 aur amount 649 rupaye ka jo payment failure hua hai, usko main check kar leta hoon system mein.",
+      "turn_index": 2
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "kal shaam 6 baje"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

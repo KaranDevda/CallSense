@@ -1,0 +1,111 @@
+{
+  "call_id": "call_187",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai, mera naam Sameer hai. Main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. Mera naam Isha Malhotra hai. Main bahut pareshan hoon. Maine ek bluetooth speaker mangaaya tha, order 2 5 9 4 8, lekin abhi tak nahi aaya.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Isha ji, order 25948 ke baare me dekh lete hain. Ek minute dijiye mujhe.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta delivery date kal hi thi. Aaj subah se wait kar rahi hoon. Koi update nahi hai.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka amount 1,599 rupaye tha na, system me dikh raha hai ki courier partner ke paas hai.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Courier partner ke paas kab tak rahega? Mujhe urgently chahiye tha grandson ke birthday ke liye.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Madam, ab courier wala jab aayega tabhi milega na, itna load kyun le rahi hain aap?",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Load kyun na loon? Maine paise diye hain, free me thodi mangaaya hai. Aap ye kya tareeka hai baat karne ka?",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arre maine galat kya bola, thoda sabar rakhiye na, faltu me gussa karne se thodi jaldi aa jayega.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Faltu me? Aap mujhe bata rahe hain ki main faltu me gussa kar rahi hoon? Senior citizen se aise baat karte hain?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka order delay ho gaya hai to usme main kya karoon, aap baar baar wahi sawaal pooch rahi hain.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main complaint register karna chahti hoon aapke is rude behavior ke khilaaf aur order ki bhi.",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai, complaint ticket number T-7890 hai, jab aana hoga aa jayega package.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ye aapka bahut hi ghatiya attitude hai. Main iski shikayat higher authority ko karungi.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jo karna hai kar lijiye, mera kaam batana tha maine bata diya.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka naam kya hai? Sameer bola tha na aapne? Main note kar rahi hoon.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan Sameer hi naam hai, jo likhna hai likh lijiye.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aisi badtameezi shopkart wale kaise bardasht karte hain mujhe nahi pata.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ab aur kuch kaam hai ya phone rakhun?",
+      "start": 140.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi rakhna hai mujhe aapse baat hi nahi karni.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai fir, bye.",
+      "start": 154.0
+    }
+  ]
+}

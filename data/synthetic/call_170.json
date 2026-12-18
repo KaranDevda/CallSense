@@ -1,0 +1,201 @@
+{
+  "call_id": "call_170",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Amit. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, yeah. My name is Aditya Rao and I am really pissed off right now.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am sorry to hear that you are upset, Aditya. Let me look into this for you. Could you please share your order ID or registered phone number?",
+      "start": 10.0
+    },
+    {
+      "speaker": "customer",
+      "text": "My order ID is 52866. I ordered a steel water bottle.",
+      "start": 15.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for providing that, Aditya. Let me pull up your details for order 52866.",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, please do. Because it has been forever since I returned that item.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the order here. It was for a steel water bottle worth 1,299 rupaye, and the return was picked up last week.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Exactly! And I still haven't received my refund. Where is my money?",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand your frustration, Aditya. Let me check the refund status in our system.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "It better be there because this is ridiculous. Your app said it would process in three days.",
+      "start": 49.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I apologize for the delay you are facing. Let me check the exact stage of the refund.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I need my money back immediately. I am a student, I can't just throw away 1,299 rupaye like that.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand where you are coming from. The refund was initiated from our warehouse two days ago.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Two days ago? But the pickup happened six days ago! Why did it take four days just to initiate it?",
+      "start": 73.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sometimes quality checks take a bit longer once the item reaches the facility, but it has been successfully processed now.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, so when will it actually hit my bank account? Give me a concrete date.",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "According to our standard policy, refunds take 5-7 working days to reflect in your original payment method.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven working days? That is way too long! Why didn't anyone mention this earlier?",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am sorry that this information wasn't clear to you. This is our standard banking timeline across all payment gateways.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Unbelievable. Can you expedite this somehow? Talk to your manager or something?",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can definitely raise a priority request with our finance team to speed up the transfer.",
+      "start": 117.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, please do that. I don't want to wait another week for money that is already mine.",
+      "start": 123.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am noting this down and raising a formal complaint ticket for you. Your ticket number is T-98421.",
+      "start": 130.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, T-98421. Got it. Will I get an SMS about this?",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, you will receive an SMS confirmation with the ticket number and details on your registered mobile number shortly.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine. And you are sure the money will come through the same UPI ID I used to pay?",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, Aditya, the refund will be credited directly to the original UPI account used for the transaction.",
+      "start": 155.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright. Is there any reference number I should note down right now for the refund transaction itself?",
+      "start": 162.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Since it is still processing at the gateway end, the reference UTR number hasn't been generated yet.",
+      "start": 169.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, when will that generate? Will it come in the SMS too?",
+      "start": 175.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Once the bank processes it, the UTR will be updated in the app and also sent via email.",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, I'll keep an eye out for it. This whole experience was pretty frustrating though.",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely acknowledge your experience, Aditya, and we will ensure this gets resolved as quickly as possible.",
+      "start": 194.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Appreciate you actually helping instead of just reading scripts.",
+      "start": 200.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your patience and cooperation, Aditya.",
+      "start": 206.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, thanks. That's all I needed to know for now.",
+      "start": 211.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today regarding your account or any other order?",
+      "start": 217.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, nothing else. Just get my refund sorted out.",
+      "start": 223.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Have a great day ahead, and thank you for shopping with ShopKart.",
+      "start": 229.0
+    }
+  ]
+}

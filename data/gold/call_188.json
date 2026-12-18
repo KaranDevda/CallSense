@@ -1,0 +1,33 @@
+{
+  "call_id": "call_188",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "69477",
+    "amount": 1599,
+    "product": "mixer grinder",
+    "callback_time": "परसों सुबह 10 बजे",
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R8",
+      "evidence_quote": "Theek hai sir, thank you for calling ShopKart.",
+      "turn_index": 12
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "परसों सुबह 10 बजे"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 13 far from target 49",
+    "callback_time phrase not found verbatim"
+  ]
+}

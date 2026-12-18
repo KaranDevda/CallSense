@@ -1,0 +1,106 @@
+{
+  "call_id": "call_127",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, namaste. Woh main Manoj Tiwari bol raha hoon. Mere paas ek pareshani ho gayi hai, samajh nahi aa raha kya karein.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, namaste. Aap pareshan mat hoiye, main hoon na. Aap bataiye kya samasya aayi hai?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine ek mixer grinder mangwaya tha, 2 9 9 rupaye ka payment karne ki koshish ki thi, par paisa kat gaya aur order place nahi hua.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Acha ji, payment cut gaya lekin order confirm nahi hua. Main check kar leti hoon. Aap apna order ID bata sakte hain kya, ya registered mobile number?",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID toh 3 1 1 6 3 hai beta. Aur mera phone number wahi hai jis se main call kar raha hoon.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, main system mein 31163 number check kar rahi hoon. Ek minute dijiye--",
+      "start": 49.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan aaram se dekhiye. Hum retired schoolteacher hain, humara dimag thoda dheere chalta hai aajkal.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir. Sir, yahan dikha raha hai ki transaction bank end par fail ho gaya hai. Paisa 3 se 5 working days mein wapas aa jayega.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Paisa toh kat gaya hai na beta. Lekin yeh bataiye, payment dobara kaise karna hoga? Mixer grinder chahiye humein.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, naya order aap app se place kar sakte hain. Lekin pehle wala payment verify karne ke liye mujhe aapke debit card ka CVV number chahiye hoga, kya aap bata sakte hain?",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "CVV number? Beta, woh card ke peeche jo teen number hote hain na? Woh toh kisi ko nahi batate, aisa humne suna hai.",
+      "start": 94.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, verification ke liye zaroori hai. Khair, agar aap nahi batana chahte toh koi baat nahi. Main aapka ticket number T-8942 register kar deti hoon.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, ticket number hum likh lete hain. T-8942 na? Aur humara paisa kab tak aayega wapas?",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, refund ke liye hamari policy 5 se 7 working days ki hai. Bank ke through aapke account mein transfer ho jayega.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha theek hai. Par mujhe thoda aur samjhna hai ki yeh error kyun aaya. Kya aap mujhe phone par thoda aur guide kar sakti hain?",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir. Main technical team se bol kar aapko parso subah 10 baje callback karwa deti hoon, woh aapko detail mein samjha denge.",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bohot meherbani beta. Parso subah 10 baje theek rahega, hum ghar par hi milenge.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. Ticket T-8942 note kar liya hai. Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 154.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur kuch nahi chahiye. Shukriya, apna khayal rakhiye.",
+      "start": 162.0
+    }
+  ]
+}

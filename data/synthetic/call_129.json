@@ -1,0 +1,141 @@
+{
+  "call_id": "call_129",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Yes, I am speaking about my money. My money was cut from my account for wireless earbuds but order not placed!",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I can understand your concern. Don't worry, I will check this. Could you please share your registered phone number or order ID 7 7 5 8 1?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I am telling you order ID 77581! The amount 299 rupaye has been debited from my bank account, par order confirm nahi hua!",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute ma'am, let me check your details in the system. Order number 77581 for wireless earbuds, amount is 299 rupaye. Haan, I can see the transaction attempt here.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Transaction attempt nahi, amount debit ho gaya hai! Money deducted from my account! Check properly, I am standing on a very noisy road outside.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am I am checking properly only. The payment gateway response shows a failure, that is why the order status is showing failed.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "If payment failed then where is my 299 rupaye? Why was money deducted? Give me my money back immediately!",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, if the amount has been debited for a failed transaction, it is automatically reversed by the bank. It takes 5 to 7 working days.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven working days? Why will I wait 7 days for my 299 rupaye? This is daylight robbery by ShopKart!",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration ma'am, background noise bahut hai toh main aapki aawaz thoda mushkil se sun paa rahi hoon. But bank processing time 5-7 working days hi hota hai.",
+      "start": 73.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I don't care about bank processing time, I want my 299 rupaye right now today itself! My wireless earbuds order is stuck because of this.",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, hum instant refund manually initiate nahi kar sakte jab tak payment gateway settlement nahi hoti. But maine aapka refund ticket raise kar diya hai.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket raise kar diya toh kya fayda? Send me my money! 299 rupaye is my hard earned money, you people are just wasting my time.",
+      "start": 97.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-88219. Main note karwa rahi hoon, ye ticket number aap safe rakhiye.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-88219? Okay I noted it. But if my money 299 rupaye does not come back in two days, I am going consumer court.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, standard policy ke mutabiq 5-7 working days mein amount aapke original payment source mein credit ho jayega. Please thoda sa wait kijiye.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait wait wait! Every time same excuse. Wireless earbuds I wanted urgently, now neither product nor money.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka dard samajh sakti hoon ma'am. Main ye note bhi add kar rahi hoon ki aapko ye order urgent chahiye tha.",
+      "start": 135.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Note add karne se kya hoga? Will my 299 rupaye come faster?",
+      "start": 142.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It helps our finance team prioritize the refund check, ma'am. Aapka ticket T-88219 already active hai.",
+      "start": 149.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine. T-88219. I am noting down. If it is not refunded in 5 days, I will call back and shout again.",
+      "start": 157.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, aap bilkul call kar sakti hain agar 5-7 days mein refund na aaye toh. We are here to help.",
+      "start": 164.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay bye, fix my 299 rupaye issue fast.",
+      "start": 171.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today regarding your ShopKart account?",
+      "start": 177.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No nothing else, just return my money.",
+      "start": 183.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Alright ma'am. Thank you for calling ShopKart. Have a good day ahead, goodbye!",
+      "start": 190.0
+    }
+  ]
+}

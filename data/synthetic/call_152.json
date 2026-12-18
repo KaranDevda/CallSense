@@ -1,0 +1,71 @@
+{
+  "call_id": "call_152",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart mein aapka swagat hai, main Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello madam, yeh kaunsa number hai? Mera 50 carton detergent powder ka order abhi tak deliver nahi hua hai! Transport wale subah se pareshan kar rahe hain.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajh sakti hoon aapki pareshani. Kripya aap apna order id ya registered mobile number bata sakte hain?",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id? Mera order id hai SK-889950. Jaldi check karo bhai, meri dukan par customer khade hain.",
+      "start": 27.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, main check kar leti hoon. SK-889950... ji sir, aapne detergent powder mangwaya tha kya?",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, 50 carton Tide detergent aur saath mein 20 bori aata bhi tha. Total bill lagbhag 45,000 rupaye ka hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, aata aur 50 carton detergent? Hum log toh sirf electronics, fashion aur home appliances sell karte hain. Aapne kaunse platform par order diya hai?",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya matlab? Yeh IndiaMart ya Udaan nahi hai kya? Maine toh socha aapka hi number dial kiya hai.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, yeh ShopKart hai, yahan par grocery aur bori-aata nahi milta. Lagta hai aapne galat number par call laga diya hai.",
+      "start": 73.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha! Galti se dusra digit dab gaya hoga phir. Main check karta hoon apna dialer. Sorry madam.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir. Kya main aapki aur kisi tarah se sahayata kar sakti hoon?",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas, mujhe wohi number dhoondhna padega ab. Thank you.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Aapka din shubh ho, namaste.",
+      "start": 105.0
+    }
+  ]
+}

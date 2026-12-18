@@ -1,0 +1,141 @@
+{
+  "call_id": "call_192",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Haan suniye, yeh kya bakwaas service hai aap logon ki! Maine order kiya tha bedsheet set aur woh bilkul phata hua nikla hai!",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, main samajh sakti hoon aapka gussa. Aapko aisi pareshani ke liye khed hai. Kya aap mujhe apna order ID bata sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre noise bahut hai yahan road pe, sunai de raha hai kya? Order ID 64756 hai, 64756!",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji ma'am, aapki aawaaz aa rahi hai. Order ID 64756, bedsheet set, 1599 rupaye ka. Ek minute dijiye main details check karti hoon.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Jaldi karo yaar, mera time waste mat karo. Bada ghatiya quality ka product bheja hai aapne!",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am main bilkul samajh sakti hoon ki aap pareshan hain quality ko lekar, par kripya aisi bhasha ka prayog na karein, hum aapki puri sahayata karne ke liye yahan hain.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bhasha theek hi hai meri jab itna paisa barbaad hua hai! Phata hua bedsheet set mila hai mujhe!",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, main aapki baat samajhti hoon. Kya aap us damaged bedsheet set ki kuch photos ShopKart app ke through upload kar sakti hain?",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Photos bhi upload karo, form bhi bharo! Pehle hi itna dimag kharab ho rakha hai is road ki aawaz mein. Main bol rahi hoon phata hua hai matlab phata hua hai!",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Isha ji, verification ke liye photos zaroori hoti hain taaki hum jaldi se jaldi return process kar sakein.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, kar dungi upload. Par mujhe abhi ke abhi refund chahiye, aur woh bhi mere bank account mein!",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, jaise hi pickup complete ho jata hai aur warehouse mein quality check pass hota hai, aapka refund 5 se 7 working days ke andar process kar diya jayega.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 din? Itna time lagta hai kya? Mujhe jaldi chahiye refund!",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am yeh hamara standard procedure hai, lekin main request daal dungi ki pickup agle 24 ghante mein ho jaye.",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye kal subah tak pickup ho jana chahiye, nahi toh main consumer forum mein complaint kar dungi.",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapka frustration. Maine pickup ke liye high priority request mark kar di hai.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur haan, woh bedsheet set ke saath ek pillow cover bhi missing tha, woh bhi note karo.",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Isha ji, maine woh bhi note kar liya hai ki pillow cover missing tha aur main item damaged return ke under raise kar rahi hoon.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ticket number kya hai iska?",
+      "start": 148.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka complaint ticket number hai T-88942.",
+      "start": 154.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-88942, theek hai. Agar kal pickup nahi hua na, toh main fir se call karungi.",
+      "start": 161.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, aapka pickup kal scheduled ho jayega aur SMS par update aa jayega.",
+      "start": 168.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, itna hi kehna tha.",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 180.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur kuch nahi chahiye.",
+      "start": 186.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyavad, aapka din shubh ho.",
+      "start": 192.0
+    }
+  ]
+}
