@@ -1,0 +1,25 @@
+{
+  "call_id": "call_176",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "19491",
+    "amount": 499,
+    "product": "running shoes",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "19491",
+        "topic": "cancellation"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

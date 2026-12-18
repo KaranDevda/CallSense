@@ -1,0 +1,161 @@
+{
+  "call_id": "call_141",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart me aapka swagat hai, mera naam Riya hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji, maine ek cotton kurta order kiya tha, order id 70118 hai, mujhe na wo cancel karna hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul Deepak ji, main aapka order cancel kar deti hoon, ek minute dijiye main check karti hoon system me.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, jaldi se kar dijiye kyonki galat size select ho gaya tha mujhse.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine dekh liya sir, order 70118 hai, amount 299 rupaye hai aur ye abhi processing stage me hai.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi, toh fir abhi cancellation ho jayega na poori tarah se?",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, bilkul ho jayega, main abhi yahan se cancellation request raise kar deti hoon.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut achha, aur payment maine online kiya tha toh wo paise wapas kahan aayenge?",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Paise aapke original payment method me hi 5 se 7 working days ke andar refund ho jayenge sir.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, 5 se 7 din lagenge, theek hai. Lekin ek baat bataiye, agar main cancel na karu aur size exchange karu toh kya wo ho sakta hai?",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, agar aap cancel nahi karna chahte toh hum ise dispatch hone ke baad return ya exchange ke liye daal sakte hain.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, toh fir cancellation cancel kar sakte hain kya? Main soch raha hoon ki shayad fit aa jaye, aur agar nahi aaya toh exchange kar lenge.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main abhi check karti hoon sir ki kya hum is cancellation request ko rok sakte hain ya nahi.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please dekhiye, maine abhi hi request di thi toh shayad stop ho jaye.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, system me abhi tak final cancel nahi hua hai, to main isko hold par daal sakti hoon.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah, matlab mera order waise ka waisa rahega aur delivery ho jayegi?",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, order active status me wapas aa gaya hai, aapka cotton kurta time par deliver ho jayega.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ye toh badhiya ho gaya, mujhe thoda doubt tha ki galat size hai par maine socha ek baar try karke dekhte hain.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aur agar size me koi problem hui na, toh delivery ke baad exchange bilkul free me ho jayega.",
+      "start": 136.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye ye toh achhi suvidha hai aapki company ki.",
+      "start": 143.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya Deepak ji, kya main aapki koi aur sahayta kar sakti hoon iske alawa?",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi Riya ji, bas yhi janna tha, mera mind change ho gaya tha toh maine socha pooch lu.",
+      "start": 157.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, agar aapko aur koi bhi jankari chahiye ho toh aap kabhi bhi call kar sakte hain.",
+      "start": 164.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek minute, mujhe ek aur cheez puchni thi, mera ek purana order tha jo deliver ho gaya tha par invoice nahi mila.",
+      "start": 172.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, purane order ka invoice aapko ShopKart app ke My Orders section me jaakar download invoice par click karne se mil jayega.",
+      "start": 180.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha app se mil jayega, theek hai main wahan se check kar lunga.",
+      "start": 187.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, wahan par saare orders ke invoices mil jaate hain aasani se.",
+      "start": 194.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, aapne achhe se samjha diya sab kuch.",
+      "start": 201.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Dhanyawad sir, ShopKart me call karne ke liye aur aapka din shubh rahe.",
+      "start": 208.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka bhi din shubh rahe, bye.",
+      "start": 215.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Namaste sir.",
+      "start": 220.0
+    }
+  ]
+}

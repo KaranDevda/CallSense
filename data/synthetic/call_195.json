@@ -1,0 +1,161 @@
+{
+  "call_id": "call_195",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart customer care, mein Riya baat kar rahi hu, main aapki kya sahayta kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji, main Ananya Das bol rahi hu. Maine ek order kiya tha business ke liye aur mujhe samajh nahi aa raha ki wo kahan hai.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, aapka swagat hai. Main aapki poori madad karungi. Kya aap mujhe apna order id bata sakti hain?",
+      "start": 19.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan order id hai 26937. Ek minute, diary mein likha tha, haan yahi hai 26937.",
+      "start": 27.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji. 2 6 9 3 7. Let me check the system. Ye running shoes ka order hai na ji?",
+      "start": 37.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan running shoes hain, total 649 rupaye ka order tha. Maine shop ke liye mangwaye the par abhi tak nahi aaye.",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main check kar rahi hu. Aapka order 2 6 9 3 7 system mein dikh raha hai. Iska delivery date kal ka tha.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh main bol rahi hu! Kal ka delivery date tha aur aaj ho gaya hai, par courier boy ka koi call nahi aaya.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hmm, main samajh sakti hu ki shop ke liye time par saman milna kitna zaroori hota hai ji.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan na, customers ko kya bolenge agar time par stock nahi aayega toh? Bohot confusion ho raha hai mujhe.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar pa rahi hu ki courier partner ke hub tak parcel pahunch gaya hai, par last mile delivery mein kuch delay ho gaya hai.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Delay ho gaya hai toh mujhe pehle batana chahiye na. Aise thodi hota hai.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki baat bilkul sahi hai ji, main iske liye khed prakat karti hu. Hamari taraf se aapko update milna chahiye tha.",
+      "start": 104.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh ab yeh batao ki kab tak aayega? Mujhe confirm batao please.",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main courier team se baat karti hu. Kya main ek callback schedule kar sakti hu aapke liye?",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Callback kab karoge? Mujhe jaldi chahiye bhai.",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main note kar leti hu. Main parso subah 10 baje aapko khud call karke update doongi ji.",
+      "start": 135.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Parso subah 10 baje? Itna late kyun?",
+      "start": 142.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kyunki courier hub se dispatch hokar aapke area mein aane mein thoda samay lagega ji, isliye main safe time de rahi hu.",
+      "start": 151.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, par please ensure karna ki usse pehle aa jaye toh aur bhi accha hai.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Ananya ji, agar parcel usse pehle out for delivery hota hai toh aapko message aa jayega.",
+      "start": 166.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aur iska koi ticket number milega kya mujhe?",
+      "start": 173.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, zaroor. Aapka complaint ticket number hai T-8921.",
+      "start": 180.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8921, theek hai, maine note kar liya hai.",
+      "start": 186.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Great ji. Aapka yeh feedback hamare liye bohot zaroori hai.",
+      "start": 192.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan business mein timeing bohot matter karti hai isliye thoda tension ho jata hai.",
+      "start": 200.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hu aapka stress. Iske alawa aur koi sahayta main kar sakti hu aapki?",
+      "start": 208.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, filhal aur kuch nahi chahiye, bas mera order time par pahunchwa dena.",
+      "start": 215.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Zaroor ji, hum poori koshish karenge ki aapka parcel jald se jald mil jaye.",
+      "start": 222.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, thank you.",
+      "start": 228.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho ji.",
+      "start": 234.0
+    }
+  ]
+}

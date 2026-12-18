@@ -1,0 +1,91 @@
+{
+  "call_id": "call_148",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer care mein aapka swagat hai, mera naam Pooja hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, namaste. Woh maine apne bhatije ke liye ek backpack order kiya tha, order id 48725 hai, uska cancellation karna hai.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji namaste sir ya ma'am, main check kar leti hoon. Aapka registered mobile number ya order id 48725 confirm kar dijiye please.",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan order id 48725 hi hai, aur amount 1599 rupaye tha jo cut gaya uske account se.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji, main details verify kar rahi hoon. Ek minute dijiye mujhe.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, jaldi kijiye kyunki woh bhatije ko pata chal gaya toh woh gussa hoga ki bina bataye cancel kyun kiya.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapki chinta, details screen par aa gayi hain. 1599 rupaye ka backpack order hai 48725.",
+      "start": 39.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi hai, abhi isko cancel kar do please, warna woh college ke liye dusra le lega.",
+      "start": 45.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul, aapka order successfully cancel kiya ja raha hai system se. Main request daal deti hoon.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha cancellation ke baad paise kab tak wapas aayenge? Uska message aayega kya?",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, hamari policy ke anusaar refund 5 se 7 working days mein aapke original payment method mein credit ho jayega.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, 5 se 7 din, aur message aa jayega na cancellation ka?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, cancellation ka SMS aur email dono registered details par bhej diya jayega.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut shukriya beta, mujhe thoda darr lag raha tha ki paise doob na jayein.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisi koi baat nahi hai, ShopKart par aapka paisa bilkul surakshit hai, cancellation request process ho gayi hai.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, bas itna hi kaam tha, aapka din shubh ho.",
+      "start": 94.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji dhanyawad ShopKart mein call karne ke liye, aapka din shubh ho, namaste.",
+      "start": 100.0
+    }
+  ]
+}

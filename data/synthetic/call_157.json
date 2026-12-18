@@ -1,0 +1,91 @@
+{
+  "call_id": "call_157",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer care mein aapka swagat hai. Mera naam Pooja hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Pooja ji. Haan ji, mera ek problem ho gaya hai payment ko lekar. Maine ek phone cover order karne ki koshish ki thi, order ID hai 15188, aur mere account se 499 rupaye kat gaye hain lekin order place nahi hua.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sneha ji, main samajh sakti hoon aapki pareshani. Ek minute dijiye, main check kar leti hoon ki 15188 order ke sath kya status dikha raha hai.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ji. Bahut chinta ho rahi hai kyunki paisa turant cut gaya tha mere UPI app se.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki chinta bilkul jayaz hai ma'am. Maine system mein dekha hai, order ID 15188 ka amount 499 rupaye gateway par fail ho gaya hai, isliye order confirm nahi hua.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Agar order confirm nahi hua toh mera paisa kahan gaya? Mujhe mera refund kab tak milega?",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Paisa aapke bank account mein apne aap wapas aa jayega ma'am. Humari policy ke mutabiq, aise failed transactions ka refund 5-7 working days mein process ho jata hai.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya ye jaldi nahi aa sakta? Mujhe dusra phone cover order karna hai jaldi se.",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajhti hoon aapko jaldi chahiye, par refunds normally take 5-7 working days and that the bank may sometimes show it slightly earlier. Hum apni taraf se turant request bhej rahe hain.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha theek hai, matlab 5 se 7 din lagenge. Kya iske liye mujhe koi ticket number milega track karne ke liye?",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji bilkul. Main aapke is payment failure issue ke liye ek complaint raise kar deti hoon aur ticket number generate kar deti hoon.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please ticket number de dijiye taki main baad mein status check kar sakoon.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, aapka ticket number hai T-89421. Aap isse app ya helpline par kabhi bhi check kar sakti hain.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-89421, theek hai note kar liya maine.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achha. Kya main aapke liye kuch aur sahayata kar sakti hoon aaj?",
+      "start": 122.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi Pooja ji, bas itna hi janna tha. Ummeed hai paisa jaldi aa jayega.",
+      "start": 129.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul ma'am, paisa secure hai aur time par credit ho jayega. ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho!",
+      "start": 137.0
+    }
+  ]
+}

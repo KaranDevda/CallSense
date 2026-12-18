@@ -1,0 +1,81 @@
+{
+  "call_id": "call_124",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste welcome to ShopKart, my name is Amit, mein aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit, main Pooja Patil hoon. Mera ek order tha, cotton kurta, jo kal deliver hua hai aur woh damaged hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Pooja ji, cotton kurta damaged receive hua hai aapko? Main abhi check kar leta hoon, order id bataiye please.",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id hai 3 1 3 3 7, amount 899 rupaye tha.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, 3 1 3 3 7, 899 rupaye ka cotton kurta, right? Aapka address Andheri West Mumbai dikh raha hai aur delivery kal afternoon mein hui thi.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, aapne bina mera phone number ya identity verify kiye details kaise bol di?",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arey no problem mam, aapne order id bata diya toh system mein khul gaya na. Abhi batayein damage kya hai?",
+      "start": 45.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sleeve ke paas tear hai, fabric bilkul torn hai.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh main samajh sakta hoon, aapko replacement chahiye ya refund?",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe refund chahiye please, jaldi process kijiye.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul, main refund request raise kar deta hoon. Aapko ek ticket number de raha hoon, T-8921.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay T-8921 note kar liya, refund kab tak aayega?",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart policy ke mutabiq refund 5-7 working days mein aapke original payment source par credit ho jayega.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, thank you Amit.",
+      "start": 94.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Kya main aapki kuch aur sahayata kar sakta hoon?",
+      "start": 101.0
+    }
+  ]
+}

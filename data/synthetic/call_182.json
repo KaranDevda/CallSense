@@ -1,0 +1,121 @@
+{
+  "call_id": "call_182",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care mein aapka swagat hai. Main Riya bol rahi hoon, aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre beta, sahayata toh tab karogi jab main sahi jagah phone lagaya hounga. Yeh ShopKart hi hai na?",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan sir, yeh ShopKart official customer support hai. Bataiye kya issue aa raha hai?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Issue nahi ji, maha-issue hai. Mere bete ne pichle hafte ek chota sa bluetooth speaker mangaaya tha, par dabba khola toh usmein purana aalu aur ek thanda pyaz nikla. Wah re aapki delivery service!",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, main maafi chahti hoon sir ki aapko aisi pareshani ka samna karna pada. Kya aap mujhe apna order id bata sakte hain?",
+      "start": 34.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id? Bete, order id toh mere paas nahi hai kyunki woh mere bete ne book kiya tha aur woh office gaya hai. Par ruko, main bag se paper nikalta hoon. Ek minute.",
+      "start": 43.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, aap aaram se check kar lijiye. Main line par hoon.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan mil gaya mil gaya. Yeh bill hai na... ruko specs kahan gaye mere... haan, yeh number hai 5 8 9 2 1 0.",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir. Verify karne ke liye kya main aapka registered mobile number jaan sakti hoon?",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Registered number mera khud ka hai, 9 8 7 6 5 4 3 2 1 0. Aur naam Manoj Tiwari hai.",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, main details check kar leti hoon. Ek chota sa moment dijiye please.",
+      "start": 83.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, aaram se karo. Waise aalu ka rate toh waise hi badh rakha hai, socha hoga ShopKart wale ghar baithe sabzi supply kar rahe hain free mein.",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, maine system mein check kiya hai. Lekin yeh jo aapne order id bataya hai, 589210, yeh hamare database mein nahi dikh raha hai.",
+      "start": 102.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya matlab nahi dikh raha? Yeh dekho bill, ispe bade bade aksharon mein likha hai... arre ruko ruko.",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bataiye sir, kya dikha aapko bill par?",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeh... yeh toh Flipkart ka bill hai! Arre Ram! Mera beta bol raha tha Flipkart se mangwaya hai aur maine galti se ShopKart ka number dial kar diya.",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Acha! Ji sir, yeh ShopKart hai, Flipkart ka customer care alag hota hai. Aapko unke number par call karna padega.",
+      "start": 137.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah bhai wah! Subah subah mera time bhi kharab kiya aur mujhe aalu bhi nahi mile khane ko. Tumhara naam kya bataya tha beta?",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mera naam Riya hai sir. Maaf kijiye, hum is mamle mein aapki madad nahi kar payenge kyunki yeh order hamare portal ka nahi hai.",
+      "start": 156.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Koi baat nahi Riya beta, galti insaan se hi hoti hai. Par tumhara aalu wala joke accha tha. Main abhi unko phone lagata hoon.",
+      "start": 166.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for understanding sir. Kya main aapki kuch aur sahayata kar sakti hoon ShopKart ke regarding?",
+      "start": 175.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi nahi, ShopKart se toh abhi tak maine kuch nahi mangaaya, jab mangwaunga tab dekhenge. Abhi ke liye itna hi kaafi hai.",
+      "start": 184.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. Call karne ke liye dhanyawaad. Aapka din shubh ho!",
+      "start": 192.0
+    }
+  ]
+}

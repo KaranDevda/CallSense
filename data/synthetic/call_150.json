@@ -1,0 +1,91 @@
+{
+  "call_id": "call_150",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care se Riya bol rahi hoon, aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I received a mixer grinder today order ID 18426 and it is completely damaged.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka order id 18426 hai, ji main check karti hoon ek minute dijiye.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, please check jaldi because I have to leave for an office meeting in ten minutes.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, system thoda slow chal raha hai, kripya thoda dhairya rakhein.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I understand, par thoda fast ho sake toh accha rahega please.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji mil gaya detail, 1599 rupaye ka mixer grinder hai jo deliver hua hai.",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Exact, and box kholte hi dekha ki jar completely cracked hai.",
+      "start": 49.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh gayi hoon, aapko iska photo upload karna hoga app par.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main office ja rahi hoon abhi, photo already main sham ko upload kar dungi chalega kya?",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka kaam itna lamba kyun khichta hai, bas do minute ka photo upload hai woh bhi nahi hota kya?",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Excuse me? What kind of language is this? I am getting late for work and telling you I will do it later!",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jo bol rahi hoon suniye, agar photo nahi daalogi toh refund request aage nahi badhegi madam.",
+      "start": 85.0
+    },
+    {
+      "speaker": "customer",
+      "text": "This is completely unacceptable behavior. Let me speak to your supervisor right now.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Supervisor se baat karke kya ukhad lengi aap, pehle photo bhejiye tabhi kuch hoga.",
+      "start": 99.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Unbelievable. I am disconnecting this call and reporting this to higher management.",
+      "start": 106.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki marzi, jo karna hai kariye.",
+      "start": 113.0
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "call_id": "call_145",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Pooja hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, ji namaste Pooja ji. Maine na ek order place kiya tha apne shop ke liye, par abhi tak aaya nahi hai.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main check kar leti hoon. Kya aap apna registered mobile number ya order ID bata sakti hain?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 53450 aur amount tha 3999 rupaye. Ye bluetooth speaker ke liye tha.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Neha ji, main system mein check kar rahi hoon order number 53450. Ek minute dijiye please.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, jaldi dekhiye. Mere customer wait kar rahe hain is speaker ke liye.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main dekh sakti hoon ki ye order 3999 rupaye ka bluetooth speaker ka hai jo ki 53450 hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi. Delivery date kal hi thi, par abhi tak status out for delivery bhi nahi dikha raha.",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajh sakti hoon aapki pareshani. Thoda sa delay ho gaya hai local hub par.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, par shop ke liye mangwaya tha toh thoda urgent hai.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, main courier partner se baat karti hoon ki isko priority par deliver karein.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, kab tak mil jayega ye bata dijiye.",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main iske liye ek complaint raise kar deti hoon aur ticket number generate ho jayega.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, ticket number zaroor de dijiye taki main track kar sakoon.",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka complaint ticket number hai T-88902.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-88902, theek hai note kar liya hai maine.",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main is par follow up lungi aur aapko update karwa dungi.",
+      "start": 114.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab tak update milega mujhe?",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapko parso subah 10 baje callback karungi poori information ke sath.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Pooja ji, parso subah 10 baje call kar lijiye ga.",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor. Kya main aapki koi aur sahayta kar sakti hoon is vishay mein?",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi janna tha ki kab tak aayega. Thank you.",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyavad, aapka din shubh rahe.",
+      "start": 156.0
+    }
+  ]
+}

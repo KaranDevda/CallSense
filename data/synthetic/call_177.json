@@ -1,0 +1,101 @@
+{
+  "call_id": "call_177",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, thank you for calling ShopKart support. My name is Amit. How can I help you today?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji namaste. Sir actually maine ek wireless earbuds order kiya thaa. 3 9 9 9 rupaye ka amount tha uska. Uska refund abhi tak nahi aaya mere account mein.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Namaste ji. I can definitely check that for you. Can you please share your order I D or registered phone number?",
+      "start": 19.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ji order I D hai 4 5 2 4 8.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you. Let me check the system for order 4 5 2 4 8. Please give me a moment.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji take your time. Koi jaldi nahi hai.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I see the wireless earbuds was returned by you last week. The return pickup was completed successfully on sixteenth.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji sixteenth ko hi le gaye the delivery boy. Lekin refund ka message nahi aaya abhi tak.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the refund status in our payment gateway. Ah, I see the refund was initiated yesterday from our end.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yesterday initiate hua hai? Toh kitne din mein aayega account mein?",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "According to our ShopKart refund policy, once initiated, it usually takes 5 to 7 working days to reflect in your original payment source.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha okay. Toh matlab agle hafte tak aa jana chahiye?",
+      "start": 87.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ji, exactly. By next Tuesday or Wednesday it should be credited back to your bank account.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai sir. Main bas yeh hi confirm karna chahta thaa ki kahin ruka toh nahi hai.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, everything is clear from our side. The refund is successfully processed in the system.",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut bahut shukriya Amit ji. Aapne achhe se explain kar diya.",
+      "start": 116.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai ji. Is there anything else I can help you with today?",
+      "start": 123.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi poochna thaa. Thank you, bye bye.",
+      "start": 129.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a wonderful day, sir!",
+      "start": 136.0
+    }
+  ]
+}

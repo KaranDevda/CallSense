@@ -1,0 +1,86 @@
+{
+  "call_id": "call_128",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, mera naam Riya hai. Main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. Mera ek payment issue hua hai. Maine order 66560 place karne ki koshish ki thi for a steel water bottle worth 499 rupaye, but amount deduct ho gaya aur order fail ho gaya.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Isha ji, main samajh sakti hoon. Aapka amount 499 rupaye debit ho gaya hai lekin order place nahi hua. Ek minute dijiye, main check karti hoon.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main system mein dekh pa rahi hoon ki order ID 66560 ke liye payment gateway timeout ho gaya tha. Aapka yeh transaction fail status mein reflect ho raha hai.",
+      "start": 19.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, wohi main bol rahi hoon. Mera paisa account se cut gaya hai. Yeh kab tak refund hoga?",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry, agar payment fail hua hai toh automatic reconciliation process mein hota hai. Yeh usually 3 se 5 working days ke andar aapke original payment source par credit ho jata hai.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay. Lekin kya iska koi tracking ticket number mil sakta hai mujhe reference ke liye?",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapke is issue ke liye ek complaint ticket generate kar deti hoon. Aapka ticket number hai T-1127.",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1127, right? Theek hai. Waise, kya main is matter ko apne senior ya supervisor se discuss kar sakti hoon? Mujhe thoda aur assurance chahiye.",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, main samajh sakti hoon aapka concern. Filhal mere saare supervisors on-floor active call par hain, toh main unse bol kar aapko callback arrange karwa sakti hoon.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab tak callback mil jayega?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main note kar leti hoon, aapko parso subah 10 baje tak supervisor ki taraf se call aa jayega.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, parso subah 10 baje. Make sure woh call karein.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, maine priority note mein daal diya hai. Iske alawa main kuch aur help kar sakti hoon aapki?",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi tha. Thank you.",
+      "start": 94.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for contacting ShopKart, have a nice day ahead!",
+      "start": 99.0
+    }
+  ]
+}

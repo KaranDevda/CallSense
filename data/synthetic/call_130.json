@@ -1,0 +1,111 @@
+{
+  "call_id": "call_130",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai, mera naam Riya hai. Main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya. Mera ek refund pending hai wireless earbuds ke liye, order number 62928. Uska status check karna tha.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sneha ji, main check kar leti hoon. Ek minute dijiye mujhe.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, 2499 rupaye ka amount tha jo abhi tak account mein nahi aaya.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, 6 2 9 2 8 order id na? Maine system mein open kiya hai. Aapka return item warehouse reach ho gaya hai.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pichle hafte hi pick up ho gaya tha. Lekin abhi tak refund initiate hua ki nahi, mujhe samajh nahi aa raha.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main dekh rahi hoon, iske liye pehle se ek open ticket bhi hai, T-1129 number se.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, woh kal call kiya tha tab kisi ne banaya tha. Par koi update nahi mila.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aap thoda confused hain, but don't worry, main isko properly verify kar leti hoon.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please check karke bataiye na, kyunki normally toh 5-7 working days lagte hain, par yahan time zyada ho gaya hai.",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, standard policy 5 to 7 days ki hi hai, par yahan warehouse qc mein thoda delay ho gaya hai lagta hai.",
+      "start": 85.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh kab tak aayega paisa? Kuch fix date bata sakti hain?",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Exact timeline mere system mein abhi update nahi dikh rahi hai, iske liye mujhe backend team se baat karni padegi.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh aap pata karke mujhe call back karwa dijiye na.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul. Main team se follow up karke aapko parso subah 10 baje call back karwa deti hoon.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, parso subah 10 baje kar lena please.",
+      "start": 123.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, ticket T-1129 par hi yeh note add kar deti hoon main.",
+      "start": 130.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, thank you.",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka welcome hai. Kya main aapki kuch aur sahayta kar sakti hoon aaj?",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi janna tha.",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Sneha ji, ShopKart me call karne ke liye dhanyawad, aapka din shubh rahe!",
+      "start": 156.0
+    }
+  ]
+}

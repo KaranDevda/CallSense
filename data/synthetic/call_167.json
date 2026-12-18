@@ -1,0 +1,151 @@
+{
+  "call_id": "call_167",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer care se main Riya baat kar rahi hoon. Main aapki kya help kar sakti hoon aaj?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. Main Arjun Reddy bol raha hoon. Mujhe lagta hai aapki company ne mujhe koi mazak bheja hai.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajhi nahi. Kis tarah ki problem aayi hai product mein?",
+      "start": 17.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Problem yeh hai ki maine wireless earbuds order kiye the 649 rupaye ke, aur dabbe mein mujhe sirf ek plastic ka khali tukda mila. Waah re aapka service.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, I am so sorry for this bad experience sir. Main check karti hoon. Aap apna registered mobile number ya order ID bata sakte hain please?",
+      "start": 34.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 77473. Zara check karke batao ki yeh koi hidden camera prank hai kya ShopKart ki taraf se?",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, ek minute dijiyega, main system mein order 77473 check kar leti hoon. Line par rahiye ga.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan aaram se dekhiye. Retired master hoon, sabr bohot hai mere paas, bas dimaag thoda kam ho raha hai aapka yeh sab dekh kar.",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for waiting sir. Maine order 77473 open kar liya hai jisme wireless earbuds the amount 649 rupaye ke saath. Aap keh rahe hain ki box khali tha?",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Khali matlab bilkul khali. Main toh khushi se dabba khola ki gaane sununga retirement ke baad, par andar toh hawa ke siva kuch nahi tha.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki baat samajh sakti hoon sir. Yeh bohot galat hua hai aur main iske liye maafi chahti hoon.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maafi se kya hoga beta? Mera 649 rupaye doob gaya na? Aap log quality check nahi karte kya dispatch karne se pehle?",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Karte hain sir, lekin warehouse level par kabhi kabhi aisi mistake ho jati hai. Aapko chinta karne ki zaroorat nahi hai.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chinta toh bilkul nahi hai kyunki paisa toh waise bhi aapne hi rakh liya hai. Ab iska kya solution hai?",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, main aapke is issue ke liye ek complaint raise kar deti hoon. Humari team iski investigation karegi.",
+      "start": 124.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Investigation mein kitna saal lagega? Mera pota bada ho jayega tab tak?",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, bilkul nahi. Main abhi ek high-priority ticket number T-5891 generate kar rahi hoon.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ticket number note kar liya maine. T-5891. Ab aage kya hoga?",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, humari quality team ya delivery partner is matter par aapse contact karega verification ke liye.",
+      "start": 159.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab tak contact karenge? Subah se shaam ho jaati hai, koi call nahi karta.",
+      "start": 167.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapko exact time bata deti hoon sir. Humari team aapse parso subah 10 baje tak zaroor contact karegi.",
+      "start": 176.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Parso subah 10 baje. Theek hai, main intezaar karunga aapke phone ka.",
+      "start": 184.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir. ShopKart ka refund policy ke mutabiq, jab investigation complete ho jayegi toh 5-7 working days mein aapka paisa aapke original source par refund ho jayega.",
+      "start": 195.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye, ummeed toh kam hai par aap bol rahi hain toh maan lete hain.",
+      "start": 204.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko bharosa rakhna chahiye sir. Hum puri koshish karenge ki aapka yeh issue jaldi se jaldi resolve ho jaye.",
+      "start": 213.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, aur kuch toh abhi main bol nahi sakta kyunki dabba toh aapne wahi bheja tha.",
+      "start": 222.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main aapka yeh dukh samajhti hoon. Kya main is call par aapki koi aur madad kar sakti hoon?",
+      "start": 231.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur koi madad nahi chahiye. Bas mera 649 rupaye aur woh earbuds theek karke bhej dena.",
+      "start": 239.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Zaroor sir. ShopKart mein call karne ke liye shukriya. Aapka din shubh rahe, namaste.",
+      "start": 247.0
+    }
+  ]
+}

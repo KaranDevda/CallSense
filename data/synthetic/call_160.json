@@ -1,0 +1,141 @@
+{
+  "call_id": "call_160",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "namaskar ShopKart customer care, mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello sir, mujhe ek emergency hai yaar. Maine ek bluetooth speaker order kiya tha order id 26981 hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Kavita ji, order id 26981, amount 899 rupaye ka bluetooth speaker hai. Main dekh raha hoon system mein.",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wohi! Problem yeh hai ki main hostel room change kar rahi hoon aaj hi, toh address galat jagah deliver ho jayega.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Acha aapko delivery address update karana hai? Ek minute dijiye, main check karta hoon.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please jaldi karo na sir, agar woh purane wale address pe gaya toh koi bhi le lega yaar. Bahut tension ho rahi hai.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakta hoon aapki chinta. Lekin Kavita ji, ek choti si problem hai.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya problem hai? Address change nahi ho sakta kya?",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, system rules ke hisaab se order dispatch hone ke baad delivery address modify nahi kiya ja sakta hai.",
+      "start": 57.0
+    },
+    {
+      "speaker": "customer",
+      "text": "What?! Par mera order abhi tak out for delivery nahi hua hai na? Sir please kuch toh karo na!",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka order already packing hub se dispatch ho chuka hai logistics partner ke paas.",
+      "start": 73.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh ab kya hoga? Kya main courier boy ko phone kar sakti hoon jab woh aayega?",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main aapko delivery executive ka number share nahi kar sakta direct security reasons ki wajah se, lekin ek rasta hai.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Batayiye jaldi se kya rasta hai, main sab kuch karne ko tayyar hoon.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hum yahan se courier partner ko ek high priority flag mark kar sakte hain ki recipient ka address update nahi ho paya.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh phir woh parcel wapas bhej denge kya?",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jab delivery boy call karega aapko, aap usko apna naya address bata dena, woh try karega agar aapka naya area usi pin code ke paas hua toh.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Agar same pin code nahi hua toh?",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Toh delivery attempt fail ho jayegi aur order wapas warehouse aa jayega, uske baad aap naye address pe dobara order place kar dena.",
+      "start": 137.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yaar yeh toh bahut lamba process hai. Koi aur tarika nahi hai kya?",
+      "start": 146.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Filhal system mein yahi option available hai mam. Main aapke order par ek urgent note bhi add kar deta hoon.",
+      "start": 154.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai sir, note add kar dijiye please. Aur kuch karna padega kya mujhe?",
+      "start": 161.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi, bas aap apna phone on rakhiyega kyunki delivery agent ka call aa sakta hai kisi bhi samay.",
+      "start": 169.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay sir, main dhyan rakhungi.",
+      "start": 177.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine note update kar diya hai. Kya main aapki kuch aur sahayata kar sakta hoon?",
+      "start": 184.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha, thank you.",
+      "start": 191.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho.",
+      "start": 197.0
+    }
+  ]
+}

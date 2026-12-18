@@ -1,0 +1,121 @@
+{
+  "call_id": "call_123",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart mein aapka swagat hai, main Riya hoon, main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta, haan ji, maine ek mixer grinder order kiya tha, uski refund ka status dekhna tha.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main check kar leti hoon. Aap apna registered phone number ya order ID bata sakte hain?",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 7 3 8 6 6.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji. 7 3 8 6 6 order ID hai. Ek minute dijiye, main system mein check karti hoon.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, aaram se kijiye, koi jaldi nahi hai.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, ye order mixer grinder ka tha, amount 3,999 rupaye tha, jo ki aapne cancel kar diya tha pichle hafte.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, wahi cancel kiya tha kyunki delivery bahut late ho rahi thi, par abhi tak bank mein paisa nahi aaya.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main dekh sakti hoon ki cancellation successful ho gaya tha, aur refund bhi process kar diya gaya hai hamari taraf se.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin beta mere account mein toh message nahi aaya, maine passbook bhi check karwayi thi kal.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main samajh sakti hoon aapki chinta. ShopKart ka standard refund policy 5 se 7 working days ka hota hai.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, toh kitne din aur lagenge? Aaj kitna din ho gaya hai?",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aaj paanchva working day hai sir. Toh shayad kal ya parso tak aapke account mein credit ho jana chahiye.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Agar nahi aaya toh phir kya karna padega? Mujhe thoda darr lagta hai online transactions se.",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bilkul chinta mat kijiye, aapka paisa safe hai aur hamare system mein refund initiated dikha raha hai.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar 7 din mein nahi aaya toh main dobara call kar sakta hoon na?",
+      "start": 123.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aap kabhi bhi call kar sakte hain. Aur main aapko ek complaint ticket number bhi de deti hoon taaki aapko tracking mein asani ho.",
+      "start": 132.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, ticket number de dijiye, woh theek rahega.",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-98421. Main repeat kar deti hoon, T-98421.",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, maine note kar liya hai, T-98421.",
+      "start": 156.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achhe. Kya main aapki kuch aur sahayata kar sakti hoon iske alawa?",
+      "start": 163.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, bas yahi pata karna tha. Bahut-bahut shukriya aapka.",
+      "start": 170.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya ShopKart mein call karne ke liye. Aapka din shubh ho, namaste.",
+      "start": 177.0
+    }
+  ]
+}

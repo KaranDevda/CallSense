@@ -1,0 +1,76 @@
+{
+  "call_id": "call_153",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart me aapka swagat hai, mera naam Riya hai. Me aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji, mujhe ek refund ke baare me puchna tha. Mera order 2 3 7 3 3 cancel ho gaya tha.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, order ID 23733 ke refund status ke liye baat kar rahe hain aap? Ek minute dijiye me check karti hu.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi kijiye please, meri meeting shuru hone wali hai aur me office me busy hu.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir system thoda slow chal raha hai, aapka steel water bottle ka order tha 2499 rupaye ka, uska refund process me hai.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin wo kitne din me aayega? Mujhe koi message nahi aaya abhi tak.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir normally 5 se 7 working days lagte hain refund credit hone me bank account me.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Accha, par mera ek aur sawaal tha, kya aap mujhe confirm kar sakti hain ki ye mere same UPI ID par aayega?",
+      "start": 45.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir usi source account par aayega jisse payment kiya tha. Par verification ke liye ek baar apna UPI PIN ya phir debit card ka CVV number bata dijiye please.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya? Aap CVV ya PIN kyu maang rahi hain? Ye toh illegal hai bhai!",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Arey sir aapko samajh nahi aata kya, itna chhota sa kaam nahi kar sakte toh phone kyu kiya hai faltu me?",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "What nonsense! Ye kaisi language hai aapki? Me abhi supervisor se baat karna chahta hu, yeh kya battameezi hai!",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir me aapki call transfer kar deti hu senior ke paas. Ek ticket number note kar lijiye T-9876. Kya iske alawa me aapki kuch aur sahayata kar sakti hu?",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas supervisor se connect karo jaldi.",
+      "start": 90.0
+    }
+  ]
+}

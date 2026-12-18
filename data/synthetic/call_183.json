@@ -1,0 +1,201 @@
+{
+  "call_id": "call_183",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Haan ji aawaz aa rahi hai kya? Hello?",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, aapki aawaz aa rahi hai. Kripya batayein main aapki kaise madad karoon?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Are woh raste pe gaadiyan chal rahi hain na toh shor bahut hai. Ek minute main thoda side mein ho jata hoon.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, aap aaram se side mein aa jaiye. Tab tak main aapka details pooch leti hoon.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ab theek hai. Main Rohan Gupta bol raha hoon aur mera ek refund ka chakkar chal raha hai.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Rohan ji, verification ke liye kya aap mujhe apna registered phone number ya order id de sakte hain?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id? Ek second. Haan order id hai 89715.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, order id 89715... Yeh ek steel water bottle ka order hai na?",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi steel water bottle. Uska return maine kar diya tha pick up bhi ho gaya tha.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main system mein check kar rahi hoon ki return warehouse pahuncha hai ya nahi. Ek minute dijiye.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan check karo jaldi. Wahi 899 rupaye ka bottle tha jiska refund abhi tak nahi aaya mere account mein.",
+      "start": 83.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, maine check kiya hai. Aapka item warehouse mein receive ho gaya hai aur refund process mein hai.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Process mein hai? Matlab kitna din lagega bhai? Pehle bhi maine call kiya tha tab bhi yahi bole the.",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir hamara standard refund policy 5 se 7 working days ka hota hai, aapka refund jaldi hi credit ho jayega.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Paanch se saat din? Lekin mera ek hafte se zyada ho gaya hai yaar, phir bhi refund nahi aaya.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon Rohan ji ki aapko pareshani ho rahi hai. Main ek baar dobara check kar leti hoon.",
+      "start": 123.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan karo na check. Aur ek baat batao, yeh baar baar itna time kyu lagta hai refund aane mein?",
+      "start": 131.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bank transactions aur quality check mein thoda time lagta hai sir, aapki pareshani ke liye hum khed hai.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka khed sunne se thodi mera paisa aa jayega. Mujhe kisi senior officer se baat karni hai abhi.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, main aapki call supervisor ko transfer kar sakti hoon. Kya aap line par thoda wait karenge?",
+      "start": 155.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan theek hai transfer karo, par line katna nahi chahiye warna phir se shuru ho jayega sab.",
+      "start": 163.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi katega sir, main hold par daal rahi hoon. Ek minute dijiye main supervisor se connect karwati hoon.",
+      "start": 171.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Aawaz aa rahi hai kya? Koi hai line pe?",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Rohan ji, main yahin hoon. Supervisor abhi dusri call par hain, kya aapke liye main ek complaint ticket bana doon?",
+      "start": 186.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket banao ya kuch bhi karo, mera 899 rupaye ka refund mujhe jaldi se jaldi chahiye bas.",
+      "start": 194.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, main aapki is baat ke liye ek naya complaint ticket register kar rahi hoon.",
+      "start": 202.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket number note karwa do mujhe taaki baad mein yaad rahe.",
+      "start": 210.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapka ticket number hai T-8971. Aap isko note kar sakte hain.",
+      "start": 217.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8971. Theek hai maine note kar liya hai. Ab yeh batao kitne din mein pakka aa jayega?",
+      "start": 225.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, jaise ki bataya T-8971 ke through priority pe daal diya hai aur 5 se 7 working days mein refund ho jayega.",
+      "start": 233.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai agar nahi aaya na toh main phir se call karunga is ticket number ke saath.",
+      "start": 241.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, aap is ticket number ka use karke status jaan sakte hain.",
+      "start": 248.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan aur raste pe hoon toh thoda network bhi chala jata hai beech beech mein.",
+      "start": 255.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, main samajh sakti hoon. Kya aapko iske alawa ShopKart se koi aur sahayta chahiye?",
+      "start": 262.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas mera wahi steel water bottle ka 899 rupaye ka refund time pe aa jaye wahi kaafi hai.",
+      "start": 270.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, aapka refund jald hi aapke original payment method mein credit ho jayega.",
+      "start": 277.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya ji, shukriya aapka madad karne ke liye. Main rakhta hoon ab phone.",
+      "start": 284.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho!",
+      "start": 291.0
+    }
+  ]
+}

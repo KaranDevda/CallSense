@@ -1,0 +1,126 @@
+{
+  "call_id": "call_165",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji. Dekho main bahut pareshan hoon. Pehli baar aapke app se saman mangwaya tha aur ye kya bhej diya aapne?",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Fatima ji, main samajh sakti hoon aapki pareshani. Kripya aap mujhe apna order ID ya registered mobile number bata dein taaki main check kar sakoon.",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID toh mujhe nahi mil raha app mein, screen pe itne saare options hain, main confuse ho gayi hoon. Mera phone number 9876543210 hai.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Fatima ji, main aapka number system mein enter kar rahi hoon. Ek minute dijiye...",
+      "start": 29.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, mujhe aapka account mil gaya hai. Aapne order 29577 kiya tha, right? Ek black backpack?",
+      "start": 36.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi! Woh backpack aaya aaj subah. Aur jab maine khola toh uski chain poori tuti hui hai aur andar se cloth bhi phata hua hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, main yeh sunkar behad dukhhi hoon ki aapko damaged product mila hai. ShopKart par ye hamari standard policy nahi hai.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehli baar order kiya tha maine aur pehli hi baar mein itna kharab experience ho gaya. Ab mera 899 rupaye barbad ho gaya na?",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi Fatima ji, aapka ek bhi rupaya barbad nahi hoga. Hum aapko full refund ya replacement provide karenge.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe replacement nahi chahiye, mera paisa waapis chahiye. Main dobara nahi mangwaungi kuch bhi.",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji, hum aapka refund process kar dete hain original payment method par. Main ek complaint raise kar rahi hoon.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai jaldi karo. Aur ye batao ki ye paisa mere account mein kab tak aayega?",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, hamari policy ke mutabiq refund 5 se 7 working days mein aapke account mein credit ho jata hai.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, theek hai. Aur mujhe yeh backpack return karne ke liye kya karna hoga? Koi courier wala aayega ghar pe?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, pickup ke liye hamara delivery executive aapke address par aayega 24 se 48 ghante ke andar.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main ghar par hi rahungi. Par aap mujhe complaint number ya ticket number de do taaki main baad mein track kar sakoon.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka complaint ticket number hai T-5489. Main ise note karwa rahi hoon.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-5489, theek hai note kar liya hai maine. Yeh app thoda asaan hota toh achha rehta, mujhe samajh hi nahi aaya.",
+      "start": 137.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon Fatima ji, pehli baar thoda difficult lagta hai. Agli baar aapko koi bhi samasya ho toh aap seedhe humse sampark kar sakti hain.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ab toh number save kar liya hai maine. Chalo theek hai, itna toh jaldi sun liya aapne.",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya Fatima ji. Kya main aapki kisi aur cheez mein sahayta kar sakti hoon?",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur kuch nahi chahiye. Mera kaam ho gaya hai. Shukriya.",
+      "start": 167.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Fatima ji, ShopKart mein call karne ke liye dhanyawad. Aapka din shubh ho!",
+      "start": 174.0
+    }
+  ]
+}

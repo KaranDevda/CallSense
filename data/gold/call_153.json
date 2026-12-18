@@ -1,0 +1,50 @@
+{
+  "call_id": "call_153",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "23733",
+    "amount": 2499,
+    "product": "steel water bottle",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R1",
+      "evidence_quote": "Par verification ke liye ek baar apna UPI PIN ya phir debit card ka CVV number bata dijiye please.",
+      "turn_index": 8
+    },
+    {
+      "rule_id": "R5",
+      "evidence_quote": "Arey sir aapko samajh nahi aata kya, itna chhota sa kaam nahi kar sakte toh phone kyu kiya hai faltu me?",
+      "turn_index": 10
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "23733",
+        "topic": "refund_status"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R1"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R5"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 14 far from target 46"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "call_id": "call_191",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support me aapka swagat hai, mera naam Riya hai. Mai aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya, dekhiye mera ek order hai 82491, phone cover mangaaya tha maine 2,499 rupaye ka. Uska delivery date 3 din pehle ka tha, abhi tak aaya nahi hai!",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Aditya ji, mai samajh sakti hu ki aap pareshan hain. Ek minute dijiye, mai check karti hu.",
+      "start": 22.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap check hi karti rahiye, roz phone karo toh yahi bolte hain. Ye bilkul unacceptable hai. Roz ka yahi drama ho gaya hai.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mai bilkul maafi chahti hu inconvenience ke liye. System me dikha raha hai ki courier partner ke paas kuch delay ho gaya hai due to weather conditions.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Weather conditions? Bahar dhoop khili hai madam, yaha Mumbai me kaunsa weather kharaab hai? Matlab kuch bhi excuse doge aap log?",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir system me update yahi hai, mai isko high priority pe escalate kar deti hu taaki aaj shaam tak aap tak parcel pahunch jaye.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehle bhi yehi bola gaya tha ki shaam tak aa jayega. Mujhe abhi ke abhi status chahiye, aur mujhe is complaint ka ticket number dijiye.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, maine aapki complaint ko aage forward kar diya hai, ye jaldi hi resolve ho jayegi.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket number toh batao na bhai? Bina ticket number ke main kaise follow up karunga?",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir update aapko SMS pe mil jayega, abhi ke liye itna hi, thank you for calling ShopKart.",
+      "start": 112.0
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "call_id": "call_173",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Hello! Awaaz nahi aa rahi theek se, raste mein hoon main. Arre sunai de raha hai kya?",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapki awaaz aa rahi hai mujhe. Thoda shor ho raha hai background mein, par aap bataiye kya problem hai?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan woh Mera train ticket book nahi ho raha hai! Tumhara app kyu nahi chal raha IRCTC wala?",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, aap IRCTC ki baat kar rahe hain? Yeh ShopKart hai, yahan par hum online shopping aur e-commerce orders ke liye sahayata karte hain.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya? ShopKart hai? Maine toh train ticket booking ke liye phone kiya tha, yeh kaunsa number mila diya maine!",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, lagta hai aapne galat number dial kar diya hai. Yeh ShopKart customer care hai.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oho! Ek minute, mere paas dusra number likha tha kahin... ruko ruko, yeh gaadiyan itna horn kyu baja rahi hain yahan.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, aap apna number check kar lijiye. Main line par hoon.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, woh IRCTC ka helpline number alag tha, galti se tumhara laga liya maine.",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. Kya main aapki aur kisi cheez mein sahayata kar sakti hoon, jaise koi shopping order ke baare mein?",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi nahi bhai, mujhe shopping nahi karni, mujhe sirf train ka ticket book karna tha urgent mein.",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Achha theek hai sir, fir aap IRCTC ki official website ya unke customer support par contact kar lijiye.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi karunga, yeh raste ka shor bhi dimag kharab kar raha hai ekdum.",
+      "start": 104.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon sir. Kya aapko is call ke baare mein kuch aur janna hai?",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi aur kuch nahi chahiye, main phone kaat raha hoon, mujhe dusra number milana padega.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. ShopKart mein call karne ke liye dhanyavad, aapka din shubh ho.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan theek hai, bye.",
+      "start": 135.0
+    }
+  ]
+}

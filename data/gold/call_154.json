@@ -1,0 +1,26 @@
+{
+  "call_id": "call_154",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "21018",
+    "amount": 1599,
+    "product": "backpack",
+    "callback_time": "day after tomorrow at 10 am",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "day after tomorrow at 10 am"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "callback_time phrase not found verbatim"
+  ]
+}

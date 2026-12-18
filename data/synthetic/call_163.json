@@ -1,0 +1,191 @@
+{
+  "call_id": "call_163",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai, mera naam Riya hai, mai aapki kya sahayta kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am Sneha Iyer. I placed an order for a mixer grinder, order id is 43896, total amount was 499 rupaye. I need to change the delivery address immediately.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sneha ji, mai samajh sakti hu ki address change karna zaroori hai. Order ID 43896 aur amount 499 rupaye confirm karne ke liye shukriya.",
+      "start": 17.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, please update it to my new office address in Bangalore. Old address pe koi nahi hai.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye Sneha ji, mai system me check karti hu ki kya order dispatch ho chuka hai ya nahi.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Quickly check karo, mujhe baar baar call nahi karna padna chahiye.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, mai check kar rahi hu. Aapka order 43896--",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, mixer grinder wala order.",
+      "start": 46.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, maine details dekh li hain. Aapka ye order 499 rupaye ka hai. System me dikha raha hai ki ye already warehouse se ship ho chuka hai.",
+      "start": 53.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shipped? How can it be shipped already? Main to ek ghante pehle hi order ki thi!",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maaf kijiye Sneha ji, hamari processing bahut fast hoti hai isliye order jaldi dispatch ho jata hai.",
+      "start": 67.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fast processing ka ye matlab nahi ki customer ko inconvenience ho. Can you intercept the courier guy?",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek second dijiyega, mai delivery partner se connect karne ka option dekhti hu.",
+      "start": 81.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, please do something. Office address pe deliver karwana hi padega.",
+      "start": 87.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sneha ji, maine check kiya hai. Kyunki order out for delivery nahi hai, balki transit me hai, isliye hum beech raste me address modify nahi kar sakte.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "This is ridiculous. Ek simple address change ke liye itna bada issue?",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Mai aapki frustration samajh sakti hu ma'am, par courier partner ki policy ke hisab se in-transit package ka address change karna allowed nahi hota hai.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh ab mai kya karu? Gharelu address pe koi nahi hai receive karne ke liye.",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, jab delivery executive aapko call karega jab wo delivery location pe pahunchega, toh aap unse baat kar sakti hain.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wo toh mera purana address hoga na! Wahan koi nahi milega.",
+      "start": 131.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap unhe bol sakti hain ki package next day reschedule kar dein ya fir aapke paas delivery boy ka direct number bhi aa jayega jab wo out for delivery hoga.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine, tabhi coordinate karna padega matlab. Can you at least add a delivery note?",
+      "start": 146.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, mai system me delivery note update kar deti hu ki customer ne address update karne ko bola tha par transit ki wajah se nahi ho paya.",
+      "start": 154.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, note daal do ki delivery executive mujhe call kar le pehle.",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, maine delivery instructions me add kar diya hai ki delivery boy aapko pehle call karega.",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur haan, iska koi extra charge toh nahi lagega na rescheduling ka?",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi Sneha ji, rescheduling ka koi extra charge nahi lagega, ye bilkul free hai.",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, kam se kam itna toh kiya aapne.",
+      "start": 187.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka feedback hamare liye bahut zaroori hai. Kya mai iske liye ek complaint ticket generate kar du taaki aapke paas record rahe?",
+      "start": 195.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, ticket number de dijiye.",
+      "start": 200.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye, mai ticket create kar rahi hu.",
+      "start": 206.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay.",
+      "start": 210.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka complaint ticket number T-1162 generate ho gaya hai. Aap ise note kar sakti hain.",
+      "start": 217.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1162, got it.",
+      "start": 222.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji. Kya mai aapki koi aur sahayta kar sakti hu?",
+      "start": 228.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi Riya, filhal itna hi kafi hai. Thank you.",
+      "start": 234.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye dhanyawad, aapka din shubh ho.",
+      "start": 240.0
+    }
+  ]
+}

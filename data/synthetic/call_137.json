@@ -1,0 +1,181 @@
+{
+  "call_id": "call_137",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, thank you for calling ShopKart customer support. My name is Riya, how can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. I received my order today, a bedsheet set, and it looks like it was used as a rag in a workshop before being packed.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry to hear that you received a damaged product, Ms. Joshi. Let me check the details for you right away.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please do. The order id is 57966, by the way.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for providing the order id. Could you please confirm your registered phone number for verification purposes?",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "It is 9876543210.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Kavita ji. I have pulled up your order 57966 for the bedsheet set amounting to 499 rupaye.",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That is correct. 499 rupees for a piece of cloth with grease stains and a tear. Impressive quality control you have there.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I sincerely apologize for this experience. We take quality very seriously. Could you please share what is wrong with the bedsheet set?",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I literally just told you—grease stains and a tear. Did you not hear me the first time?",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Apologies, Kavita ji, I have noted that down. Grease stains and a tear on the bedsheet set.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Brilliant. Now, do I need to perform a ritual, or can we proceed with a replacement or refund?",
+      "start": 77.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You do not need to worry, I can help you with a return and refund for this item.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wonderful. And how long will this bureaucratic masterpiece take?",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Once the item is picked up and inspected at our warehouse, the refund will be processed according to our standard policy.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Which is?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The refund takes 5 to 7 working days to reflect in your original payment method.",
+      "start": 111.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, 5 to 7 working days. Fair enough.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am raising a formal complaint ticket for this issue so our quality team can investigate the vendor.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please do. They clearly need some investigation.",
+      "start": 132.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Your complaint ticket number is T-84920. Please note it down for future reference.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-84920. Got it.",
+      "start": 146.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have also scheduled a pickup for the damaged bedsheet set. Our delivery executive will come to your address tomorrow between 10 AM and 1 PM.",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Tomorrow morning works. Will they call before coming?",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, the delivery partner will call you thirty minutes prior to arrival.",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Good. Anything else I need to keep ready? The original packaging? The tear-stained evidence?",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Just keep the product packed as securely as possible along with all its accessories if any.",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright.",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have successfully initiated the return request against order 57966.",
+      "start": 194.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fingers crossed the replacement or refund actually arrives this century.",
+      "start": 201.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I assure you it will be handled promptly, Kavita ji.",
+      "start": 208.0
+    },
+    {
+      "speaker": "customer",
+      "text": "We shall see.",
+      "start": 215.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can assist you with today?",
+      "start": 221.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that covers my daily dose of online shopping tragedy. Thanks for your help.",
+      "start": 228.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for contacting ShopKart, Kavita ji. Have a wonderful day ahead!",
+      "start": 235.0
+    }
+  ]
+}

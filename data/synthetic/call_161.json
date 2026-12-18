@@ -1,0 +1,221 @@
+{
+  "call_id": "call_161",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart customer support, my name is Amit. How can I help you today ma'am?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit, I am Ananya Das. I am very confused about my app and my mixer grinder order. It was for 2 9 9 rupaye.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ah yes ma'am, I can see your mixer grinder order 65345 right here in our system for 299 rupaye.",
+      "start": 22.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, you checked my order without asking my phone number or anything? Is that safe?",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, no problem at all, I have your file open right in front of me now. What is your exact confusion with the app?",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "The app is showing so many confusing buttons and I don't know where my delivery status is.",
+      "start": 59.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry Ananya ji, I will guide you step by step through the ShopKart app interface so you never feel confused again.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay thank you, because this is my very first time shopping online and everything looks so complicated.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand ma'am. First time online shopping can be tricky, but ShopKart is very easy once you learn it.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "So where should I click on my home screen to see my mixer grinder status?",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "On your home screen, just look at the bottom right corner where you see the profile icon or menu button.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay I tapped that. Now a new page has opened with many options like My Orders, My Wishlist, and Help.",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Perfect ma'am. Now you just need to tap on 'My Orders' and all your recent purchases will be displayed.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Done! I see order number 65345 listed there. It says out for delivery.",
+      "start": 155.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, exactly! That means your mixer grinder is reaching your address very soon today.",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh that is wonderful news. But I also wanted to raise a complaint about how some previous things worked.",
+      "start": 180.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ohh, what happened ma'am? Please tell me so I can log a formal complaint for you right now.",
+      "start": 192.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Well, earlier today when I was clicking around, another agent was rude to me on chat support.",
+      "start": 204.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry to hear that Ananya ji. That is definitely not the standard we follow at ShopKart.",
+      "start": 216.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it made me feel very upset since I am new to all of this.",
+      "start": 228.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration ma'am. I am raising a formal complaint ticket for this behavior right now.",
+      "start": 240.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you Amit. Will I get a ticket number for tracking this complaint?",
+      "start": 252.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes of course ma'am. Your complaint ticket number is T-1234. Please note it down.",
+      "start": 264.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Got it, T-1234. I have written it down in my notebook.",
+      "start": 276.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Great. That ticket will be reviewed by our internal quality team within twenty four hours.",
+      "start": 288.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, that sounds fair. Is there any other place in the app I should know about?",
+      "start": 300.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You can also check the 'Help Center' tab if you face any issues with returns or replacements later.",
+      "start": 312.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, I see the Help Center tab right below My Orders.",
+      "start": 324.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Fantastic ma'am. You are learning the app very fast for your first time.",
+      "start": 336.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you to you too Amit, you explained everything so patiently.",
+      "start": 348.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It is my pleasure ma'am, helping our customers is my primary duty.",
+      "start": 360.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I will wait for my mixer grinder delivery now since it is out for delivery.",
+      "start": 372.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, our delivery executive might call you if he cannot locate your exact house number.",
+      "start": 384.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I will keep my phone right next to me so I do not miss his call.",
+      "start": 396.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Very wise decision ma'am.",
+      "start": 408.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Is there anything else I need to do from my side regarding the order?",
+      "start": 420.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No other action is required from your side right now.",
+      "start": 432.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay excellent. I am feeling much more confident about using ShopKart now.",
+      "start": 444.0
+    },
+    {
+      "speaker": "agent",
+      "text": "We are always here to support you whenever you feel stuck.",
+      "start": 456.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That is very reassuring to hear.",
+      "start": 468.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today ma'am?",
+      "start": 480.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No Amit, that covers all my questions and doubts for today.",
+      "start": 492.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for shopping with ShopKart, have a wonderful day ahead ma'am!",
+      "start": 504.0
+    }
+  ]
+}

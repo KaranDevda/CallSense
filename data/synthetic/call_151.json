@@ -1,0 +1,131 @@
+{
+  "call_id": "call_151",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta, woh meri beti ne na online kuch order kiya tha. Uska kuch pta nahi chal raha, roz phone karke mujhe pareshaan karti hai.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main samajh sakti hoon. Kya aap mujhe apna registered mobile number ya order ID bata sakti hain?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID? Beta mere paas woh kuch 4 8 2 1 wala number hai, ya shayad yeh bijli ka bill hai. Ek minute main dekhti hoon.",
+      "start": 22.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi, aap aaram se check kar lijiye. Main line par hoon.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeh message kiska hai... Acha beta, yeh toh koi 'Bijli Vitran Nigam' ka message lag raha hai, 4821 toh meter reading hai.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, achha ji. To kya yeh ShopKart ka order nahi hai?",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wohi toh main soch rahi hoon! Beti ne bola tha ki Flipkart ya Amazon se kuch mangwaya hai, ya shayad kisi aur app se.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main aapko bata doon ki yeh ShopKart customer care line hai. Agar aapka order kisi aur company ka hai, to hum yahan se check nahi kar payenge.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oho! Mujhe laga yeh sab ek hi jagah hota hai. Woh mera pota bol raha tha ki sab yahi se aata hai.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ji, ShopKart ek alag e-commerce platform hai. Aapko apne pota ya beti se confirm karna chahiye ki unhone kis app par order kiya tha.",
+      "start": 73.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sahi keh rahi ho beta. Main abhi usko phone lagati hoon. Par ek baat batao, tumhara company ka naam kya bataya?",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Hamara naam ShopKart hai ji.",
+      "start": 85.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha ShopKart... matlab yeh woh nahi hai jahan se kapde aate hain saste mein?",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kapde bhi milte hain humare yahan, par aapko pehle order number dekhna hoga ki woh hamare platform ka hai ya nahi.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, woh mere phone mein ek aur message hai. Dekhu zara... isme likha hai 'Your order has been shipped by Myntra'. Yeh Myntra kya hota hai?",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, Myntra ek alag company hai. Woh hamare under nahi aati.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hay Ram! Kitne saare naam hain aajkal. Mujhe to kuch samajh nahi aata. Pehle ke zamane mein dukaan pe jaake le aate the, sab aasan tha.",
+      "start": 122.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapki pareshani, dadi ji. Lekin aapko Myntra ke customer care par call karna padega iske liye.",
+      "start": 130.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, wahi karna padega lagta hai. Tumhara number kahan se mila mujhe... haan, pota bol raha tha ki koi bhi number mila do.",
+      "start": 138.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi ji. Kya main aapki aur koi sahayata kar sakti hoon ShopKart ke regarding?",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, jab humne yahan kuch mangwaya hi nahi, toh ShopKart se kya kaam. Main usko hi bolti hoon ki khud dekhe apna saman.",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji. Aapka din shubh ho.",
+      "start": 158.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Shukriya beta, itna samjhane ke liye. Ram Ram.",
+      "start": 163.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ram Ram ji. Bye.",
+      "start": 167.0
+    }
+  ]
+}

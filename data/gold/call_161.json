@@ -1,0 +1,30 @@
+{
+  "call_id": "call_161",
+  "intent": "complaint_about_agent",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "65345",
+    "amount": 299,
+    "product": "mixer grinder",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Ah yes ma'am, I can see your mixer grinder order 65345 right here in our system for 299 rupaye.",
+      "turn_index": 2
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

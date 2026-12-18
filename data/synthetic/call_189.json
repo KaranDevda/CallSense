@@ -1,0 +1,151 @@
+{
+  "call_id": "call_189",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Riya. How can I help you today, sir?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am very anxious right now. My order just arrived and the steel water bottle is completely damaged. The outer box was smashed.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am so sorry to hear that your steel water bottle reached you in a damaged condition, sir. Don't worry, I will check this right away for you.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you. The order id is 11513 and the amount paid was 2499 rupaye.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing that, sir. Let me pull up order number 11513 in our system. Please give me one small moment.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, take your time. I just need a replacement or refund sorted quickly because it was meant to be a gift.",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the details now on my screen. To verify your account securely, could you please confirm the registered mobile number linked with your ShopKart profile?",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it is 9876543210.",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for the confirmation, Mr. Arjun Reddy. I have verified your account successfully.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Now what is the next step for this damaged item?",
+      "start": 76.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Since it is a damaged product, we need to register a formal complaint ticket so our quality team can look into it.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, please go ahead and raise it.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have successfully created your complaint ticket. The ticket number is T-8842. Please note it down.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8842, got it. Will I need to send photos of the bottle?",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes sir, you will receive a link via SMS and email within the next ten minutes where you can upload photos of the damaged steel water bottle.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Understood. Once I upload the photos, how long does the pickup take?",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Our courier partner will pick up the damaged item within 48 hours of photo verification.",
+      "start": 135.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And when will my 2499 rupaye be refunded back to my source account?",
+      "start": 144.0
+    },
+    {
+      "speaker": "agent",
+      "text": "According to our policy, once the item is picked up and inspected at our warehouse, the refund will be processed within 5 to 7 working days.",
+      "start": 153.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That sounds fair. I appreciate you handling this so professionally.",
+      "start": 162.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are very welcome, sir. We always want to ensure our frequent buyers have a smooth experience.",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Is there anything else I need to do from my end right now?",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No other action is needed right now except uploading the pictures once you get the link.",
+      "start": 186.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, I will keep an eye out for the SMS.",
+      "start": 194.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Perfect. Your ticket T-8842 is active and tracking your request.",
+      "start": 202.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you for your help today, Riya.",
+      "start": 210.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, sir. Is there anything else I can assist you with today?",
+      "start": 218.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that's all. Have a good day.",
+      "start": 226.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, sir. Have a wonderful day ahead, goodbye!",
+      "start": 234.0
+    }
+  ]
+}

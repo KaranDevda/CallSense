@@ -1,0 +1,33 @@
+{
+  "call_id": "call_160",
+  "intent": "address_change",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "26981",
+    "amount": 899,
+    "product": "bluetooth speaker",
+    "callback_time": "kal shaam 6 baje",
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "26981",
+        "topic": "address_change"
+      }
+    },
+    {
+      "tool": "schedule_callback",
+      "key_args": {
+        "callback_time": "kal shaam 6 baje"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "callback_time phrase not found verbatim"
+  ]
+}

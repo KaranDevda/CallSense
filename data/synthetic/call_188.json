@@ -1,0 +1,71 @@
+{
+  "call_id": "call_188",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "नमस्कार ShopKart कस्टमर केयर से मैं रिया बोल रही हूँ, आपकी क्या सहायता कर सकती हूँ?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "नमस्ते रिया जी, मैं Aarav Mehta बोल रहा हूँ। मेरा एक ऑर्डर था mixer grinder का, order number 69477, uska refund abhi tak nahi aaya hai.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "जी Aarav जी, मैं check kar leti hoon. Ek minute dijiye please.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan ji, jaldi kijiye thoda, main meeting mein hu.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, system mein thoda slow chal raha hai, main details fetch kar rahi hoon 69477 ke liye.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, 1599 rupaye ka amount tha, woh kab tak aayega bataiye.",
+      "start": 43.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main dekh paa rahi hoon, aapka 1599 rupaye ka refund process mein hai.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin pehle jo ticket banaya tha T-1187, usme toh bol rahe the ki jaldi aayega.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji T-1187 open ticket hai, aur aapka refund 5 se 7 working days mein aapke source account mein credit ho jayega.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha, lekin mujhe confirm date chahiye, kya aap mujhe call back kar sakti hain?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, main parसों सुबह 10 बजे aapko callback kar doongi.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, dhanyawad.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, thank you for calling ShopKart.",
+      "start": 102.0
+    }
+  ]
+}

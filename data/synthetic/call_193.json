@@ -1,0 +1,121 @@
+{
+  "call_id": "call_193",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai, mera naam Pooja hai, mai aapki kya sahayta kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye Pooja ji, mai bahut hurry me hu, mera order 45108 kyu nahi aaya abhi tak?",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, mai aapki problem samajh sakti hu, order 45108 ke baare me check kar leti hu, ek minute dijiye.",
+      "start": 20.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arey fast kijiye please, last 3 days se 'out for delivery' dikha raha hai par bluetooth speaker mila nahi.",
+      "start": 29.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, system me thoda delay show ho raha hai delivery partner ki taraf se, courier boy ka number du kya?",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Number dekar mai kya karu? Mujhe order chahiye ya fir mera paisa 649 rupaye refund kijiye abhi.",
+      "start": 47.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maaf kijiye Ma'am, on the spot refund nahi ho sakta, pehle package trace karna padega.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Trace kya karna hai? Roz yahi bolte ho aap log. Mujhe mera item aaj hi chahiye.",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji mai samajhti hu aapka frustration, par courier hub me kuch issue lag raha hai.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Issue se mujhe kya matlab? Aapka website pe delivery date 18th likha tha.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, committed date nikal gayi hai, iske liye hume khed hai.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Khed se ghar nahi chalta, mere friends ki party hai aaj aur speaker nahi aaya.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, party ke liye chahiye tha... let me check agar koi priority delivery ho sake toh.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jo karna hai jaldi karo, mere paas aur time nahi hai lambi baat karne ka.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, maine local hub ko high priority ticket raise kar diya hai, jiska ticket number T-1192 hai.",
+      "start": 122.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1192 theek hai, par kab tak milega kuch toh exact time batao.",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Courier delivery executive se baat karke hum aapko kal shaam 6 baje callback karenge.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kal shaam? Itna late? Thik hai jo bhi hai, jaldi resolve karo isko.",
+      "start": 147.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Ananya ji, aapka ye issue priority pe solve ho jayega.",
+      "start": 155.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, dekhte hain. Bye.",
+      "start": 162.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye dhanyawad, kya mai aapki koi aur sahayta kar sakti hu?",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi, bye.",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, aapka din shubh ho.",
+      "start": 185.0
+    }
+  ]
+}

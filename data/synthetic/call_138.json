@@ -1,0 +1,101 @@
+{
+  "call_id": "call_138",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer care, mera naam Riya hai, main aapki kya help kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello maam, yaar mera ek refund ka status pata karna tha, bohot din ho gaye.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main check kar leti hoon. Aap apna registered mobile number ya order ID bata sakte hain please?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 1 2 5 5 3.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you. Ek minute dijiye, main system mein check kar rahi hoon aapka order number 12553.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, aaram se check karo.",
+      "start": 34.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Rahul ji, aapka yeh order ek steel water bottle ke liye tha na, jo 3999 rupaye ka tha?",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, wahi wala. Uska return pick up ho gaya tha last week hi.",
+      "start": 47.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haanji, main dekh sakti hoon ki aapka return warehouse mein receive ho gaya hai aur quality check bhi pass ho gaya hai.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "To fir paisa abhi tak bank mein kyun nahi aaya?",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, hamari policy ke hisaab se refund process hone mein 5 se 7 working days lagte hain after QC pass.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, matlab kitna din aur wait karna padega?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aaj 4th working day hai sir, toh aapko kal ya parso tak amount mil jana chahiye apne original payment method mein.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Accha theek hai, agar uske baad bhi nahi aaya toh kya karu?",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Wese toh aa jayega sir, but agar nahi aaye toh aap dobara call kar sakte hain aur yeh ticket reference number note kar lijiye, T-9842.",
+      "start": 97.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-9842, right? Got it.",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul. Iske alawa main aapki koi aur help kar sakti hoon kya aaj?",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi maam, bas yahi pata karna tha. Thank you so much.",
+      "start": 115.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Most welcome sir, ShopKart choose karne ke liye thank you. Have a nice day!",
+      "start": 121.0
+    }
+  ]
+}

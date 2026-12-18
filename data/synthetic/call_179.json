@@ -1,0 +1,141 @@
+{
+  "call_id": "call_179",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support se Amit baat kar raha hoon. Main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste bhaiya. Main Ananya Das bol rahi hoon. Mera ek order tha, bedsheet set ka, order number 93157. Uspar payment kat gaya tha mera 649 rupaye lekin order fail ho gaya lagta hai.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, aapka bedsheet set ka order id 93157 aur amount 649 rupaye ka jo payment failure hua hai, usko main check kar leta hoon system mein.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, jaldi dekhiye na. Mera shop hai, mujhe customer ko dena tha ye stock, mere paise atak gaye hain beech mein.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakta hoon ma'am, ek minute dijiye main detail nikalta hoon.",
+      "start": 24.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, dekhiye.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yahan system mein show ho raha hai ki aapka transaction bank level pe fail hua tha lekin hamare paas amount debit ka update nahi aaya hai.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre sir, mere account se message aa gaya hai ki 649 rupaye cut gaye hain. Phir aap kaise bol rahe hain ki update nahi aaya?",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap pareshan mat hoiye ma'am, agar bank se paisa kata hai toh woh automatically 5 se 7 working days mein aapke account mein refund ho jayega.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin mujhe ye order chahiye tha, mera bedsheet set ka booking kyon nahi hua phir? Mujhe dobara order karna padega kya?",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji agar stock available hai toh aap naya order place kar sakti hain, purana payment toh reverse ho jayega.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pichhla paisa wapas aane mein 5-7 din lagega aur main abhi phir se doosra payment karun? Mera to capital block ho jayega na.",
+      "start": 69.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki baat samajh sakta hoon ma'am, par payment gateway ki yehi policy hoti hai.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapki policy theek hai par mera nuksan ho raha hai na. Kuch toh jaldi kijiye iska.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek kaam karte hain ma'am, main iske liye ek complaint ticket register kar deta hoon jisse hamara backend team isko verify kar lega.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please kijiye, aur mujhe ticket number bhi de dijiye.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aapka complaint ticket number hai T-1178.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1178, theek hai note kar liya maine. Ye kitne din mein solve hoga?",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Iska resolution aapko kal shaam 6 baje tak mil jayega ma'am.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aur callback aayega na mere paas?",
+      "start": 119.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji kal shaam 6 baje hamari team aapko call karke update degi.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, ummeed hai jaldi ho jayega.",
+      "start": 131.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul ma'am, aapki puri sahayata ki jayegi.",
+      "start": 137.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, aur kuch nahi chahiye abhi.",
+      "start": 143.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aur kuch help kar sakta hoon aapki?",
+      "start": 149.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi.",
+      "start": 155.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho.",
+      "start": 161.0
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "call_id": "call_196",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care mein aapka swagat hai. Mera naam Pooja hai, main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta, main Arjun Reddy bol raha hoon. Maine apne bete ke liye ek saman mangwaya tha, par payment cut gaya aur order nahi hua.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Arjun ji, main samajh sakti hoon aapko pareshani hui hai. Aap please mujhe apna order id bataiye.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id toh beta mujhe yaad nahi hai theek se, mere bete ne bataya tha... ek minute main diary dekhta hoon.",
+      "start": 19.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, aapka order number 15663 hai na? Main check kar leti hoon aapka mixer grinder wala order.",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, wahi hai 15663. Aapko kaise pata chala beta?",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir system mein aapka number registered hai toh show ho gaya. Aapka 1599 rupaye ka amount deduct hua hai bank se.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan utna hi paisa kata hai. Abhi tak refund nahi aaya hai aur na order confirm hua.",
+      "start": 45.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main check kar rahi hoon. Yeh payment gateway pe fail ho gaya tha transaction.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir mera paisa kab wapas milega beta? Bahut chinta ho rahi hai.",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap chinta mat kijiye Arjun ji, ShopKart ka refund policy 5 se 7 working days ka hota hai.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, 5 se 7 din lag jayenge? Theek hai, main wait kar lunga.",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, automatic refund process mein hai, aapke original payment source pe aa jayega.",
+      "start": 77.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, bas paisa wapas aa jaye toh bohot hai.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, main iske liye ek complaint ticket bhi generate kar deti hoon. Aapka ticket number hai T-8821.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8821, theek hai, main note kar leta hoon.",
+      "start": 97.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan sir, aur kuch madad chahiye aapko?",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, bas itna hi tha. Shukriya aapka.",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi shukriya ShopKart call karne ke liye. Aapka din shubh ho!",
+      "start": 115.0
+    }
+  ]
+}

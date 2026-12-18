@@ -1,0 +1,42 @@
+{
+  "call_id": "call_178",
+  "intent": "payment_failure",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "12206",
+    "amount": 1599,
+    "product": "steel water bottle",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R5",
+      "evidence_quote": "Sir, payment failed hua to isme hamari koi galti nahi hai, bank ka server kharab hoga toh hum kya karein, thoda dimag lagaya karo.",
+      "turn_index": 8
+    },
+    {
+      "rule_id": "R6",
+      "evidence_quote": "Complaint number ki koi zaroorat nahi hai, bas 5 se 7 working days wait karo paisa aa jayega.",
+      "turn_index": 12
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "12206",
+        "topic": "payment_failure"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R5"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

@@ -1,0 +1,131 @@
+{
+  "call_id": "call_184",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai, mera naam Riya hai, main aapki kya sahayta kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello didi, woh maine ek wireless earbuds order kiya tha kal, mujhe uska address change karwana hai yaar.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji bilkul, main aapka address change karwa sakti hu. Kya aap mujhe apna registered mobile number ya order ID bata sakti hain?",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 3 9 1 5 1.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Priya ji, order ID 39151 note kar liya maine. Yeh wireless earbuds ka order hai jo ki 1,299 rupaye ka hai.",
+      "start": 24.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wala. Mera hostel ka address diya tha, par ab main ghar ja rahi hu toh delivery wahan chahiye.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hu. Ek minute dijiye main check karti hu kya order abhi dispatch hua hai ya nahi.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aaram se dekho.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine check kiya hai Priya ji, yeh order abhi packed state me hai aur warehouse se dispatch nahi hua hai.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh great! Matlab address change ho jayega na?",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, kyunki order dispatch nahi hua hai isliye hum iska address update kar sakte hain current stage pe.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah yaar, bohot badiya. Naya address note kar lijiye fir.",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji boliye, naya address kya hai? Pura pin code ke sath bataiyega.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Flat number 4B, Greenwood Apartments, MG Road, near Central Mall, Bangalore, pin code 5 6 0 0 0 1.",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek baar address confirm kar leti hu. Flat number 4B, Greenwood Apartments, MG Road, near Central Mall, Bangalore, pin code 560001. Yahi hai na?",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ekdum correct hai.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine address update request system me daal di hai. Yeh address agle 24 ghante me fully reflect hone lagega aapke app par.",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sahi hai. Agar by chance mujhe cancel karke refund lena pada, toh kitna time lagega waise?",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Refunds normally take 5-7 working days and that the bank may sometimes show it slightly earlier, par abhi toh aapne address change karwaya hai toh cancel karne ki zarurat nahi padegi.",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan woh toh hai, main bas aise hi puch rahi thi information ke liye.",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul, aapka address successfully update ho gaya hai order 39151 ke liye.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you so much Riya ji, aapne jaldi se kaam kar diya mera.",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai Priya ji. Kya main aapki koi aur sahayta kar sakti hu aaj?",
+      "start": 156.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi kaam tha, thank you!",
+      "start": 163.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye dhanyawad, aapka din shubh rahe!",
+      "start": 170.0
+    }
+  ]
+}

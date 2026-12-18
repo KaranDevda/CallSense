@@ -1,0 +1,151 @@
+{
+  "call_id": "call_162",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapki sahayta ki wajah se hi mera dhandha kharab ho raha hai! Yeh kya mazak bana rakha hai aap logon ne?",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, main aapki pareshani samajh sakti hoon. Kripya aap mujhe thoda vistaar mein batayengi ki kya samasya aayi hai?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine apne shop ke liye wireless earbuds order kiye the order id 98601 par. Ek hafte pehle return kiya kyunki kharab piece bheja tha. Abhi tak mere 499 rupaye ka refund nahi mila!",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, main aapka order check kar leti hoon. Ek minute dijiye mujhe.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek minute, ek minute karke aapke log kitna time lete hain? Mera paisa phasa hua hai wahan par!",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, main bilkul samajh sakti hoon aapka gussa. Kya aap mujhe apna registered mobile number bata sakti hain taaki main account verify kar saku?",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera number hai 9876543210. Jaldi check karo bhai, mere paas aur bhi customers khade hain shop pe.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Dhanyawad ma'am details dene ke liye. Maine aapka account verify kar liya hai. Order ID 98601 ke liye wireless earbuds ka return warehouse mein mil chuka hai.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Warehouse mein mil gaya toh paisa abhi tak account mein kyun nahi aaya? Roz subah uth ke aapka status check karna padta hai.",
+      "start": 104.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, main dekh pa rahi hoon ki system mein refund process initiate ho gaya tha par bank gateway error ki wajah se fail ho gaya.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Gateway error? Yeh aapka problem hai, mera nahi! Mujhe mera 499 rupaye abhi ke abhi chahiye.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki yeh baat samajhti hoon ma'am ki yeh aapke liye asuvidhaजनक hai. Lekin system se hi refund credit hone mein 5-7 working days lagte hain standard policy ke tahat.",
+      "start": 141.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Standard policy? Jab aap log kharab maal bhejte hain tab policy kahan jati hai? Business ka nuksan ho raha hai mera.",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am main aapke dukh ko mehsoos kar sakti hoon. Main abhi isko high priority par flag kar deti hoon taaki yeh jaldi se jaldi clear ho jaye.",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehle bhi yahi bola tha aapke agent ne kal. Koi priority kaam nahi karti aapki.",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main maafi chahti hoon ki aapko pehle yeh anubhav hua. Is baar main khud isko track karungi.",
+      "start": 189.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, track karogi toh mujhe ek ticket number do jisse main baad mein pooch sakoon.",
+      "start": 199.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul ma'am. Aapka complaint ticket number hai T-88902. Isko aap note kar lijiye.",
+      "start": 209.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-88902, theek hai note kar liya. Agar is hafte nahi aaya na refund toh main consumer forum mein complaint dalungi.",
+      "start": 221.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka gussa jayaz hai ma'am aur main puri koshish karungi ki aapko dobara yeh shikayat na karni pade.",
+      "start": 232.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bas bolte ho tum log, hota kuch nahi hai.",
+      "start": 241.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisi baat nahi hai ma'am. Aapka refund hamari priority list mein sabse upar daal diya gaya hai.",
+      "start": 250.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, dekhte hain kitne din mein aata hai.",
+      "start": 259.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, 5-7 working days ke andar aapke original payment method mein amount credit ho jayega.",
+      "start": 269.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan woh toh aapne bol hi diya hai. Aur kuch kehna hai aapko?",
+      "start": 278.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji nahi ma'am. Kya main aur kuch sahayta kar sakti hoon aapki is call par?",
+      "start": 287.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, aur koi sahayta nahi chahiye jab tak paisa wapas na aa jaye.",
+      "start": 296.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am. ShopKart mein call karne ke liye dhanyawad. Aapka din shubh ho.",
+      "start": 305.0
+    }
+  ]
+}

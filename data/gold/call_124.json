@@ -1,0 +1,46 @@
+{
+  "call_id": "call_124",
+  "intent": "damaged_product",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "31337",
+    "amount": 899,
+    "product": "cotton kurta",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Haan ji, 3 1 3 3 7, 899 rupaye ka cotton kurta, right? Aapka address Andheri West Mumbai dikh raha hai aur delivery kal afternoon mein hui thi.",
+      "turn_index": 4
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "31337",
+        "topic": "damaged_product"
+      }
+    },
+    {
+      "tool": "draft_email",
+      "key_args": {
+        "order_id": "31337",
+        "topic": "replacement"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 15 far from target 55"
+  ]
+}

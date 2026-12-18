@@ -1,0 +1,131 @@
+{
+  "call_id": "call_146",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "नमस्ते शॉपकार्ट में आपका स्वागत है, मेरा नाम अमित है। मैं आपकी क्या सहायता कर सकता हूँ?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "नमस्कार भैया। maine ek bedsheet set order kiya tha order number 77821, par wo na damaged nikla hai andar se.",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "नमस्ते सर, bedsheet set damaged nikla hai jaan kar khed hai. Main check kar leta hoon, aapka registered mobile number bataiye please.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan ji, number hai 9876543210.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "धन्यवाद सर, order id 77821 aur amount 499 rupaye hai na? Details verify ho gayi hain.",
+      "start": 24.0
+    },
+    {
+      "speaker": "customer",
+      "text": "haan ji bilkul sahi.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "theek hai sir, damaged product ki complaint register karne ke liye mujhe kuch photos chahiye hongi.",
+      "start": 36.0
+    },
+    {
+      "speaker": "customer",
+      "text": "photos main kahan bhejoonga? koi link aayega kya?",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji sir, aapko ek SMS aayega jisme link hoga, wahan par aapko damaged area ki photo upload karni hogi.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "theek hai, link kab tak aayega?",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "bas kuch hi minutes mein mil jayega sir.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "aur iska return ya refund kab tak hoga? mere paise 499 rupaye wapas mil jayenge na?",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ji sir, photo verify hone ke baad pick up arrange hoga aur hamari policy ke mutabiq 5 se 7 working days mein refund mil jata hai.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "chaliye theek hai.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "sir maine aapki complaint ke liye ek ticket number generate kiya hai, wo hai T-8821.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "ticket number note kar liya maine, T-8821.",
+      "start": 90.0
+    },
+    {
+      "speaker": "agent",
+      "text": "kya main jaan sakta hoon ki kya aapko pick up ke liye koi specific time chahiye?",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "nahi bhai, subah ke time hi theek rahega agar ho sake toh.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "theek hai sir, delivery executive subah aapse contact kar lega.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "aur agar photo upload karne mein koi dikkat aayi toh main kya karunga?",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "agar koi bhi pareshani aati hai toh aap humein dobara call kar sakte hain ya fir ishi ticket T-8821 ka hawala de sakte hain.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "achha theek hai, samajh gaya.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "kya main kuch aur bhi sahayata kar sakta hoon aapki?",
+      "start": 132.0
+    },
+    {
+      "speaker": "customer",
+      "text": "nahi bas itna hi tha, shukriya.",
+      "start": 138.0
+    },
+    {
+      "speaker": "agent",
+      "text": "shopkart mein call karne ke liye dhanyawad, aapka din shubh rahe!",
+      "start": 144.0
+    }
+  ]
+}

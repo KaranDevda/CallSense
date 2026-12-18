@@ -1,0 +1,176 @@
+{
+  "call_id": "call_168",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, welcome to ShopKart customer care, mai Riya baat kar rahi hoon. Main aapki kya help kar sakti hoon?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste madam. Woh maine ek 8 4 7 8 9 order kiya tha, mixer grinder, par mujhe samajh nahi aa raha ki app me kya kholna hai.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Namaste ji. Main bilkul help kar deti hoon aapki. Aap apna registered mobile number ya order ID share kar dijiyega?",
+      "start": 19.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera number hai 9 8 2 3 4 5 -- arey number se ya order ID se? Order ID toh 84789 hai.",
+      "start": 28.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji. Order ID 84789 mil gaya hai. Neha Kulkarni ji baat ho rahi hai na?",
+      "start": 36.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, Neha Kulkarni hi hoon. Pehli baar online kuch mangwaya hai toh mujhe thoda dar lag raha hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bilkul chinta mat kijiye Neha ji, ShopKart par aapka swagat hai. Batayiye mixer grinder me kya problem aa gayi?",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh, jab maine box khola toh uska upar ka jar jo hota hai na, woh poora toota hua nikla hai.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh ji, I am really sorry to hear that. Jar broken nikla hai na? Ek minute dijiye main check karti hoon.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, thoda sa glass bhi bikhar gaya tha andar. Mujhe samajh nahi aa raha ki ab wapas kaise karu.",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajh sakti hoon aapki pareshani. Aapko app kholne ki bhi zaroorat nahi hai, main yahin se return raise kar deti hoon.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sach me? Bahut achhi baat hai kyunki mujhe woh app bilkul bhi chalana nahi aata, buttons kidhar hai pata nahi.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi Neha ji, hum hain na aapki help ke liye. Aapka product 499 rupaye ka tha na mixer grinder?",
+      "start": 104.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan 499 hi tha. Cash on delivery mangaaya tha toh maine delivery boy ko de diye the paise.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji. Main aapka return request create kar rahi hoon damaged product ka. Aapke paas pickup ke liye boy aayega.",
+      "start": 122.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pickup wala kab aayega? Mujhe ghar par rehna padega kya pura din?",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Normally 2 se 3 din ke andar pickup ho jaata hai ji. Woh aane se pehle aapko call karenge.",
+      "start": 137.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha theek hai. Aur mera paisa wapas kaise milega? Cash diya tha maine.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Paisa aapke bank account me transfer ho jayega ji. Jab pickup hoga tab app me ya SMS ke link se account details dalni hongi.",
+      "start": 155.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Account details? Koi problem toh nahi hogi na? Main thoda darti hoon ye sab online transactions se.",
+      "start": 164.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bilkul safe hain Neha ji, ShopKart ka secure portal hai. Koi bhi OTP ya PIN number kisi ko mat bataiyega bas.",
+      "start": 173.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan woh toh mujhe pata hai ki OTP kisi ko nahi batana chahiye, mere bete ne bataya tha.",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut badiya ji. Main aapka complaint ticket number note karwa deti hoon. Ek second dijiye.",
+      "start": 189.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan likha dijiye, main ek kagaz par note kar leti hoon.",
+      "start": 196.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-98765. Isko sambhal kar rakhiyega.",
+      "start": 203.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T dash 9 8 7 6 5. Theek hai, likh liya maine.",
+      "start": 210.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Great ji. Abhi pickup request successfully log ho gayi hai aur 5 se 7 working days me aapka refund process ho jayega.",
+      "start": 220.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye yeh toh achhi baat hai. Mujhe laga tha ki 499 rupaye doob gaye mere.",
+      "start": 228.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi Neha ji, hum apne customers ka poora dhyan rakhte hain.",
+      "start": 235.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapne bahut acche se samjhaya, mujhe ab thoda relief lag raha hai.",
+      "start": 242.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Khushi hui sun kar ji. Kya main aapki kuch aur madad kar sakti hoon aaj?",
+      "start": 249.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas aur kuch nahi chahiye, mera kaam ho gaya.",
+      "start": 256.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Neha ji, ShopKart me call karne ke liye thank you. Aapka din shubh ho, namaste.",
+      "start": 263.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste beta.",
+      "start": 268.0
+    }
+  ]
+}

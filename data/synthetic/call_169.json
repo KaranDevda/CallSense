@@ -1,0 +1,141 @@
+{
+  "call_id": "call_169",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart customer support me aapka swagat hai, mera naam Riya hai, main aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste ji. Suna hai aap log bhatakate bahut ho samaan bhejne me. Mera dukan ka stock hai, 7 4 8 2 9 order number hai mera.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, order ID 74829 confirm karne ke liye main aapka registered phone number ya fir aapka naam jaan sakti hu kya?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Naam Rahul Khanna hai bhai. Aur phone number wohi hai jisse call laga hai. Ab batao mera bluetooth speaker kab aayega?",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Rahul ji details dene ke liye. Ek minute dijiye main check karti hu order 7 4 8 2 9 ka status.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan aaram se karo. Waise 1,599 rupaye advance pay kiya tha maine isiliye itna sukoon se baitha hu warna dukan pe customer galia de rahe hai.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hu aapki pareshani Rahul ji, dukan ke liye stock delay hone se kafi problem hoti hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wah! Itni empathy. Par delivery date toh parso ki thi. Aaj teen din upar ho gaye. Lagta hai courier wala raste me gana sun raha hai speaker pe.",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haha, nahi sir aisa nahi hai. Main dekh rahi hu system me, ye shipment thoda local hub me stuck ho gaya hai logistic issue ki wajah se.",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Stuck ho gaya hai? Wah ji wah. Mera customer wait kar raha hai wahan, aur aapka logistic hub 'stuck' khel raha hai.",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am really sorry sir. Main abhi priority pe ek escalation raise kar deti hu local hub manager ko.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehle bhi do baar customer care walo ne yahi dialogue mara tha. Kuch naya batao jo sach ho.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main bilkul samajh rahi hu aapka gussa. Maine abhi check kiya, courier partner ne out for delivery mark nahi kiya hai kyunki address pe thoda delay ho raha hai.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Address galat hai? Are dukan main road par hai, board bhi laga hai Khanna Electronics ke naam se. Google maps pe bhi hai.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir address galat nahi hai, bas delivery boy ka route optimize nahi ho paaya hoga shayad isliye aaj miss ho gaya.",
+      "start": 106.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bhai sahab, matlab kuch bhi excuse de do. Route optimize nahi hua toh main kya karu? Mera dukan ka nuksan kaun bharega?",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir main aapki baat bilkul respect karti hu. Aapka ye complaint note kar liya hai maine aur ek ticket number generate ho gaya hai T-8942.",
+      "start": 122.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo T-8942 mil gaya, yehi umeed thi. Ab ye batao ye bluetooth speaker kitne baje tak pahunchega kal?",
+      "start": 130.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main courier partner se baat karke aapko update karwa deti hu. Main aapko callback arrange kar deti hu.",
+      "start": 138.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab karwaogi callback? Raat ko do baje mat karna, dukan band hoti hai.",
+      "start": 145.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, aaj raat 8 baje aapko exact update mil jayega mere end se.",
+      "start": 152.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aaj raat 8 baje tak call aa jana chahiye. Agar nahi aaya na, toh agla order pakka kisi aur site se karunga.",
+      "start": 159.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main note kar liya hai sir, aaj raat 8 baje aapko hamara executive call karega with delivery confirmation.",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai Riya ji, ummeed hai is baar aapka system kaam karega.",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you so much Rahul ji cooperative rehne ke liye. Kya main aapki koi aur sahayata kar sakti hu?",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi kafi hai aaj ke liye. Dhanyawad.",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart me call karne ke liye shukriya, aapka din shubh rahe!",
+      "start": 195.0
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "call_id": "call_156",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Awaaz aa rahi hai? Main Sanjay Verma bol raha hoon. Bahut shor hai yahan road pe, toh thoda zor se bolna pad raha hai!",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sanjay ji, aapki awaaz thodi background noise ke sath aa rahi hai par main sun pa rahi hoon. Boliye, kya dikkat hai?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre main wahi keh raha hoon ki maine cotton kurta mangwaya tha order ID 45641 ka, aur woh poori tarah se damaged nikla hai! Phata hua hai ekdum!",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh ho, cotton kurta damaged nikla hai order ID 45641 ka? 3,999 rupaye ka order tha shayad. Main check kar leti hoon ek minute.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan 3,999 rupaye waste ho gaye mere! Aur main kya keh raha hoon ki mujhe iska turant refund chahiye, mujhe replacement nahi chahiye ab.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul samajh sakti hoon aapki pareshani, main details verify karne ke liye kya aap mujhe apna registered mobile number bata sakte hain?",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera mobile number 9876543210 hai. Jaldi se dekho yaar, mujhe aur bhi kaam hain aur raste mein hoon main.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Sanjay ji. Details match ho gayi hain. Aapki safety aur verification ke liye, kya aap mujhe woh OTP bata sakte hain jo abhi aapke phone par bheja gaya hai?",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "OTP? Kaisa OTP? Main raste mein khada hoon aur aap OTP maang rahe ho? Aur waise bhi OTP kyon chahiye?",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir verification ke liye zaroori hota hai, bas ek baar woh 6 digit ka OTP bata dijiye.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ajeeb log ho yaar, maine order ID de diya, number de diya, phir bhi OTP maang rahe ho. Yeh toh galat baat hai.",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon par system protocol hai sir, please bata dijiye taaki main refund process kar sakoon.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai, phone ki screen pe message aaya hai... 4 8 2 9... yeh lo.",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, OTP verify ho gaya hai. Ek minute dijiye main aapka complaint ticket create kar deti hoon.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi karo na bhai, kitna time lagate ho ek chote se damage product ke refund ke liye?",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ticket number T-7890 generate ho gaya hai aapka.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-7890 note kar liya maine. Ab batao refund kab tak aayega mere account mein?",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ki policy ke anusar refund 5 se 7 working days ke andar aapke original payment method mein credit kar diya jayega.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai, 5-7 din mein aa jana chahiye warna main dobara call karunga.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, 5-7 working days mein refund mil jayega. Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 135.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yhi kaam tha, abhi rakhta hoon phone.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Sanjay ji, ShopKart mein call karne ke liye dhanyawad. Aapka din shubh ho!",
+      "start": 147.0
+    }
+  ]
+}

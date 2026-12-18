@@ -1,0 +1,181 @@
+{
+  "call_id": "call_136",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer support, my name is Amit. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Can you hear me? The traffic is so loud here.",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, I can hear you clearly. Please tell me your concern.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I want to cancel my order! I ordered wireless earbuds.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Alright ma'am, I can certainly help you with that cancellation. May I have your registered phone number or order ID please?",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "My order ID is 22084. Did you get that? Order 22084.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Sneha ji. I have pulled up your details for order 22084 for wireless earbuds amounting to 2,499 rupaye.",
+      "start": 40.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, exactly that one! Please cancel it right now.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I am checking the status of order 22084 right now. Please give me just a moment.",
+      "start": 55.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Make it fast please, I am standing on a very noisy street.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand ma'am. The order has not been dispatched yet, so we can cancel it successfully.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh good, so you are cancelling it then?",
+      "start": 77.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, I am processing the cancellation for your wireless earbuds right now.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, please cancel it completely.",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The cancellation has been successfully submitted from my end, Sneha ji.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And what about my money? When will I get the refund?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "As per our company policy, the refund will be credited back to your original payment source within 5 to 7 working days.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven working days? Okay, I understand.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, it takes 5 to 7 working days to reflect in your account.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Are you sure it will come in 5 to 7 working days?",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, absolutely sure. Standard processing time is 5 to 7 working days.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, because last time another app delayed my refund for weeks.",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I assure you, ShopKart follows strict timelines. Your refund of 2,499 rupaye will be credited within 5 to 7 working days.",
+      "start": 158.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, I trust you on that.",
+      "start": 165.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have also generated a service ticket for this cancellation, and your ticket number is T-98765.",
+      "start": 173.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-98765, right? Let me note it down... wait, the traffic is too loud, can you repeat?",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Certainly ma'am. The ticket number is T-98765.",
+      "start": 189.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Got it, T-98765.",
+      "start": 196.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Perfect. You will also receive an SMS confirmation on your registered mobile number shortly.",
+      "start": 203.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, I will check for the SMS once I reach home.",
+      "start": 211.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can assist you with today, Sneha ji?",
+      "start": 218.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all I wanted. Thanks for the quick help despite the noise.",
+      "start": 225.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are very welcome ma'am. Thank you for choosing ShopKart, and have a safe journey home.",
+      "start": 232.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you, bye.",
+      "start": 240.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Goodbye!",
+      "start": 245.0
+    }
+  ]
+}
