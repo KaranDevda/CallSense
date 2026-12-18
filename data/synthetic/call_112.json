@@ -1,0 +1,171 @@
+{
+  "call_id": "call_112",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer care mein aapka swagat hai, mera naam Riya hai. Main aapki kya madad kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekho Riya, main bahut jaldi mein hoon office ke liye nikli hoon. Mera order 30243 hai, study table lamp jo order kiya tha 1599 rupaye ka, uska address change karna hai abhi ke abhi!",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, main samajh sakti hoon aap busy hain. Address change karne ke liye mujhe pehle aapki identity verify karni hogi. Kya aap mujhe apna registered mobile number bata sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera number 9876543210 hai. Jaldi karo please, delivery boy aaj hi aane wala hai lagta hai.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Kavita ji details ke liye. Maine aapka account verify kar liya hai. Order number 30243, study table lamp ke liye hai.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi! Uska address mujhe purane wale se change karke naya address dalwana hai. Aap kar do na turant.",
+      "start": 37.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am main check kar rahi hoon system mein. Ek minute dijiye...",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Jaldi karo yaar, cab aa chuki hai niche.",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, main dekh pa rahi hoon ki order 30243 already 'Out for Delivery' status mein chala gaya hai.",
+      "start": 57.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya matlab out for delivery? Maine subah hi order kiya tha kal, aaj kaise out for delivery ho gaya?",
+      "start": 64.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, ye hamare nearby local hub se dispatch hua hai isliye jaldi nikal gaya hai.",
+      "start": 71.0
+    },
+    {
+      "speaker": "customer",
+      "text": "To ab kya hoga? Main ghar par nahi hoon, office mein hoon. Delivery wahan kaise aayegi?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am kyunki order dispatch ho chuka hai aur out for delivery hai, isliye system se hum directly address update nahi kar sakte.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeh kya bakwaas hai! Address change ka option hona chahiye na app mein?",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapka gussa samajh sakti hoon Kavita ji, lekin jab courier partner ke paas parcel chala jata hai toh system lock ho jata hai.",
+      "start": 101.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh ab main kya karoon? Raste mein delivery boy ka phone aayega toh kya bolungi?",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapko ek solution bata deti hoon ma'am. Jaise hi delivery executive aapko call karega, aap unhe apna naya address bata dena.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya delivery boy manega naye address par aane ke liye? Wo to bolega ki route alag hai.",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap chinta mat kijiye, hamare delivery partners nearby locations par deliver kar dete hain agar thoda hi distance ho toh.",
+      "start": 131.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Distance thoda nahi hai, ek area se doosra kone mein hai city ke.",
+      "start": 138.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, agar distance zyada hai toh delivery boy shayad direct deliver na kar paaye. Aise mein wo reschedule kar denge.",
+      "start": 146.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Reschedule nahi chahiye mujhe aaj hi chahiye lamp, room set karna hai weekend par.",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajhti hoon aapki urgency. Main ek kaam karti hoon, delivery executive ka direct number aapko SMS par bhej deti hoon.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan yeh theek rahega. Unse baat karke main khud bol doongi.",
+      "start": 167.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul. Main abhi request note kar leti hoon aur aapko executive ka details mil jayega.",
+      "start": 174.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo theek hai, jaldi bhejo mujhe cab mein late ho raha hai.",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main ticket generate kar deti hoon iske liye. Aapka ticket number hai T-8891.",
+      "start": 188.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai T-8891 note kar liya maine. Jaldi se message bhej dena.",
+      "start": 195.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, call disconnect hone ke 2 minute ke andar aapko SMS mil jayega.",
+      "start": 202.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay thank you, bye.",
+      "start": 209.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Kya main aapki kuch aur madad kar sakti hoon?",
+      "start": 216.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi, bye!",
+      "start": 223.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka din shubh ho, ShopKart chunaane ke liye dhanyawad.",
+      "start": 230.0
+    }
+  ]
+}

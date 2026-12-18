@@ -1,0 +1,96 @@
+{
+  "call_id": "call_079",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart mein aapka swagat hai, mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, namaste. Woh mera bhaanja hai Ramesh, usne ek mixer grinder mangwaya tha, order ID 52678 hai, uske 1299 rupaye kat gaye par uska phone na, wo thoda pareshan ho gaya hai kyunki pichli baar jo customer care executive tha na, usne bahut ganda behave kiya, phone kaat diya beech mein hi.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajh sakti hoon aapki baat, aap please pareshan mat hoiye. Main check kar leti hoon order ID 52678. Kya main aapka registered phone number confirm kar sakti hoon security ke liye?",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main samajh sakti hoon aapki baat, aap please pareshan mat hoiye. Main check kar leti hoon order ID 52678. Kya main aapka registered phone number confirm kar sakti hoon security ke liye?",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, number hai 9876543210, par beta us agent ki shikayat karni hai mujhe, usne mere bacche se bahut rudely baat ki thi.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, details match ho gayi hain. Main aapki ye complaint note kar leti hoon ki pichle agent ne misbehave kiya tha. Aapke is issue ke liye maine ek complaint ticket number T-4821 generate kar diya hai.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-4821? Theek hai beta. Par mujhe ye batao ki iska action kab tak hoga? Aise badtameezi se baat karenge toh hum log kaise shopping karenge online?",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bilkul chinta mat kijiye sir, hum is matter ko bahut seriously lete hain. Internal team is call recording ko review karegi aur us agent par action liya jayega.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, wohi main chahta hoon ki koi strict action ho. Aur woh mixer grinder ka delivery kab tak aayega, uske baare mein bhi bata do.",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, main delivery status bhi dekh leti hoon. Aapka mixer grinder dispatch ho gaya hai aur kal tak pahunch jayega.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar kal tak nahi aaya toh main phir se phone karunga. Aur agar mujhe kisi senior se baat karni ho toh kya main baat kar sakta hoon?",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, agar aap chahte hain toh main call ko supervisor ko transfer kar sakti hoon ya phir hum callback bhi arrange kar sakte hain jaise aapko theek lage.",
+      "start": 111.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, abhi toh aapne saari baat sun li hai aur ticket bhi de diya hai. Par agar zaroorat padi toh main kal shaam 6 baje call kar lunga.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, aap kal shaam 6 baje callback bhi mangwa sakte hain agar aapko lage ki zaroorat hai. Main system mein note daal deti hoon.",
+      "start": 131.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut-bahut shukriya beta, aapne achhe se baat ki. Bas yahi umeed thi.",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, ShopKart call karne ke liye dhanyawad. Kya main aapki kuch aur sahayata kar sakti hoon?",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur koi kaam nahi hai, shukriya.",
+      "start": 155.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, aapka din shubh rahe, namaste.",
+      "start": 162.0
+    }
+  ]
+}

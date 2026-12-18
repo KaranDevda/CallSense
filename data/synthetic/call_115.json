@@ -1,0 +1,121 @@
+{
+  "call_id": "call_115",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. I am calling to register a formal complaint against one of your customer service executives whom I spoke to yesterday.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I am very sorry to hear that you had a bad experience. Main aapki complaint note kar leti hoon. Aapka registered mobile number bata sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, it is 9876543210. And my name is Neha Kulkarni.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Neha ji. Let me verify your details. Ek minute dijiye main system check kar rahi hoon.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time. The issue is regarding an order I placed for a cotton kurta, order ID 57996, worth 1,299 rupaye.",
+      "start": 37.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, order ID 57996 dekh pa rahi hoon main. Cotton kurta for 1,299 rupaye. Yesterday ke interaction mein kya problem hui thi aapko?",
+      "start": 45.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yesterday I called because the delivery was delayed by four days. The agent I spoke with was extremely rude, cut my call midway, and refused to register my complaint.",
+      "start": 55.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, that is completely unacceptable behavior from our representative. Main isko properly escalate karungi. Let me generate a complaint ticket for this.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I appreciate that. I want strict action taken against that agent. Also, I need a replacement for the delayed order.",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-88421. Is par investigation shuru ho jayegi aur 24 hours ke andar action liya jayega.",
+      "start": 81.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, T-88421 is noted. What about my cotton kurta replacement?",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Replacement ke liye ma'am, mujhe aapka order verify karna padega. Aapke phone par ek OTP bheja hai maine, woh bataiye please.",
+      "start": 97.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, an OTP? Why do you need an OTP for replacement?",
+      "start": 104.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Verification ke liye ma'am, please OTP share kar dijiye.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "This is ridiculous. As a software engineer, I know for a fact you shouldn't be asking for OTPs like this, but fine, it is 4829.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ma'am, verification successful ho gayi hai. Main aapke cotton kurta ke liye replacement order raise kar deti hoon.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please make sure it actually arrives this time. And ensure the previous agent is reprimanded.",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul ma'am, aapki feedback humne record kar li hai. Replacement 3 se 4 working days mein deliver ho jayegi.",
+      "start": 144.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, thank you for handling this better than yesterday's agent.",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bahut dhanyawad ShopKart call karne ke liye. Kya main aapki kuch aur sahayta kar sakti hoon aaj?",
+      "start": 159.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all I needed. Have a good day.",
+      "start": 165.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ma'am, bye bye.",
+      "start": 170.0
+    }
+  ]
+}

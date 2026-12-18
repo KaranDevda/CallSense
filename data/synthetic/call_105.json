@@ -1,0 +1,161 @@
+{
+  "call_id": "call_105",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste ShopKart mein aapka swagat hai, main Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, mujhe ek refund status pata karna tha mere order ke liye.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main check kar leti hoon. Kya aap mujhe apna registered mobile number ya phir order ID bata sakti hain?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID hai 4 1 5 4 1.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you. Ek minute dijiye main system mein dekh leti hoon. 4 1 5 4 1 -- yeh backpack ke liye tha na?",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, wahi wala.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maine order open kar liya hai. Yeh 899 rupaye ka refund tha jo ki return pickup ke baad process hona tha.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh abhi tak mere account mein kyun nahi aaya?",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar rahi hoon ki abhi iski kya position hai. Aapki aawaz thodi dheemi aa rahi hai, kya aap thoda zor se bol sakti hain?",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ab theek hai aawaz? Main jaldi mein hoon, please thoda jaldi bataiye.",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, bilkul clear hai. Main dekh pa rahi hoon ki return warehouse receive ho chuka hai.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh phir refund mein itna time kyun lag raha hai?",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maam, hamari policy ke mutabiq return warehouse pahunchne ke baad 5 se 7 working days lagte hain refund credit hone mein.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin mujhe toh message aaya tha ki jaldi ho jayega.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Message general update ke liye hota hai maam, lekin bank processing mein thoda samay lagta hai.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha, kya aap confirm kar sakti hain ki kaunse account mein jayega?",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, yeh aapke original payment method yani UPI ID par hi transfer hoga.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, agar usme nahi aaya toh main kya karungi?",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko pareshan hone ki zaroorat nahi hai, agar diye gaye samay mein nahi aata hai toh hum dobara check kar sakte hain.",
+      "start": 132.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap ek baar status note kar lijiye aur mujhe update kar dijiyega.",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main ek ticket create kar deti hoon jisse aapko reference mil jaye.",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket number de dijiye.",
+      "start": 155.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-8942.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai note kar liya maine.",
+      "start": 166.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main iske aage aur kuch madad kar sakti hoon aapki?",
+      "start": 172.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe bas yeh janna tha ki kab tak aa jayega exact date.",
+      "start": 178.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Exact date ke liye main abhi system se confirm nahi kar paa rahi hoon kyunki bank ka update pending hai.",
+      "start": 185.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh aap mujhe callback kara dena jab status update ho.",
+      "start": 192.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, main callback arrange kar deti hoon parson subah 10 baje.",
+      "start": 199.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai parson subah 10 baje call kar lena.",
+      "start": 206.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji note kar liya hai. ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho.",
+      "start": 213.0
+    }
+  ]
+}

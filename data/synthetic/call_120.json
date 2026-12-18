@@ -1,0 +1,171 @@
+{
+  "call_id": "call_120",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart customer care, my name is Riya. How can I help you today, sir?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Yes, I am calling about my refund! My study table lamp refund is not coming! Refund status please!",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, I can definitely check that for you. Can you please share your registered phone number or order ID?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order ID is 3 8 7 8 1. Haan, 38781. And amount was 3999 rupaye. Where is my money?",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing the order ID, Mr. Aarav Mehta. Let me check the details for order number 38781.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, please check fast because traffic is too much here and I am standing on the road.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand your concern, sir. Let me open the system. One second please.",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "I returned the study table lamp last week itself. The delivery boy took it back.",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, I see that your return for the study table lamp was successfully picked up on Tuesday.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Then why is refund not credited? Where is my 3999 rupees?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, according to our policy, once the item reaches our warehouse and quality check is done, the refund takes 5-7 working days to reflect in your source account.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven days? But today is already the sixth day! Tomorrow is seventh day!",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, today is the sixth working day. The quality check was completed yesterday at our fulfillment center.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "So when will I get the money in my bank account? Exactly when?",
+      "start": 116.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It should reflect by tomorrow evening or the day after, sir. Maximum within 5 to 7 working days.",
+      "start": 125.0
+    },
+    {
+      "speaker": "customer",
+      "text": "What if it does not come by tomorrow? Should I call again?",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "If it does not reflect by the seventh working day, you can definitely call us back. But I assure you, the refund has already been initiated from our end.",
+      "start": 144.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Initiated means what? Has it reached my bank or not?",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It means ShopKart has processed the payment to your bank. Now the bank takes a few hours to clear it.",
+      "start": 162.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, bank people always take time. Let me note down any reference number just in case.",
+      "start": 172.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes sir, I can give you a service request ticket number for your reference. Please note down T-98745.",
+      "start": 181.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-98745. Got it. Let me repeat, T-98745.",
+      "start": 190.0
+    },
+    {
+      "speaker": "agent",
+      "text": "That is correct, sir. T-98745 is your ticket number regarding the refund status of order 38781.",
+      "start": 199.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, good. Now tell me, is there any other thing I need to do from my side?",
+      "start": 208.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No sir, nothing else is required from your side. You just need to wait for the amount to show in your bank statement.",
+      "start": 217.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright. The horns are too loud here, I can hardly hear you properly.",
+      "start": 226.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand, sir. You are calling from a noisy area, so I am speaking a bit louder.",
+      "start": 235.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you for your help, Riya. I will wait till tomorrow.",
+      "start": 243.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are most welcome, Mr. Aarav Mehta. Thank you for choosing ShopKart.",
+      "start": 251.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bye bye.",
+      "start": 259.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today before we close the call?",
+      "start": 266.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, nothing else. Everything is clear now.",
+      "start": 274.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Great! Have a wonderful day ahead, sir. Take care.",
+      "start": 282.0
+    }
+  ]
+}

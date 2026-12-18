@@ -1,0 +1,81 @@
+{
+  "call_id": "call_108",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai. Main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. Main Sneha Iyer bol rahi hoon. Main ek retired teacher hoon aur thoda dheere bolti hoon, toh kripya thoda dhyaan se suniye.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ma'am, bilkul. Main aapko dhyan se sun rahi hoon. Bataiye kya pareshani aayi hai?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pareshani yeh hai ki maine pichle hafte ek wireless earbuds mangwaye the order number 37877, aur uska daam 649 rupaye tha. Lekin jo pehle wala agent tha na, usne mujhe bahut badtameezi se baat ki.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, I am really sorry Ma'am ki aapko aisi kharaab experience mili hamare agent ke saath. Main abhi aapka order number 37877 check kar leti hoon.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, woh ladka pata nahi kaun tha, usne phone bhi kaat diya beech mein jab main apna sawaal pooch rahi thi. Ek toh hum senior citizens ko waise hi technology samajhne mein thoda samay lagta hai.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon Ma'am. Aapki yeh shikayat humne note kar li hai. Aapko ek ticket number de deti hoon, T-8942, jisse aap iski update dekh sakti hain.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ticket number note kar liya maine. Par main chahti hoon ki us agent ke khilaf strict action liya jaye. Aise log customer care mein kaise kaam kar sakte hain?",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ma'am, hum is matter ko bahut seriously le rahe hain. Aapki feedback senior management tak pahuncha di jayegi.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bas yahi kehne ke liye maine phone kiya tha ki aap apne employees ko thoda tameez sikhaiye. Humare zamane mein customer ke saath aisa vyavhaar nahi hota tha.",
+      "start": 77.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki baat bilkul sahi hai Ma'am. Hum apni training improve karne ki koshish kar rahe hain. Aur ek security verification ke liye, kya aap mujhe apna woh 6 digit OTP bata sakti hain jo abhi aapke registered mobile number par bheja gaya hai?",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "OTP? OTP toh nahi aaya... rukiye, aa gaya. 482910 hai. Lo beta, likh lo.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Ma'am. Verification complete ho gaya hai. Kya main aapki kuch aur madad kar sakti hoon?",
+      "start": 104.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur kuch nahi chahiye beta, bas yeh ensure karna ki woh ladka dobara kisi senior citizen se aisi baat na kare.",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ma'am, aapki yeh baat humne priority par note kar li hai. ShopKart call karne ke liye dhanyavaad, aapka din shubh ho.",
+      "start": 120.0
+    }
+  ]
+}

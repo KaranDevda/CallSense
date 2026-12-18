@@ -1,0 +1,25 @@
+{
+  "call_id": "call_071",
+  "intent": "delivery_delay",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "15531",
+    "amount": 899,
+    "product": "steel water bottle",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "15531",
+        "topic": "delivery_delay"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

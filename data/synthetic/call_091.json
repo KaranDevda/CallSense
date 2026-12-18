@@ -1,0 +1,111 @@
+{
+  "call_id": "call_091",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein Riya aapki kya sahayata kar sakti hoon?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Riya. Mera naam Lakshmi Menon hai. Main ek problem face kar rahi hoon aur mujhe bahut anxiety ho rahi hai.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Lakshmi ji, aapko kis tarah ki pareshani ho rahi hai? Kripya bataiye.",
+      "start": 19.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehla toh yeh ki kal maine ek backpack order karne ki koshish ki thi, order ID 42460 hai, aur 1,299 rupaye mere account se deduct ho gaye lekin payment failure show ho gaya app pe!",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh main samajh sakti hoon, payment debit ho jana aur order fail hona stressful hota hai. Main check kar leti hoon. Kya aap apna registered mobile number bata sakti hain verification ke liye?",
+      "start": 40.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, number hai 9876543210.",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Lakshmi ji. System verify ho gaya hai. Ab aapka pehla issue payment failure aur amount deduction ka hai, iske liye aapne bank statement check kiya?",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan bank se message aa gaya hai ki 1,299 rupaye kat gaye hain. Lekin doosra aur sabse bada issue yeh hai ki jab maine subah aapke doosre agent se baat ki thi, usne mujhe bahut rudely baat ki aur phone cut kar diya!",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapse maafi chahti hoon agar hamare kisi representative ka behavior theek nahi tha. Yeh hamare standards ke khilaf hai.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh! Main regular customer hoon ShopKart ki, mujhe pata hai process kaise chalta hai. Aise badtameezi thodi bardasht karungi main.",
+      "start": 87.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sahi keh rahi hain aap, main aapki yeh complaint note kar rahi hoon us agent ke khilaf. Ek second dijiye main details entry kar doon.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please kariye. Aur mera jo 1,299 rupaye kata hai uska kya hoga? Woh mujhe wapas chahiye jaldi se.",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, payment failure ke case mein agar amount deduct ho gaya hai toh woh automatically aapke source bank account mein 3 se 5 working days ke andar credit ho jata hai.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, par mujhe ek complaint ticket number chahiye is poor experience ke liye aur us rude agent ki complaint ke liye.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor. Aapke is issue ke liye maine ticket number T-89423 generate kar diya hai.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-89423, theek hai maine note kar liya hai.",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji. Payment wala amount bhi 5 working days mein reflect ho jayegaagar nahi hua toh aap isi ticket ke zariye follow up le sakti hain.",
+      "start": 149.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai Riya, aapne ache se baat ki toh thoda shanti mili hai. I hope refund time pe aa jaye.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main poori koshish karungi ki aapko aage se aisi pareshani na ho. Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 167.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, filhal aur kuch nahi chahiye. Thank you.",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh rahe!",
+      "start": 181.0
+    }
+  ]
+}

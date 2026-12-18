@@ -1,0 +1,17 @@
+{
+  "call_id": "call_072",
+  "intent": "delivery_delay",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "22811",
+    "amount": 649,
+    "product": "bluetooth speaker",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [],
+  "tricky": "near_violation",
+  "verified": false,
+  "warnings": []
+}

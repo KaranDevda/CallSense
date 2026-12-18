@@ -1,0 +1,40 @@
+{
+  "call_id": "call_114",
+  "intent": "complaint_about_agent",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "96541",
+    "amount": 1299,
+    "product": "bedsheet set",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Theek hai Priya ji, main check kar rahi hoon... haan, aapka order number 96541 hai, jisme aapne bedsheet set order kiya tha 1,299 rupaye ka, jo ki last week hi deliver hua hai.",
+      "turn_index": 4
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "96541",
+        "topic": "complaint_about_agent"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "evidence quote for R6 not found at turn 11",
+    "verified rules ['R3'] != spec ['R3', 'R6']"
+  ]
+}

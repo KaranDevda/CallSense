@@ -1,0 +1,32 @@
+{
+  "call_id": "call_110",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "49685",
+    "amount": 499,
+    "product": "cotton kurta",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Ji bilkul, main aapka order cancel karwa deti hoon. Aapka cotton kurta order hua tha 499 rupaye ka, order number 49685 hai, right?",
+      "turn_index": 2
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 15 far from target 57"
+  ]
+}

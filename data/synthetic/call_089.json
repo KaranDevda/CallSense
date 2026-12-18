@@ -1,0 +1,111 @@
+{
+  "call_id": "call_089",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care se Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye Riya, main bahut jaldi mein hoon. Mera order number 72657 hai, ek bluetooth speaker mangwaya tha 899 rupaye ka. Pehle toh woh itna late aaya aur jab aaya toh maine return kar diya kyunki defective tha. Abhi tak mera refund nahi aaya hai!",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, main samajh sakti hoon aapki pareshani. Aapko delay aur defective product ke liye khed hai. Main check kar leti hoon, ek minute dijiye.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Jaldi kariye please, meri cab aa rahi hai, mujhe office nikalna hai.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, maine details open kar li hain. Order 72657, bluetooth speaker worth 899 rupaye. Aapne isko 3 din pehle return pick-up ke liye diya tha jo ki successfully complete ho gaya hai warehouse par.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan toh refund kahan hai? Bank account mein kyon nahi aaya abhi tak?",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar rahi hoon ki refund status kya reflect ho raha hai system mein. Aapka return item warehouse receive ho chuka hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir itna time kyon lag raha hai? ShopKart ka policy kya hai, har baar aisi hi problem hoti hai.",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji hamara standard refund policy 5 se 7 working days ka hota hai quality check ke baad. Aapka quality check aaj hi clear hua hai.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe ye sab standard policy nahi sunni, mujhe bas ye bataiye ki paisa kab tak aayega mere account mein exact.",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main aapka frustration samajh sakti hoon Neha ji. Main yahan system mein dekh paa rahi hoon ki aapka refund process initiate kar diya gaya hai.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab initiate kiya? Aaj subah ya kal?",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ye aaj hi hua hai, jaise hi warehouse se scan complete hua. Ye aapke original payment mode mein 5 to 7 working days ke andar credit ho jayega.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap log hamesha yahi 5-7 din bolte ho. Koi aur ticket number ya kuch reference de do taaki main baad mein track kar sakoon.",
+      "start": 93.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul Neha ji, main aapko ek complaint ticket number de deti hoon. Aapka ticket number hai T-89234.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, note kar liya maine T-89234. Agar 7 din mein nahi aaya na, toh main consumer forum mein complaint karungi.",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapko assure karti hoon ki yeh amount is time frame ke andar zaroor credit ho jayega. Aapko pareshani nahi hogi.",
+      "start": 114.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, meri cab aa gayi hai mujhe jana padega. Thanks.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji shukriya ShopKart mein call karne ke liye. Kya main kuch aur sahayata kar sakti hoon aapki jaane se pehle?",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha, bye.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Neha ji, aapka din shubh ho!",
+      "start": 139.0
+    }
+  ]
+}

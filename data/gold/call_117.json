@@ -1,0 +1,46 @@
+{
+  "call_id": "call_117",
+  "intent": "payment_failure",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "43175",
+    "amount": 2499,
+    "product": "wireless earbuds",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Achha theek hai, koi baat nahi. Main check kar leti hoon. Aapka wireless earbuds ka order tha na jisme 2499 rupaye kate hain?",
+      "turn_index": 4
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "43175",
+        "topic": "payment_failure"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R1"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "evidence quote for R1 not found at turn 6",
+    "verified rules ['R3'] != spec ['R1', 'R3']"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "call_id": "call_080",
+  "language": "hindi",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "ShopKart support mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Namaste. Main Sneha Iyer bol rahi hoon. Mera order id 90285 hai, aur maine wireless earbuds order kiye the 499 rupaye ke.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sneha ji, main aapka order id 90285 check kar rahi hoon. Ek minute dijiye please.",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye, mujhe pichhle call wale agent par bahut gussa hai. Usne mujhse baat karne ka tarika theek nahi rakha aur beech mein phone kaat diya!",
+      "start": 22.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon aapka gussa, Sneha ji. Aisa nahi hona chahiye tha. Main aapki poori madad karoongi is maamle mein.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap sirf samajh nahi rahi hain, us agent ne mujhe bilkul respect nahi di! Main ek software engineer hoon aur mujhe pata hai customer service kaise hoti hai!",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki baat se poori tarah sahmat hoon, aur main aapse maafi chahti hoon us experience ke liye. Kya aap mujhe thoda bata sakti hain ki kya baat hui thi?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Maine bas ye poocha tha ki mera refund kab aayega, aur usne kaha 'mujhe nahi pata, baad mein phone karna' aur cut kar diya!",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ye sunkar mujhe bahut dukh hua, Sneha ji. Ye bilkul unprofessional behavior tha us agent ka. Main iski ek formal complaint darj kar deti hoon.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, complaint darj kijiye aur mujhe uska ticket number chahiye abhi ke abhi!",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapki complaint note kar rahi hoon. Aapka ticket number hai T-9842. Isse aap future reference ke liye use kar sakti hain.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-9842 theek hai. Lekin mujhe ye jaanna hai ki us agent ke khilaf kya action liya jayega?",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sneha ji, hum is tarah ki shikayaton ko bahut serious lete hain. Is call ki recording aur aapki complaint ko quality team ke paas bheja jayega, aur unke khilaf internal action liya jayega.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Aur mera jo refund ya replacement ka issue tha, uska kya hua?",
+      "start": 97.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapke order 90285 ki details dekh pa rahi hoon. Wireless earbuds ke liye aapka refund process hua tha jo ki 5 se 7 working days mein aapke account mein aa jayega.",
+      "start": 106.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pichhla agent ye bata hi nahi paaya theek se. Agar 5-7 din mein nahi aaya toh main dobara call karoongi.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon, Sneha ji. Par aap befikar rahiye, hamari policy ke mutabiq 5-7 working days mein amount credit ho jata hai.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe aur kuch nahi poochna. Mera kaam ho gaya.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki kuch aur sahayata kar sakti hoon, Sneha ji?",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi. Dhanyawad.",
+      "start": 139.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho!",
+      "start": 145.0
+    }
+  ]
+}

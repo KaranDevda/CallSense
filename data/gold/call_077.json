@@ -1,0 +1,33 @@
+{
+  "call_id": "call_077",
+  "intent": "delivery_delay",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "18305",
+    "amount": 499,
+    "product": "steel water bottle",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R4",
+      "evidence_quote": "Aise kaise chalega? Aap log hamesha last moment par bolte ho delay ho gaya. Mujhe abhi ke abhi iska koi definitive status chahiye, ya fir aap mujhe apne kisi supervisor se connect karo.",
+      "turn_index": 7
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "18305",
+        "topic": "delivery_delay"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 13 far from target 59"
+  ]
+}

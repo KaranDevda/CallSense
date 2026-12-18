@@ -1,0 +1,81 @@
+{
+  "call_id": "call_110",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji. Woh maine ek cotton kurta order kiya tha, toh mujhe usko cancel karna hai.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapka order cancel karwa deti hoon. Aapka cotton kurta order hua tha 499 rupaye ka, order number 49685 hai, right?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, wahi wala! Mera order id 49685 hi hai.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Ananya ji, maine aapka order system mein check kar liya hai. Aapka order 49685 successfully cancel ho raha hai.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre wah, itna fast? Thank you so much!",
+      "start": 37.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji aapka swagat hai. Kya main aapka registered mobile number confirm kar sakti hoon security ke liye?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan mera number 9876543210 hai.",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for confirmation. Aapka cancellation request submit ho gaya hai, aur aapka ticket number T-1110 hai.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, aur refund kab tak aayega mere account mein?",
+      "start": 65.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart policy ke mutabiq refund 5 se 7 working days ke andar aapke original payment method mein credit ho jayega.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha theek hai, matlab next week tak aa jayega.",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji bilkul. Kya main aapki koi aur sahayata kar sakti hoon aaj?",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yahi tha, thank you. Bye!",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a nice day, bye bye!",
+      "start": 98.0
+    }
+  ]
+}

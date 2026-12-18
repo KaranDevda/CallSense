@@ -1,0 +1,71 @@
+{
+  "call_id": "call_093",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer care, mera naam Riya hai, main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello mam, mera naam Rahul Khanna hai. Maine ek order kiya tha running shoes ka, 3999 rupaye ka, par abhi tak aaya nahi hai aur mujhe samajh nahi aa raha app mein kahan dekhna hai.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Rahul ji, aapke running shoes ka order ID 44025 hai na? Yeh order abhi out for delivery ho gaya hai aur kal tak aapke paas pahunch jayega.",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID 44025 hi hai. Par aapne bina mera number ya kuch verify kiye hi kaise bata diya? Thoda darr lagta hai online mein.",
+      "start": 32.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajh sakti hoon Rahul ji, aapko pareshani nahi honi chahiye. Main abhi aapka registered phone number confirm kar leti hoon, aapka number yahi hai na jo screen par show ho raha hai?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ji haan, mera number wahi hai jo registered hai. Aur yeh bataiye ki app mein mujhe kahan pata chalega ki delivery boy kahan hai?",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap ShopKart app open kijiye, wahan profile section mein jaakar 'My Orders' par click kijiye, phir usme order 44025 par tap karke 'Track Delivery' ka option mil jayega.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha theek hai, main abhi check karta hoon. Mujhe laga shayad cancel ho gaya ho kyunki status update nahi ho raha tha.",
+      "start": 79.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi sir, cancel nahi hua hai, thoda logistic delay ho gaya tha but dispatch ho chuka hai safely.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai mam, agar kal tak nahi aaya toh main firse call karunga. Bahut shukriya aapka.",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi sir, ShopKart par call karne ke liye dhanyawad. Kya main aapki kuch aur sahayata kar sakti hoon?",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi mam, aur kuch nahi chahiye, bas wahi dekhna tha. Thank you.",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you sir, have a great day ahead!",
+      "start": 133.0
+    }
+  ]
+}

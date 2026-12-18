@@ -1,0 +1,91 @@
+{
+  "call_id": "call_121",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Amit. Maine kuch dino pehle ek bedsheet set order kiya tha, order ID 22337 hai, par jab parcel khola toh woh damaged nikla.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Aditya ji, main samajh sakta hoon ki aapko yeh pareshani hui. Bedsheet set mein damage ki wajah se aapko inconvenience ke liye humein khed hai. Main turant aapka order check kar leta hoon.",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, please check kijiye. Price 2,499 rupaye thi iski. Main regular customer hoon, mujhe pata hai return policy ke baare mein.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul Aditya ji, main aapka order ID 22337 system mein dekh pa raha hoon. Yeh bedsheet set 2,499 rupaye ka tha. Aapka account bhi verified hai.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Ab iska replacement ya refund ka kya process rahega?",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, damaged product ke liye hum replacement bhi de sakte hain ya refund bhi. Aap kya prefer karenge?",
+      "start": 52.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe refund chahiye iska, kyunki quality mujhe itni acchi nahi lagi.",
+      "start": 60.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji, main aapka refund ke liye request raise kar deta hoon. ShopKart policy ke mutabiq refund 5-7 working days mein aapke original payment source par credit ho jayega.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Aur pickup kab hoga courier boy ka?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Courier partner aane wale 48 ghante ke andar aapke registered address se pickup karne aayega, Aditya ji.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha theek hai. Ek ticket number mil jata toh behtar rehta.",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main aapko ticket number de deta hoon. Aapka complaint ticket number T-88902 hai.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you Amit. Yeh note kar liya maine.",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai sir. Kya main iske alawa aapki koi aur sahayata kar sakta hoon?",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi tha. Shukriya.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad. Aapka din shubh ho!",
+      "start": 135.0
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "call_id": "call_074",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Riya hai, main aapki kya sahayta kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, haan ji. Wo maine ek study table lamp mangwaya tha, order id 6 9 2 6 7 hai, par wo ajeeb sa haal me aaya hai.",
+      "start": 11.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sneha ji, main aapka order check kar leti hu. 6 9 2 6 7, 899 rupaye ka study table lamp, right?",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wala. Matlab box khola toh wo upar se tuta hua nikla, glass crack hai pura.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh ho, main samajh sakti hu ki aapko kitni pareshani hui hogi. Aapko broken product milne ke liye humein khed hai.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi na, abhi padhai ka time hai aur lamp kharab nikla. Iska kya hoga ab?",
+      "start": 39.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap chinta mat kijiye, hum iska replacement ya refund kar denge. Ek minute dijiye mujhe details note karne dijiye.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, jaldi kariye thoda.",
+      "start": 53.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main photo upload karne ke liye link bhej deti hu app me, par aap mujhe bataiye kya aapne unboxing video banaya tha?",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Video? Nahi yaar, unboxing ka video kaun banata hai aam taur par? Box toh maine aise hi khol liya tha courier wale ke jaane ke baad.",
+      "start": 68.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi Sneha ji, video mandatory nahi hai agar damage jyada clear dikh raha hai toh. Aap bas product ki 2-3 clear photos app pe upload kar dena.",
+      "start": 76.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan photos toh maine le li hai abhi hi, kahan upload karna hai wo bata do.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap ShopKart app ke My Orders section me jayiye, wahan return/replace ka option hoga, usme damaged product select karke photo daal dijiyega.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha theek hai, main abhi check karti hu... haan mil gaya option. Photo bhi select kar li hai.",
+      "start": 100.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut badhiya. Abhi main yahan se aapka return request process kar deti hu system me.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur paise kab tak wapas milenge? Mera matlab hai agar refund chahiye toh kitna din lagega?",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka refund hum 2 working days ke andar process kar denge seedhe aapke original payment source par.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha 2 din me aa jayega? Ye toh fast hai.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, jaise hi item pickup hoga aur warehouse me check hoga, 2 days ke andar refund aapke account me credit ho jayega.",
+      "start": 135.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay great. Aur koi ticket number ya kuch milega kya mujhe message pe?",
+      "start": 142.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka request yahan se darj ho gaya hai, bas aap app ke through photo submit kar dijiye, process complete ho jayega.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, photo submit kar diya hai maine. Ho gaya hai upload.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine check kar liya hai, aapka photo upload successfully ho gaya hai system me.",
+      "start": 165.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye badhiya, thank you so much help ke liye.",
+      "start": 172.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai Sneha ji. ShopKart contact karne ke liye dhanyawad, aapka din shubh ho!",
+      "start": 179.0
+    }
+  ]
+}

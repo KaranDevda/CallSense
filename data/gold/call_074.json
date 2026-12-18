@@ -1,0 +1,51 @@
+{
+  "call_id": "call_074",
+  "intent": "damaged_product",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "69267",
+    "amount": 899,
+    "product": "study table lamp",
+    "callback_time": null,
+    "refund_promise_days": 2
+  },
+  "violations": [
+    {
+      "rule_id": "R2",
+      "evidence_quote": "Aapka refund hum 2 working days ke andar process kar denge seedhe aapke original payment source par.",
+      "turn_index": 16
+    },
+    {
+      "rule_id": "R6",
+      "evidence_quote": "Aapka request yahan se darj ho gaya hai, bas aap app ke through photo submit kar dijiye, process complete ho jayega.",
+      "turn_index": 20
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "69267",
+        "topic": "damaged_product"
+      }
+    },
+    {
+      "tool": "draft_email",
+      "key_args": {
+        "order_id": "69267",
+        "topic": "replacement"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R2"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": [
+    "turn count 25 far from target 58"
+  ]
+}

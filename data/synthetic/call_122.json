@@ -1,0 +1,81 @@
+{
+  "call_id": "call_122",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, mera naam Isha Malhotra hai. Main bahut pareshan hoon! Maine pehli baar online kuch mangwaya tha aur ye app bhi samajh nahi aa raha hai theek se.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Isha ji, main samajh sakti hoon ki aapko thodi pareshani ho rahi hai. Don't worry, main aapki poori madad karoongi. Kya aap mujhe apna order ID bata sakti hain?",
+      "start": 17.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ek minute, app mein dekhti hoon... 62200 hai mera order ID. Mera cotton kurta abhi tak nahi aaya hai, jabki app mein dikha raha tha ki kal hi deliver ho jayega.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Isha ji order ID batane ke liye. Main aapka 62200 number ka order check kar rahi hoon system mein, jismein ek cotton kurta hai 899 rupaye ka. Ek second dijiye main status dekhti hoon.",
+      "start": 38.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi dekhiye na, 899 rupaye diye hain maine aur mujhe samajh hi nahi aa raha ki tracking kahan se check karte hain is app mein. Itna complicated app banaya hai aapne!",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki frustration samajh sakti hoon Isha ji, app ka interface thoda naya lag sakta hai first time mein. Aapka order abhi transit mein hai aur courier partner ki taraf se thoda delay ho gaya hai weather ki wajah se.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Weather ki wajah se? Yahan toh dhoop nikli hai! Mujhe ye sab excuse nahi chahiye, mujhe mera kurta kal tak chahiye nahi toh mera paisa wapas karo.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki baat bilkul samajhti hoon ki aapko jaldi chahiye. Lekin order dispatch ho chuka hai toh cancellation abhi possible nahi hai is stage par. Ye aapko agle 2 din mein mil jayega pakka.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Agle do din? Aapne pehle bola tha kal aayega! Main complaint register karwa rahi hoon iski, ticket number dijiye mujhe.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapki complaint register kar deti hoon aur iska ticket number hai T-54892. Main isko high priority par mark kar rahi hoon taaki courier boy aapse jaldi contact kare.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai T-54892 note kar liya hai maine. Agar ye parso tak nahi aaya na, toh main dubara call karoongi. Aur app use karne ka bhi thoda bata do kaise chalana hai.",
+      "start": 122.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, app ke home page par jo 'My Orders' section hai, wahan click karke aap direct tracking dekh sakti hain kisi bhi waqt. Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi batana tha, thank you.",
+      "start": 144.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho!",
+      "start": 150.0
+    }
+  ]
+}

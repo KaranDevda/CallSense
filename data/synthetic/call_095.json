@@ -1,0 +1,121 @@
+{
+  "call_id": "call_095",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, mera ek order tha phone cover ka, order id 36553 hai. Maine return kar diya tha toh mujhe uske refund ka status pata karna hai.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Manoj ji, main aapka order id check kar leti hoon. Ek minute dijiye please.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, take your time.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for waiting, Manoj ji. Aapka phone cover ka jo return pick up hua tha, uske liye 1599 rupaye ka amount tha right?",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, exact 1599 rupaye the.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main system mein dekh pa rahi hoon ki return warehouse mein receive ho gaya hai aur quality check bhi pass ho gaya hai.",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh phir refund mere account mein kab tak aayega? Kyunki usually toh 5-7 working days lagte hain na?",
+      "start": 50.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bilkul theek keh rahe hain sir, ShopKart ki standard policy ke mutabiq 5-7 working days lagte hain refund process hone mein.",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin mujhe aaj 6th day ho gaya hai aur abhi tak message nahi aaya bank se.",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, main samajh sakti hoon. Let me check the exact transaction reference number for you. Ek second aur dijiye.",
+      "start": 73.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, check kar lijiye please.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji yahan par dikh raha hai ki hamari taraf se payment transfer initiate kar diya gaya hai, par shayad bank end par kuch delay ho sakta hai.",
+      "start": 87.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Accha, toh kya aap mujhe iska koi reference ID ya tracking number de sakti hain jisse main apne bank mein baat kar saku?",
+      "start": 95.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul sir, UTR number hai SKREF987654. Aap isse apne bank se check karwa sakte hain.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main isko note kar leta hoon.",
+      "start": 111.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aur agar kal tak bhi amount reflect na ho, toh aapko pareshan hone ki zaroorat nahi hai, hum yahan se ek naya follow-up raise kar denge.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, agar kal tak nahi aata toh main call kar lunga waise.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko kal dobara call karne ki zaroorat nahi padegi, main yahan se khud aapko kal shaam 6 baje callback karungi yeh confirm karne ke liye ki paisa aaya ya nahi.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeh toh bohot achhi baat hai, thank you Riya.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai Manoj ji. Kya main aapki kisi aur cheez mein sahayata kar sakti hoon?",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi tha. Thank you, bye.",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh rahe!",
+      "start": 160.0
+    }
+  ]
+}

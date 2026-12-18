@@ -1,0 +1,141 @@
+{
+  "call_id": "call_098",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, thank you for calling ShopKart customer care, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I am calling about order number 64609 for a bluetooth speaker of 499 rupaye. I need to change the delivery address.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I can certainly help you with that. Before we proceed, could you please confirm your registered mobile number for verification?",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, it is 9876543210.",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for the confirmation, ma'am. I have your order details open here now. You mentioned you want to update the delivery address?",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, actually we just moved to a new flat in Pune, and I placed the order yesterday with my old address by mistake.",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand. Let me check if the item has already been dispatched from our fulfillment center.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, please check quickly. I hope it has not left yet.",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me see... ek minute ma'am, system is taking a little time to load the courier status.",
+      "start": 98.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No problem, take your time.",
+      "start": 110.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thanks for waiting. The system shows that the bluetooth speaker has already been packed and handed over to our delivery partner yesterday evening.",
+      "start": 122.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh no! Does that mean I cannot change the address at all?",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Once it is handed over to the courier partner, ma'am, we cannot directly modify the address in the active shipment.",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "But what will happen to the delivery? That old address is locked now and nobody is living there anymore.",
+      "start": 159.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Don't worry, ma'am. Since the delivery person won't find anyone at the old address, the package will come back to our hub as undelivered.",
+      "start": 172.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And then will you refund my money or can you reship it to my new address?",
+      "start": 185.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Once it returns to our warehouse, it will be marked as returned, and the automated refund of 499 rupaye will be processed to your original payment method.",
+      "start": 198.0
+    },
+    {
+      "speaker": "customer",
+      "text": "How many days will that return process take?",
+      "start": 210.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Usually, return transit takes about 3 to 5 working days, and then the refund takes another 5 to 7 working days to reflect in your account.",
+      "start": 222.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, that is a bit long, but I understand. Can I place a fresh order right now with the new address?",
+      "start": 235.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, absolutely ma'am! You can place a new order with your correct address right away.",
+      "start": 248.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, I will do that then. Thank you for checking.",
+      "start": 260.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You are very welcome, ma'am. Let me generate a service request ticket for this address change inquiry just for your records. Your ticket number is T-9821.",
+      "start": 273.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Got it, T-9821. Thank you.",
+      "start": 286.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can assist you with today?",
+      "start": 298.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all I needed to know. Have a good day.",
+      "start": 310.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a wonderful day, ma'am! Bye bye.",
+      "start": 322.0
+    }
+  ]
+}

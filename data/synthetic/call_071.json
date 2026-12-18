@@ -1,0 +1,121 @@
+{
+  "call_id": "call_071",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai, mera naam Riya hai. Me aapki kya sahayata kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji hello Riya, mera order hai na 15531, steel water bottle jo manga tha 899 rupaye ka, wo abhi tak nahi aaya.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, me check kar leti hu. Order number 15531 ke liye, ek minute dijiye please.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please check kariye jaldi, 3 din se out for delivery dikha raha hai app par.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Rohan ji, me dekh pa rahi hu ki aapka ye steel water bottle wala order thoda delayed ho gaya hai courier partner ki taraf se.",
+      "start": 35.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Delayed kyu hai lekin? Birthday gift ke liye mangwaya tha, aaj last date hai.",
+      "start": 44.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Me samajh sakti hu aapki pareshani, sir. Actually local hub me kuch congestion ki wajah se delivery executives kam pad rahe hain.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka system hamesha yehi bolta hai. Mujhko ye bataiye ki kab tak milega pakka?",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir me abhi iske liye ek high priority ticket raise kar deti hu, jisse delivery boy aaj shaam tak aapko call karke deliver kar de.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ticket number bataiye jaldi se.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji aapka ticket number hai T-8942.",
+      "start": 89.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-8942 note kar liya maine. Agar aaj shaam tak nahi aaya na to me cancel kar dunga.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Me bilkul samajhti hu aapka frustration Rohan ji, me note me bhi mention kar deti hu ki aapko urgent delivery chahiye.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please, aur mujhe bar bar tracking check na karni pade, direct delivery person ka number de sakte ho kya?",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir direct number system me visible nahi hota hai delivery partner ka, lekin me aapki request escalation desk par push kar rahi hu.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, agar wo log call nahi karenge to aap log kya kar loge?",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap befikar rahiye, me khud follow up lungi is par. Aapka order priority pe deliver hoga.",
+      "start": 145.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay Riya, ummeed hai is bar jhooth nahi nikalega.",
+      "start": 153.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji nahi sir, ShopKart hamesha apne customers ki problem solve karne ki koshish karta hai.",
+      "start": 161.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai fir, dekhte hain aaj shaam tak.",
+      "start": 168.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya me iske alawa aapki koi aur sahayata kar sakti hu?",
+      "start": 175.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas yehi ek main problem thi, thank you.",
+      "start": 182.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho.",
+      "start": 189.0
+    }
+  ]
+}

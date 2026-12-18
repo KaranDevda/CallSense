@@ -1,0 +1,111 @@
+{
+  "call_id": "call_075",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart me aapka swagat hai, mera naam Riya hai, main aapki kya sahayata kar sakti hu?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta namaste, main Neha Kulkarni bol rahi hu, meri beti ke liye ek bedsheet set mangwaya tha order number 83626 tha, par mujhe ek complaint karni hai aapke ek purane agent ke khilaf.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Namaste ma'am, main aapki baat samajh rahi hu, aap please apna registered mobile number bata sakti hai taaki main profile verify kar saku?",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji number hai 9823456781.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ma'am, maine details check kar li hai, 899 rupaye ka bedsheet set tha order 83626.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi hai beta. Kal jab maine call kiya tha na, toh jo agent tha, uska naam toh mujhe yaad nahi, par usne itne rude tareeqe se baat ki aur beech me hi phone kat diya.",
+      "start": 39.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh I am so sorry ma'am, aisi baat bilkul nahi honi chahiye thi, hamare agents ko hamesha polite rehna hota hai.",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh main keh rahi hu, hum log itne pyaar se pooch rahe the ki delivery late kyu ho rahi hai, aur unhone sunne ki jagah seedha rudeness dikhayi.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hu aapka dukh ma'am, main iske liye aapse maafi chahti hu aur is matter ko very seriously le rahi hu.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, bas main chahti hu ki us vyakti par thodi karwayi ho, warna hum jaise buzurag log kaise baat karenge phir?",
+      "start": 72.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul ma'am, aapka feedback humne note kar liya hai, maine iske liye ek naya complaint ticket register kar diya hai jiska number hai T-1075.",
+      "start": 81.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1075, theek hai beta, ye note kar leti hu main. Pehle se bhi koi ticket tha kya, mujhe yaad aa raha hai T-1074?",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, T-1074 jo tha wo aapke delivery delay wale issue par tha, aur ye naya ticket T-1075 aapke agent behavior complaint ke liye hai.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, theek hai beta. Toh ye complaint kitne din me resolve hogi aur kya action liya jayega?",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, agent behavior ki ye complaint hamare internal quality team ko forward kar di gayi hai, 48 se 72 ghante ke andar aapko update mil jayega.",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, aapne sun liya wahi badi baat hai. Bas thoda dhyan rakha karein aap log.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, hum puri koshish karenge ki aage se aisi koi bhi pareshani aapko dobara na jhelni pade.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, dhanyawad.",
+      "start": 138.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki koi aur sahayata kar sakti hu ma'am?",
+      "start": 143.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur koi kaam nahi hai, bas yahi batana tha.",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am, ShopKart me call karne ke liye shukriya, aapka din shubh rahe!",
+      "start": 155.0
+    }
+  ]
+}

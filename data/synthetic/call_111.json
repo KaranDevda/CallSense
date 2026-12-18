@@ -1,0 +1,116 @@
+{
+  "call_id": "call_111",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart customer care se Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Haan ji aawaz aa rahi hai? Idhar road pe bohot bheed hai yaar --",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapki aawaz thodi background noise ke sath aa rahi hai. Aap thoda shant jagah pe aa sakte hain kya?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ab theek hai. Maine ek study table lamp mangwaya tha, order number 2 6 0 3 6 hai. Uska box pura khula hua aur tuta nikla hai.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, main check kar leti hoon. Aapka naam Rahul Khanna hai na?",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan Rahul Khanna naam hai mera. Aur woh study table lamp na 2,499 rupaye ka pada tha mujhe. Pura damaged piece bhej diya hai.",
+      "start": 39.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji maine order details dekh li hain. Study table lamp, order ID 26036, amount 2,499 rupaye. Main iske liye ek replacement ya refund process kar sakti hoon. Ek minute dijiye.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bhai jaldi karo yaar, mujhe na office ke liye nikalna hai. Aur main keh raha hoon ki refund milega ki nahi?",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, bilkul milega. ShopKart ki policy ke anusar damaged product par 5 se 7 working days mein refund mil jata hai ya replacement ho jati hai.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin main wapas pooch raha hoon, mujhe exact kitne din lagenge paisa wapas aane mein? Kyunki pehle bhi mera ek baar kat gaya tha.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine bataya na sir, 5-7 working days lagte hain normal process mein.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm theek hai. Par mera woh purana wala ticket ka kya hua? Koi ticket number bhi hai kya iska?",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, is complaint ke liye main aapko ek naya ticket number de deti hoon. Note kar lijiye, T-9842 aapka ticket number hai.",
+      "start": 97.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-9842 na? Theek hai note kar liya maine. Aur woh pick up wala banda kab aayega?",
+      "start": 105.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Pickup ke liye delivery executive aapko call karke aayega sir. Main ek baar check karke aapko update karwa doongi.",
+      "start": 113.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kab tak update dogi? Main wapas bol raha hoon raste mein hoon, thoda dhyan se.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajh sakti hoon. Aapko parso subah 10 baje tak callback mil jayega hamari team se.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai parso subah 10 baje call kar lena, bhoolna mat.",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, parso subah 10 baje aapko callback mil jayega.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, abhi main metro mein ghus raha hoon toh network jayega. Bye.",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir. Kya main iske alawa aapki aur koi sahayata kar sakti hoon?",
+      "start": 156.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha. Thank you.",
+      "start": 162.0
+    }
+  ]
+}

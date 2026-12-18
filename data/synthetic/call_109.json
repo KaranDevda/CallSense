@@ -1,0 +1,131 @@
+{
+  "call_id": "call_109",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart support. My name is Riya. How can I help you today?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, can you hear me? I am calling about order 97749.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, I can hear you clearly. Let me pull up your details for order 97749.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes please do it quickly because traffic is very loud here.",
+      "start": 19.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand. Can you please confirm your registered phone number for verification?",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "My phone number is 9876543210.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Aarav ji. I can see your order 97749 for the mixer grinder amounting to 899 rupaye.",
+      "start": 36.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, mixer grinder for 899 rupaye. I want to cancel it.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You want to cancel the mixer grinder order. Let me check if cancellation is available.",
+      "start": 47.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, please cancel it.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The item has not been shipped yet, so cancellation is possible. Shall I proceed?",
+      "start": 58.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, please proceed with the cancellation right now.",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Alright, I am initiating the cancellation for order 97749.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, please make sure it is cancelled.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Done. Your order 97749 has been successfully cancelled.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "What about my refund? When will I get my money back?",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Since this was a prepaid order, the refund will be credited within our standard policy of 5-7 working days.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, 5-7 working days to my original payment source?",
+      "start": 97.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, it will reflect in your original payment method in 5-7 working days.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Can you give me a ticket number for this cancellation?",
+      "start": 109.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Your complaint ticket number for this cancellation is T-1234.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1234, got it. Thank you.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today, Aarav ji?",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Thank you for your help.",
+      "start": 131.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for shopping with ShopKart. Have a wonderful day ahead!",
+      "start": 137.0
+    }
+  ]
+}

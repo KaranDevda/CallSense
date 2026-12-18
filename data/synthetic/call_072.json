@@ -1,0 +1,141 @@
+{
+  "call_id": "call_072",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Riya. How can I help you today, ma'am?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, finally someone picked up. I am so angry right now! Where is my order? It is already three days late!",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can completely understand your frustration, Kavita ji. I am sorry for the delay. Could you please share your order ID or registered phone number so I can check?",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "My order id is 2 2 8 1 1. And let me tell you, if I don't get my bluetooth speaker by tomorrow morning, I am cancelling everything and deleting this useless app!",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for sharing that, Kavita ji. Let me check the status of order number 22811 for the bluetooth speaker right away. Ek minute dijiye please.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, check properly! Your delivery partner sent a fake out for delivery message yesterday and then nothing happened. This is absolute nonsense service!",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I see the notes here, ma'am. The delivery attempt was missed because the courier agent could not locate the street address on time. I apologize for the inconvenience caused.",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Don't give me excuses about street addresses! We live in a proper society with a security gate. The delivery boy didn't even call me! Are you calling me a liar?",
+      "start": 54.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ji, absolutely not! I am not saying you are lying at all. I completely believe that your address is clear. The local hub made an error in routing.",
+      "start": 62.0
+    },
+    {
+      "speaker": "customer",
+      "text": "You people always make errors! I paid 649 rupaye for this speaker in advance, and now I am suffering. I want this delivered today itself, no excuses!",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand your anger completely, Kavita ji, and your feelings are totally justified. Let me raise a priority escalation with the local hub manager right now.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Escalation? Every time you people say escalation and nothing happens! Just tell me straight, will it come today or should I buy from the market?",
+      "start": 86.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, I am staying calm because I know how frustrating this is for you, but shouting won't change the delivery timeline. I am trying my best to help you here.",
+      "start": 94.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Don't lecture me on shouting! You would shout too if you sat waiting all day for a parcel that never arrives. Just fix it!",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I apologize if my tone sounded like a lecture, Kavita ji. That was not my intention at all. My focus is entirely on getting your bluetooth speaker delivered to you safely.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine. Apology accepted. But what is the actual status? When is the delivery person going to reach my house?",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "According to the updated tracking system, the delivery agent is currently on another route, but I have personally marked your order as urgent delivery.",
+      "start": 126.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Will it come by evening? I am going out tomorrow evening, so if it doesn't come today, I won't be available to collect it.",
+      "start": 134.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, it is scheduled to reach you by 7 PM today. I have also added your secondary phone number to the delivery executive's task sheet so he calls you directly.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, make sure he calls before coming. Otherwise security won't let him inside the tower. And give me a complaint ticket number for this mess.",
+      "start": 150.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji definitely, your complaint ticket number is T-1071. I have noted down the instructions regarding the security gate as well.",
+      "start": 158.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1071, right? Let me note it down. If this doesn't arrive by 7 PM, I am going to write a very bad review on your website.",
+      "start": 166.0
+    },
+    {
+      "speaker": "agent",
+      "text": "You have every right to share your feedback, ma'am. I am confident the delivery will happen smoothly today within the committed timeframe.",
+      "start": 174.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright Riya, I hope you are right. Thank you for sorting this out finally, even though it took so much arguing.",
+      "start": 182.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your patience and cooperation, Kavita ji. Is there anything else I can assist you with today regarding your ShopKart account?",
+      "start": 190.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that's all for now. Just get my bluetooth speaker delivered. Bye.",
+      "start": 198.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a wonderful evening ahead, ma'am. Take care.",
+      "start": 204.0
+    }
+  ]
+}

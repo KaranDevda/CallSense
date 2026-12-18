@@ -1,0 +1,121 @@
+{
+  "call_id": "call_118",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, my name is Amit. How may I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. My name is Imran Sheikh. Actually I am calling on behalf of my grandson.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji uncle, I can help you with that. Could you please share the order ID or your registered mobile number for verification?",
+      "start": 20.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, the order number is 2 7 9 9 0.",
+      "start": 30.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Imran ji. Let me pull up the details on my screen. This is for a backpack ordered for 499 rupaye, right?",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arrey yes! Exactly that one. My grandson asked me to cancel it because he found another one in the local market.",
+      "start": 53.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No problem uncle, I can process the cancellation for you right now.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "That is very kind of you. Will there be any cancellation charge deducted from us?",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No charges at all sir. Since the item has not been dispatched yet, it is completely free to cancel.",
+      "start": 85.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha achha, wonderful. And when will the money come back? He paid online using his phone.",
+      "start": 96.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The refund will be credited back to his original payment source within our standard 5-7 working days policy.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven days, okay beta. I will tell him.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have successfully cancelled the order 27990 for you. Your complaint and cancellation reference number is T-88342.",
+      "start": 129.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T 8 8 3 4 2, noted. Let me write it down properly.",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Take your time uncle.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Done writing. Should we expect any SMS confirmation on this phone number?",
+      "start": 159.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, you will receive an SMS confirmation shortly with all the cancellation details and the ticket number.",
+      "start": 170.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Very good service. My grandson told me ShopKart people are very polite.",
+      "start": 181.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your kind words uncle. Is there anything else I can assist you with today?",
+      "start": 192.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No beta, that is all I wanted. Thank you so much for your patience.",
+      "start": 202.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Most welcome sir. Have a wonderful day ahead and take care.",
+      "start": 213.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you, goodbye!",
+      "start": 222.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Goodbye sir.",
+      "start": 230.0
+    }
+  ]
+}
