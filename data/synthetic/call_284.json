@@ -1,0 +1,131 @@
+{
+  "call_id": "call_284",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Pooja hai, main aapki kya sahayta kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello madam, namaste. Woh main Rohan Gupta bol raha hoon. Maine pehli baar aapke app se kuch order kiya tha, toh mujhe samajh nahi aa raha ki mera saman kahan hai.",
+      "start": 10.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Rohan ji, bilkul pareshan mat hoiye. Main check kar leti hoon. Aap apna registered mobile number ya order ID bata sakte hain?",
+      "start": 21.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ji mera order ID hai 53952, aur maine ek backpack order kiya tha 1,599 rupaye ka.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut-bahut shukriya Rohan ji details dene ke liye. Ek minute dijiye, main system mein check karti hoon aapka order 53952.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, zaroor. Suna hai ki online shopping mein thoda time lagta hai, par mujhe thoda dar lag raha hai kyunki ye mera pehla experience hai.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bilkul chinta mat kijiye Rohan ji, ShopKart par aapka experience safe rahega. Maine system mein dekh liya hai, aapka backpack 53952 order number wala.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wala. Bataiye kab tak aayega?",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main dekh pa rahi hoon ki ye order kal hi dispatch ho gaya tha aur local hub par pahunch chuka hai.",
+      "start": 88.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, local hub par hai? Matlab aaj ya kal mein mil jana chahiye na?",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, bilkul. System ke mutabiq aapka delivery executive aapko kal sham tak deliver kar dega.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Par madam mujhe app mein koi notification nahi aaya, toh main thoda confuse ho gaya tha ki order kahan hai.",
+      "start": 118.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi Rohan ji, pehli baar use karne par thoda confusion ho jata hai. App mein 'My Orders' section mein jaakar aap live status bhi track kar sakte hain.",
+      "start": 130.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha 'My Orders' mein jaana padta hai? Mujhe laga tha ki home screen par hi dikhega sab kuch.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Home screen par bhi banners hote hain sir, par specific order ke liye profile mein jaakar 'My Orders' par click karna hota hai.",
+      "start": 152.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, main agli baar se wahi check karunga. Par ye batayein ki agar main ghar par na rahu kal, toh kya hoga?",
+      "start": 163.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Delivery boy aapko delivery se pehle call zaroor karega Rohan ji. Aap unse baat karke apna convenient time bata sakte hain.",
+      "start": 174.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh ye toh bahut achhi baat hai. Phir toh koi problem nahi hogi.",
+      "start": 184.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul nahi. Kya main aapke is order ke liye ek complaint ya tracking ticket generate kar doon taaki aapko SMS par updates milte rahein?",
+      "start": 195.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, agar SMS par updates mil jayein toh aur bhi accha rahega. Kar dijiye please.",
+      "start": 206.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine aapka ticket number T-4589 generate kar diya hai. Ab aapko saare SMS updates milte rahenge.",
+      "start": 217.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut-bahut shukriya Pooja ji. Aapne mere saare doubts clear kar diye.",
+      "start": 227.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ye hamara kartavya hai Rohan ji. ShopKart par aapka swagat hai aur aapka din shubh ho.",
+      "start": 238.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you so much, bye!",
+      "start": 247.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart. Have a nice day!",
+      "start": 255.0
+    }
+  ]
+}

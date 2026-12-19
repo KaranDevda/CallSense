@@ -1,0 +1,101 @@
+{
+  "call_id": "call_260",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support me aapka swagat hai, mera naam Riya hai. Main aapki kya madad kar sakti hu?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya. I am calling to register a formal complaint against one of your customer care agents who spoke to me very rudely yesterday afternoon.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir-- I mean ma'am, mujhe ye sun kar bahut dukh hua ki aapko aisi pareshani ka samna karna pada. Aap please apna registered phone number ya order id share kar sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure. My order id is 97889 for running shoes worth 2499 rupaye. My phone number is 9876543210.",
+      "start": 25.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Kavita ji, details verify ho gayi hain. Order 97889 running shoes ke liye hai jo aapko last week deliver hua tha.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, exactly. But my complaint is not about the shoes. Yesterday when I called regarding a sizing exchange, the agent named Sameer was extremely unprofessional, interrupted me repeatedly, and disconnected my call abruptly.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, main samajh sakti hu ki yeh frustrating raha hoga, lekin abhi aap itna bada issue kyu bana rahi hain, choti si baat pe itna lamba complaint raise karna zaroori nahi hai.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Excuse me? Did you just tell me not to make a big deal out of unprofessional behavior? That is completely unacceptable language from a support representative!",
+      "start": 58.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap meri baat ka galat matlab nikal rahi hain ma'am, mera wo matlab nahi tha.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, your tone and words were quite dismissive. I want this complaint registered immediately and I need a ticket number.",
+      "start": 73.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapki complaint note kar rahi hu aur aapka ticket number hai T-8821.",
+      "start": 80.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you for the ticket number T-8821. How will this be investigated? I want to make sure the call recording from yesterday at around 3 PM is reviewed.",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, kal ki call recording quality assurance team check karegi aur jo bhi necessary action hoga wo liya jayega.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright. When can I expect a resolution update on this?",
+      "start": 102.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Humari team isko review karke aapko aaj raat 8 baje callback karegi.",
+      "start": 109.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, aaj raat 8 baje. Please make sure the senior team member actually calls me.",
+      "start": 116.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor, notes me mention kar diya jayega. Kya aapki koi aur sahayata ki ja sakti hai ShopKart ki taraf se?",
+      "start": 123.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all for now. Thank you.",
+      "start": 129.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh ho.",
+      "start": 135.0
+    }
+  ]
+}

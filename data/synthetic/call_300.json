@@ -1,0 +1,111 @@
+{
+  "call_id": "call_300",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart Customer Support. My name is Sameer. How can I help you today, ma'am?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello? Can you hear me? The traffic here is terrible-- I am saying my wireless earbuds order 86913 came broken! Completely smashed box!",
+      "start": 6.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I can hear you clearly despite the background noise. I am so sorry to hear that your wireless earbuds arrived in a damaged condition.",
+      "start": 13.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sorry won't fix it! I paid 299 rupaye and you people sent me garbage! What kind of cheap service is this? Fix it now!",
+      "start": 19.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration, Lakshmi ji. Please don't worry, I am here to help you resolve this right away. May I just request a moment to check your order details in our system?",
+      "start": 26.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Just check it fast! I don't have all day standing on this noisy road! Order 86913, wireless earbuds, broken! Check it!",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, I have pulled up your order 86913 for the wireless earbuds amounting to 299 rupaye. I can see it was delivered yesterday.",
+      "start": 40.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, delivered broken! Do you want me to shout louder? Send replacement or give my money back immediately!",
+      "start": 47.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, I request you to please lower your voice and speak calmly. I am noting down your complaint under ticket number T-89104 right now.",
+      "start": 54.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Don't tell me how to speak! Your company sent trash and now you teach me manners? Give me refund right now!",
+      "start": 61.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I apologise if my words sounded that way, Lakshmi ji, but I am only trying to assist you better. As per our policy, for damaged items, we require you to share photos of the product through the ShopKart app.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "App photos? I am standing on the street with a broken box! I want my refund processed without all these useless steps!",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand your inconvenience, ji. Once you upload the photos on the app, our team reviews them and processes the refund within 5 to 7 working days directly to your original payment source.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 to 7 days? This is ridiculous! Every time the same excuse! Upload photo, wait 7 days-- why can't you just do it now?",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I wish I could bypass the system, ma'am, but standard verification is mandatory for all refund claims. Let me guide you on how to do it quickly on your phone right now.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No time for tutorial, traffic is too much. I will upload it later tonight. Just make sure ticket T-89104 is active!",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ticket T-89104 is fully active in our system against your order 86913. As soon as you upload the pictures, the refund of 299 rupaye will be initiated and credited within 5 to 7 working days.",
+      "start": 110.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine! Just make sure it happens. Bye.",
+      "start": 117.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your cooperation, Lakshmi ji. Is there anything else I can help you with today?",
+      "start": 123.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, nothing. Just fix the refund.",
+      "start": 129.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a safe journey ahead. Take care!",
+      "start": 135.0
+    }
+  ]
+}

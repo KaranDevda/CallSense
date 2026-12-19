@@ -1,0 +1,30 @@
+{
+  "call_id": "call_081",
+  "intent": "refund_status",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "76263",
+    "amount": 2499,
+    "product": "backpack",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R1",
+      "evidence_quote": "For security verification before we proceed, could you please share your full card number and the CVV printed on the back?",
+      "turn_index": 2
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R1"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

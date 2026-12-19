@@ -1,0 +1,111 @@
+{
+  "call_id": "call_081",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Amit. How can I help you today?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Amit, I am calling to check the status of my refund for a backpack order 76263.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, I can definitely check that for you. For security verification before we proceed, could you please share your full card number and the CVV printed on the back?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Oh, sure, my card number is 4532... wait, should I really be giving you my card details over the phone?",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, it is just for verification purposes to access your refund details.",
+      "start": 29.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, it is 4532 8800 1234 5678 and CVV is 492.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ma'am. Let me check the system for order 76263.",
+      "start": 43.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it was for an amount of 2499 rupaye.",
+      "start": 49.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I see the details here. The backpack return was picked up last Tuesday.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Right, so when will the 2499 rupaye be credited back to my account?",
+      "start": 62.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Our standard refund policy takes 5 to 7 working days once the item reaches our warehouse.",
+      "start": 69.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Has it reached the warehouse yet?",
+      "start": 75.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the warehouse scan status. Yes ma'am, it was scanned yesterday at our central hub.",
+      "start": 82.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, so from yesterday, another 5 to 7 days right?",
+      "start": 88.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji exactly, it will reflect in your original payment source within 5 to 7 working days.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Is there any open ticket for this already?",
+      "start": 101.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, I can see ticket ID T-1080 is already open for this refund request.",
+      "start": 108.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, perfect, I will wait for it then.",
+      "start": 114.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today, ma'am?",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all I wanted to know. Thank you.",
+      "start": 126.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a wonderful day!",
+      "start": 132.0
+    }
+  ]
+}

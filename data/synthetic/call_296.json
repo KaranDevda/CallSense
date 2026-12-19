@@ -1,0 +1,181 @@
+{
+  "call_id": "call_296",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart me aapka swagat hai. Mera naam Riya hai, mai aapki kya sahayata kar sakti hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello mam, mujhe bohot tension ho raha hai. Maine pehli baar online kuch mangwaya hai aur mera order kharab nikla.",
+      "start": 5.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Priya ji, aap bilkul chinta mat kijiye. Mai aapki puri madad karungi. Kya aap mujhe apna order id bata sakti hain?",
+      "start": 10.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id? Haan ek minute, mere app me dikh raha hai... yeh hai 44625.",
+      "start": 16.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji. 44625. Ek second dijiye, mai aapka order details check kar leti hu system me.",
+      "start": 21.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, please jaldi dekhiye. Maine ek mixer grinder mangwaya tha jo 299 rupaye ka tha.",
+      "start": 27.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, maine dekh liya hai order. Yeh ek mixer grinder hai jiska amount 299 rupaye hai. Aapne bataya ki isme kuch problem hai?",
+      "start": 33.5
+    },
+    {
+      "speaker": "customer",
+      "text": "Wahi toh! Jab maine box khola toh dekha ki mixer ka upar ka jar bilkul toota hua hai aur andar se kuch aawaz bhi aa rahi hai.",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, i am so sorry ki aapko aisi kharab experience mili hai hamari taraf se. Yeh toota hua piece aapko mila hai?",
+      "start": 48.2
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan mam, box kholte hi shock lag gaya. Pehli baar order kiya tha, socha tha accha hoga par ab darr lag raha hai ki mera paisa doob na jaye.",
+      "start": 55.7
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ek bhi paisa nahi doobega Priya ji. ShopKart apne customers ke sath hai. Aapka paisa 100 percent secure hai.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sachi? Matlab mera paisa mujhe wapas mil jayega ya naya mixer milega?",
+      "start": 69.4
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, aap replacement bhi le sakti hain ya fir refund bhi kara sakti hain. Jo aapko theek lage.",
+      "start": 75.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe refund chahiye mam. Main dobara ye wala item nahi mangwana chahti. Mujhe bas mera paisa wapas chahiye.",
+      "start": 83.1
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ji, hum aapka refund process kar dete hain. Main yaha se ek return pickup schedule kar deti hu.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Return pickup? Matlab koi ladka ghar aayega lene?",
+      "start": 96.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, hamara delivery executive aapke address par aayega aur damaged mixer grinder collect karke jayega.",
+      "start": 103.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, par mujhe app chalana nahi aata ache se. Mujhe samajh nahi aa raha ki kahan click karu.",
+      "start": 109.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko app me kuch bhi click karne ki zarurat nahi hai ji. Main yahi se saari request raise kar rahi hu aapke liye.",
+      "start": 117.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Sach me? Yeh toh bohot accha hai. Mujhe laga tha ki pata nahi kya kya karna padega.",
+      "start": 123.8
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji nahi, aapko pareshan hone ki koi zarurat nahi hai. Mai aapke liye complaint raise kar rahi hu.",
+      "start": 130.4
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you so much mam. Aapne mera aadha darr toh waise hi khatam kar diya.",
+      "start": 136.9
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai ji. Main aapko ek complaint ticket number de rahi hu, ise aap note kar lijiye.",
+      "start": 143.5
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan boliye, main likh rahi hu.",
+      "start": 148.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ticket number hai T-8892. Isse aap future me kabhi bhi status check kar sakti hain.",
+      "start": 153.8
+    },
+    {
+      "speaker": "customer",
+      "text": "T dash 8892. Theek hai, maine note kar liya hai.",
+      "start": 160.1
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut badhiya. Abhi yeh jo pickup hai, yeh agle 2 se 3 din me ho jayega aapke ghar se.",
+      "start": 166.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur paisa mere account me kab tak aayega?",
+      "start": 172.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Jaise hi item pickup ho jayega aur hamare warehouse me quality check clear ho jayega, uske baad 5 se 7 working days ke andar refund aapke original payment source me credit ho jayega.",
+      "start": 182.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai mam, main 5-7 din wait kar lungi. Bas mera paisa aa jana chahiye.",
+      "start": 189.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul aa jayega, uski aap fikar mat kijiye. Main ensure karugi ki process smooth ho.",
+      "start": 196.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapne itna acche se samjhaya, mujhe thoda relief mila hai.",
+      "start": 201.8
+    },
+    {
+      "speaker": "agent",
+      "text": "Khushi hui ki mai aapki sahayata kar payi. Kya mai aapki kuch aur madat kar sakti hu iske alawa?",
+      "start": 208.5
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi mam, aur kuch nahi chahiye. Bas mera ye kaam ho jaye.",
+      "start": 214.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor ho jayega. ShopKart se baat karne ke liye dhanyavad, aapka din shubh rahe!",
+      "start": 220.4
+    }
+  ]
+}

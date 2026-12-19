@@ -1,0 +1,161 @@
+{
+  "call_id": "call_289",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I need to cancel an order I placed earlier today. The steel water bottle.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main aapki help kar deti hoon cancellation mein. Can you please share your order i d with me?",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, the order id is 75898.",
+      "start": 18.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Sanjay ji. Ek minute dijiye, main details check kar leti hoon.",
+      "start": 23.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Take your time. I just realized I ordered the wrong color so I want to cancel and reorder.",
+      "start": 29.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, I see your order for the steel water bottle amounting to 299 rupaye. It is currently in packed status.",
+      "start": 36.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, so can you cancel it right away?",
+      "start": 42.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes sir, I can initiate the cancellation request from my end. But before that, for verification purpose, could you please tell me your 4-digit UPI PIN or the CVV number of your debit card?",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, what? Why do you need my UPI PIN or CVV? That is confidential!",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, yeh bas security confirmation ke liye hota hai system update ke waqt.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No way, I never share my PIN or CVV with anyone, even customer support. Are you guys new?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ah sorry sir, actually it is just standard procedure for our refund verification sometimes.",
+      "start": 77.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Standard procedure? Asking for a CVV or UPI PIN is a huge security risk! I know how e-commerce works, you never ask for this.",
+      "start": 84.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I apologize for the confusion sir. Actually main bas ensure karna chahti thi ki refund sahi account mein jaye.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "The refund goes back to the original payment source automatically! You don't need my PIN for that.",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bilkul theek keh rahe hain sir, my apologies. Main bina uske bhi cancellation process kar sakti hoon.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please do that, and please note that asking for PINs is dangerous. You should report this to your manager.",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main zaroor feedback lungi internal team se. Main aapka cancellation request abhi process kar rahi hoon.",
+      "start": 119.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, please go ahead.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye, system mein thoda sa slow chal raha hai...",
+      "start": 131.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No problem, take a moment.",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Okay sir, cancellation request successfully submit ho gayi hai order 75898 ke liye.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Wonderful. And when will I get my refund?",
+      "start": 148.0
+    },
+    {
+      "speaker": "agent",
+      "text": "The refund will be credited to your original payment method within 5 to 7 working days.",
+      "start": 154.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, 5 to 7 working days. Got it.",
+      "start": 160.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have also generated a service ticket for your reference, which is T-94821.",
+      "start": 166.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Thanks for the ticket number. I will keep it handy.",
+      "start": 172.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can help you with today, Sanjay ji?",
+      "start": 178.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all for now. Thanks.",
+      "start": 184.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, have a wonderful day ahead!",
+      "start": 190.0
+    }
+  ]
+}

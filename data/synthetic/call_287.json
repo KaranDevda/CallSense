@@ -1,0 +1,121 @@
+{
+  "call_id": "call_287",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support se Riya baat kar rahi hoon. Main aapki kya madad kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, namaste. Mera naam Ananya Das hai. Maine kuch din pehle ek order kiya tha, wahi cancel karwana tha.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, zaroor. Main aapka order cancel karne mein madad karti hoon. Kya aap mujhe apna order ID bata sakti hain?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, order ID hai 7 2 2 1 2.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji, 72212. Ek minute dijiye, main system mein check kar leti hoon.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Koi jaldi nahi hai beta, aaram se dekhiye.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, mujhe order mil gaya hai. Yeh 899 rupaye ka wireless earbuds ka order hai, right?",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, wahi wala. Mere bete ne mujhe already ek aur gift kar diya, isliye yeh wala nahi chahiye ab.",
+      "start": 51.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Ananya ji, main aapka yeh wireless earbuds ka order cancel kar deti hoon.",
+      "start": 59.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut accha laga sunkar. Mera paisa kaise wapas aayega?",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, aapka jo bhi original payment mode tha, usme 5 se 7 working days mein refund credit ho jayega.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha, 5 se 7 din lagte hain. Theek hai beta.",
+      "start": 81.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, standard policy ke mutabiq utna time lagta hai. Main aapke is cancellation ke liye ek ticket number generate kar deti hoon, T-5489.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-5489, theek hai, main note kar leti hoon.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap ise save karke rakh lijiye future reference ke liye.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bilkul beta. Aur kuch toh nahi karna padega na mujhe?",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi Ananya ji, aur kuch nahi karna hai. Aapka order successfully cancel ho gaya hai.",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut shukriya aapka, aapne badi achhi tarah se baat ki.",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai ji, yeh toh hamara kaam hai.",
+      "start": 134.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye beta, apna khyal rakhiyega.",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap bhi apna dhyan rakhiye. Kya main iske alawa aapki koi aur sahayata kar sakti hoon?",
+      "start": 147.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur kuch nahi chahiye. Dhanyawad.",
+      "start": 154.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai Ananya ji, ShopKart mein call karne ke liye shukriya. Aapka din shubh ho!",
+      "start": 161.0
+    }
+  ]
+}

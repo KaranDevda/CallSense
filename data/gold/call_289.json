@@ -1,0 +1,37 @@
+{
+  "call_id": "call_289",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "75898",
+    "amount": 299,
+    "product": "steel water bottle",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R1",
+      "evidence_quote": "Yes sir, I can initiate the cancellation request from my end. But before that, for verification purpose, could you please tell me your 4-digit UPI PIN or the CVV number of your debit card?",
+      "turn_index": 8
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "75898",
+        "topic": "cancellation"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R1"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

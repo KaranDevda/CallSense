@@ -1,0 +1,101 @@
+{
+  "call_id": "call_277",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care se main Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 4.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, mera naam Arjun Reddy hai. Maine ek order kiya tha, mixer grinder, order number 42040. Mujhe uska delivery address change karwana hai.",
+      "start": 12.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Arjun ji, order number 42040 check kar lete hain. Ek minute dijiye please.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, jaldi kijiye. Main retired schoolteacher hoon aur mujhe baar baar phone pe baat karne ki aadat nahi hai.",
+      "start": 26.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji samajh sakti hoon sir. Aapka order 42040, 649 rupaye ka mixer grinder hai, right?",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi. Uska address purana wala hai. Mujhe naye address pe bhejna hai.",
+      "start": 40.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, dispatch hone ke baad address change nahi ho sakta system mein. Aapko thoda dimaag se order karna chahiye tha na pehle.",
+      "start": 49.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya kaha aapne? Dimaag se? Aap mujhse aise baat kar rahi hain? Main senior citizen hoon!",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir maine bas ye bola ki system ka rule wahi hai.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapka tone bilkul galat hai beta. Manager se baat karwao meri abhi ke abhi.",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Manager abhi busy hain sir, aur address change ka koi option nahi hai mere paas.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aise kaise nahi hai? Main complaint karunga aapke khilaf.",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, jo karna hai kar lijiye, address change nahi hoga matlab nahi hoga.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ye kaisa tarika hai baat karne ka? Ticket number do apna.",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-9821. Kuch aur chahiye ya phone rakhun?",
+      "start": 106.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main abhi ke abhi customer grievance cell mein email likhta hoon tumhare naam ke sath.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, jo marzi kijiye. Kya aapko aur kisi cheez mein sahayata chahiye?",
+      "start": 120.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bilkul nahi. Tumse baat karke mera din kharab ho gaya.",
+      "start": 127.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, ShopKart call karne ke liye dhanyawad. Aapka din shubh rahe.",
+      "start": 134.0
+    }
+  ]
+}

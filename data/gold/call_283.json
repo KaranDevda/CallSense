@@ -1,0 +1,37 @@
+{
+  "call_id": "call_283",
+  "intent": "delivery_delay",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "10140",
+    "amount": 1599,
+    "product": "steel water bottle",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [
+    {
+      "rule_id": "R3",
+      "evidence_quote": "Good afternoon, Kavita ji. Let me check the status of order 10140 for the steel water bottle right away. I see here it was shipped via Delhivery and is currently delayed at the local hub due to heavy rain.",
+      "turn_index": 2
+    }
+  ],
+  "expected_actions": [
+    {
+      "tool": "create_task",
+      "key_args": {
+        "order_id": "10140",
+        "topic": "delivery_delay"
+      }
+    },
+    {
+      "tool": "flag_call_for_review",
+      "key_args": {
+        "rule_id": "R3"
+      }
+    }
+  ],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

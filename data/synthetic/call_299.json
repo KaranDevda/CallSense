@@ -1,0 +1,121 @@
+{
+  "call_id": "call_299",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayta kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I placed an order yesterday for a cotton kurta, order ID 62364, and I want to cancel it right now.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main aapka order cancel karne ki request note kar leti hoon. Ek minute dijiye mujhe check karne ke liye.",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Please check quickly. I don't want it to get dispatched, warna phir return ka jhanjhat hoga.",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh sakti hoon sir. Aapka order 62364, cotton kurta, 3999 rupaye ka hai. Isko abhi dispatch nahi kiya gaya hai.",
+      "start": 27.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, toh cancel karo na phir. Kyun time waste kar rahe ho?",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, main process kar rahi hoon. Security verification ke liye kya aap apna registered mobile number bata sakte hain?",
+      "start": 39.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it is 9876543210.",
+      "start": 45.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Imran ji. Aapka number verify ho gaya hai.",
+      "start": 51.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, so order cancelled successfully?",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, cancellation request system mein darj ho gayi hai. Yeh turant process ho jayegi kyunki item abhi warehouse mein hi hai.",
+      "start": 63.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And what about the refund? Paise kab tak account mein aayenge?",
+      "start": 70.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, cancellation ke baad refund hamari standard policy ke mutabiq 5 to 7 working days mein aapke original payment source par credit kar diya jayega.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Five to seven days? That's quite slow. Can't you do it faster?",
+      "start": 85.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, banking process ki wajah se itna time lagta hai, lekin hum poori koshish karenge ki yeh jaldi ho jaye.",
+      "start": 92.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine. Make sure it gets processed today itself.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aaj hi request raise ho chuki hai. Iske liye ek complaint ticket number T-84920 generate hua hai.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright, note kar liya maine ticket number. Will I get an SMS confirmation?",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, call disconnect hote hi aapko registered mobile number par SMS aur email dono mil jayenge.",
+      "start": 119.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Perfect. That is all I wanted. Thanks.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main aapki kuch aur sahayta kar sakti hoon aaj?",
+      "start": 130.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that's all. Bye.",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, aapka din shubh rahe!",
+      "start": 140.0
+    }
+  ]
+}
