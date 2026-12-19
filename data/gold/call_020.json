@@ -12,8 +12,8 @@
   "violations": [
     {
       "rule_id": "R6",
-      "evidence_quote": "Ji bilkul, aapka yeh issue note kar liya hai humne aur kal shaam 6 baje hum aapko callback karenge status batane ke liye.",
-      "turn_index": 16
+      "evidence_quote": "Haan ji Imran sir, aapki complaint main yahan darj kar chuka hoon aur technical team ko forward ho gayi hai.",
+      "turn_index": 30
     }
   ],
   "expected_actions": [

@@ -9,13 +9,7 @@
     "callback_time": null,
     "refund_promise_days": null
   },
-  "violations": [
-    {
-      "rule_id": "R8",
-      "evidence_quote": "Theek hai sir, bye.",
-      "turn_index": 30
-    }
-  ],
+  "violations": [],
   "expected_actions": [
     {
       "tool": "create_task",
@@ -27,5 +21,8 @@
   ],
   "tricky": null,
   "verified": false,
-  "warnings": []
+  "warnings": [
+    "evidence quote for R8 not found at turn 54",
+    "verified rules [] != spec ['R8']"
+  ]
 }

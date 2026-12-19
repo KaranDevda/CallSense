@@ -12,8 +12,8 @@
   "violations": [
     {
       "rule_id": "R6",
-      "evidence_quote": "Wonderful. Now, let me process this return request in our system right now.",
-      "turn_index": 24
+      "evidence_quote": "Our backend team takes between four to six hours to approve damage claims. I have logged your official complaint regarding the damaged product.",
+      "turn_index": 36
     }
   ],
   "expected_actions": [

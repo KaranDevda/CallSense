@@ -4,138 +4,238 @@
   "turns": [
     {
       "speaker": "agent",
-      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Main aapki kya sahayata kar sakti hoon?",
+      "text": "Namaste ShopKart customer support mein aapka swagat hai, mera naam Pooja hai. Main aapki kya sahayata kar sakti hoon?",
       "start": 0.0
     },
     {
       "speaker": "customer",
-      "text": "Hello, haan ji. Pata nahi yeh app kisne design kiya hai, itna confusing hai ki mujhe toh lag raha hai main maze mein phas gayi hoon.",
-      "start": 9.0
+      "text": "Haan namaste. Badi meherbani aapki app ki, pehli baar online shopping kari aur itna badhiya experience mila ki kya bataun.",
+      "start": 6.8
     },
     {
       "speaker": "agent",
-      "text": "Main samajh sakti hoon Ananya ji ki aapko app use karne mein thodi pareshani ho rahi hai. Main poori koshish karungi ki aapki help kar saku.",
-      "start": 16.0
+      "text": "Aapki pareshani samajh sakti hoon ma'am. Kya samasya aa rahi hai, kripya thoda batayengi?",
+      "start": 12.5
     },
     {
       "speaker": "customer",
-      "text": "Aapki meherbani hogi. Mujhe do alag alag cheezein puchni thi, ek toh mera refund abhi tak kyu nahi aaya, aur dusra jo bedsheet set mujhe mila woh pura fada hua hai.",
-      "start": 25.0
+      "text": "Pichle hafte maine ek bedsheet set mangwaya tha. App dekh ke laga world class service hogi, par khola toh pura phata hua nikla.",
+      "start": 18.2
     },
     {
       "speaker": "agent",
-      "text": "Ji bilkul, main dono baatein check kar leti hoon. Sabse pehle, kya aap mujhe apna registered phone number ya order id bata sakti hain?",
-      "start": 35.0
+      "text": "Sun kar bahut khed hua ma'am ki damaged product deliver hua. Main bilkul aapki madad karungi.",
+      "start": 25.1
     },
     {
       "speaker": "customer",
-      "text": "Order id hai 78617. Aur yeh mera pehla online order tha, mujhe toh lag raha hai aakhri bhi ban jayega.",
-      "start": 44.0
+      "text": "Toh maine return request daala tha aur ek ticket number bhi mila tha T 1043. Ab mujhe jaanna hai mera refund kahan atka hai.",
+      "start": 31.0
     },
     {
       "speaker": "agent",
-      "text": "Thank you Ananya ji, order id 78617 mil gaya hai mujhe. Ek second dijiye main details check karti hoon.",
-      "start": 52.0
+      "text": "Ji bilkul ma'am, refund status check karne ke liye kya aap mujhe apna order ID ya registered mobile number bata sakti hain?",
+      "start": 38.4
     },
     {
       "speaker": "customer",
-      "text": "Haan aaram se check kariye. 499 rupaye ka bedsheet set tha, itna shauk se mangwaya tha aur mila kya-- ekdam kachra.",
-      "start": 61.0
+      "text": "Haan likhiye, order ID hai 7 8 6 1 7.",
+      "start": 44.9
     },
     {
       "speaker": "agent",
-      "text": "Main dekh pa rahi hoon ki order 78617 ke liye aapne damaged product ki complaint pehle hi raise ki thi, jiska ticket number T-1043 hai.",
-      "start": 72.0
+      "text": "Dhanyawad. Aur suraksha ke liye kya main aapka shubh naam jaan sakti hoon?",
+      "start": 49.3
     },
     {
       "speaker": "customer",
-      "text": "Haan ticket number T-1043 toh mil gaya tha, par uske baad aage kya hua? Na refund aaya, na kisi ne phone kiya.",
-      "start": 81.0
+      "text": "Mera naam Ananya Das hai. App pe sab likha hai waise toh.",
+      "start": 54.0
     },
     {
       "speaker": "agent",
-      "text": "Ji, main check kar rahi hu ki aapka refund kahan tak pahucha hai. Aapka jo refund status hai woh abhi processing mein hai.",
-      "start": 90.0
+      "text": "Shukriya Ananya ji details verify karne ke liye. Main aapka record check kar rahi hoon, ek minute hold kijiyega please.",
+      "start": 59.5
     },
     {
       "speaker": "customer",
-      "text": "Processing mein toh pichle teen din se hai. Yeh processing kab khatam hogi, koi mahurat nikalwana padega kya?",
-      "start": 99.0
+      "text": "Haan haan hold pe hi hoon, online shopping mein aadha time toh wait hi karna padta hai.",
+      "start": 66.2
     },
     {
       "speaker": "agent",
-      "text": "Main samajh sakti hoon ki aapka experience thoda frustrating raha hai Ananya ji, khas taur par pehli baar order karne par.",
-      "start": 108.0
+      "text": "Wait karne ke liye shukriya ma'am. Main check kar pa rahi hoon order ID 78617 bedsheet set ke liye ticket T-1043 open hai.",
+      "start": 72.8
     },
     {
       "speaker": "customer",
-      "text": "Thoda nahi, bohot frustrating hai. Mera 499 rupaye atak gaya hai aur upar se fadi hui bedsheet mere paas padi hai.",
-      "start": 117.0
+      "text": "Haan wahi. 499 rupaye ka tha woh. Phata hua kapda bhej diya aur ab paise bhi gayab hain.",
+      "start": 80.1
     },
     {
       "speaker": "agent",
-      "text": "Ji, hamari policy ke mutabik jab pickup complete ho jata hai, uske baad 5 to 7 working days mein refund aapke original payment source par credit ho jata hai.",
-      "start": 128.0
+      "text": "Ma'am 499 rupaye ka jo refund hai, uske liye pickup kal schedule hua tha. Kya courier partner ne parcel pick kar liya hai?",
+      "start": 86.9
     },
     {
       "speaker": "customer",
-      "text": "Pickup toh kal hi ho gaya tha bhai. Toh ab yahan se 5-7 din aur wait karna padega? Wah!",
-      "start": 137.0
+      "text": "Aaya tha kal ek ladka leke gaya packet. Lekin app pe abhi bhi dikha raha hai return pending. Aisa lagta hai app khud hi confuse hai.",
+      "start": 95.0
     },
     {
       "speaker": "agent",
-      "text": "Haan ji, jaise hi pickup ka confirmation system mein update hota hai, wahan se 5-7 working days lagte hain amount reflect hone mein.",
-      "start": 147.0
+      "text": "Ma'am actual mein courier system se data update hone mein 24 ghante tak lag jate hain.",
+      "start": 102.4
     },
     {
       "speaker": "customer",
-      "text": "Aur agar is beech kuch aur gadbad ho gayi toh aap log fir naya ticket de doge bas.",
-      "start": 156.0
+      "text": "Wah, product bhejne mein itni jaldi aur update karne mein 24 ghante? Kamal ka system hai.",
+      "start": 108.7
     },
     {
       "speaker": "agent",
-      "text": "Bilkul nahi Ananya ji, aapka ticket T-1043 active hai aur main khud isko track kar rahi hoon ki jaldi process ho jaye.",
-      "start": 164.0
+      "text": "Aapki narazgi bilkul samajh sakti hoon Ananya ji. Main yahan se dekh rahi hoon ki pickup agent ne physically receive kar liya hai.",
+      "start": 115.5
     },
     {
       "speaker": "customer",
-      "text": "Chaliye theek hai, aap keh rahi hain toh maan leti hoon. Par sach mein, yeh app kaafi confusing hai, isko thoda simple banao.",
-      "start": 173.0
+      "text": "Toh mere 499 rupaye kab aayenge mere account mein? Ya uske liye bhi koi naya form bharna padega?",
+      "start": 122.9
     },
     {
       "speaker": "agent",
-      "text": "Aapka feedback humne note kar liya hai, main ise hamari tech team tak zaroor pahuncha dungi taaki app ko aur easy banaya ja sake.",
-      "start": 182.0
+      "text": "Nahi ma'am koi form nahi bharna padega. ShopKart ki refund policy ke mutabiq item warehouse inspection ke baad refund 5 se 7 working days mein process hota hai.",
+      "start": 130.6
     },
     {
       "speaker": "customer",
-      "text": "Theek hai Riya ji, bas mera paisa time pe wapas aa jaye, wahi sabse badi khushi hogi.",
-      "start": 191.0
+      "text": "5 se 7 din? Itna time kyun lagta hai bhai, damaged bedsheet bheji aapne aur saza customer ko?",
+      "start": 139.2
     },
     {
       "speaker": "agent",
-      "text": "Bilkul Ananya ji, aapka paisa secure hai aur 5-7 working days mein aapke account mein transfer ho jayega.",
-      "start": 199.0
+      "text": "Ma'am bank clearance aur quality check process hone mein thoda time lagta hai. Jaise hi warehouse mein packet scan hoga refund initiate ho jayega.",
+      "start": 146.8
     },
     {
       "speaker": "customer",
-      "text": "Haan umeed toh yahi hai. Aur toh koi sawaal nahi hai mera, aapne bata diya toh shukriya.",
-      "start": 208.0
+      "text": "Mujhe toh samajh hi nahi aata app mein kahan dekhna hota hai status. Har jagah alag option aata hai.",
+      "start": 154.5
     },
     {
       "speaker": "agent",
-      "text": "Shukriya ShopKart me call karne ke liye. Kya main kuch aur help kar sakti hoon aapki?",
-      "start": 216.0
+      "text": "Main aapko step by step guide kar deti hoon ma'am. Kya aap abhi app open kar sakti hain?",
+      "start": 161.0
     },
     {
       "speaker": "customer",
-      "text": "Nahi bas itna hi tha. Bye.",
+      "text": "Rukhiye... haan khol liya ShopKart app. Ab kahan jaana hai?",
+      "start": 166.7
+    },
+    {
+      "speaker": "agent",
+      "text": "Neeche right side mein 'Account' likha hoga icon par tap kijiye.",
+      "start": 172.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan dabaya, ab upar 'My Orders' dikh raha hai.",
+      "start": 177.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji wahan 'My Orders' par click karke order ID 78617 wale bedsheet set par tap kijiye.",
+      "start": 182.4
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai kiya... yahan par green color ka bar dikh raha hai, 'Return Picked Up' likha aa gaya abhi.",
+      "start": 189.3
+    },
+    {
+      "speaker": "agent",
+      "text": "Dekhiye ma'am, status abhi update ho gaya hai. Ab item warehouse transfer ho raha hai.",
+      "start": 196.2
+    },
+    {
+      "speaker": "customer",
+      "text": "Chalo shukr hai kuch toh chala aage. Par refund kaun se account mein aayega? Maine toh UPI se payment kiya tha.",
+      "start": 202.9
+    },
+    {
+      "speaker": "agent",
+      "text": "Ananya ji jis UPI account se aapne 499 rupaye pay kiye the, usi source account mein amount direct credit ho jayega.",
+      "start": 210.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe koi notification aayega kya jab paise transfer honge?",
+      "start": 217.4
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, jaise hi refund initiate hoga aapko registered mobile number aur email par SMS alert mil jayega.",
       "start": 223.0
     },
     {
+      "speaker": "customer",
+      "text": "Aur agar 5 se 7 din baad bhi paise na aaye toh phir se customer care mein gaana sunna padega?",
+      "start": 230.1
+    },
+    {
       "speaker": "agent",
-      "text": "Thank you, have a good day ahead!",
-      "start": 228.0
+      "text": "Aisa bilkul nahi hoga ma'am, par agar koi delay hota hai toh aap isi ticket ID T-1043 ka reference dekar humse contact kar sakti hain.",
+      "start": 237.9
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm... ticket number T 1043 note kiya hua hai maine.",
+      "start": 245.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, maine yahan system mein aapke case ko priority par mark kar diya hai taaki inspection jaldi complete ho sake.",
+      "start": 250.7
+    },
+    {
+      "speaker": "customer",
+      "text": "Pehli baar online shopping karke laga tha aasan hoga, yahan toh phati hui bedsheet return karne mein pura hafta nikal gaya.",
+      "start": 258.4
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki pareshani ke liye hum sharminda hain ma'am. Agli baar aapko aisi shikayat ka mauka nahi milega.",
+      "start": 266.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhte hain agli baar khareedenge ya nahi. Filhal toh bas mere 499 rupaye waqt pe aa jayein wahi kaafi hai.",
+      "start": 272.8
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap nishchint rahiye Ananya ji, aapka refund policy ke according 5 se 7 working days mein poora credit ho jayega.",
+      "start": 280.2
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Pooja ji, aapne dhang se samjha diya kam se kam.",
+      "start": 287.1
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bahut dhanyawad ma'am. Kya main aapki kisi aur cheez mein madad kar sakti hoon?",
+      "start": 292.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha, thank you.",
+      "start": 296.5
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad. Aapka din shubh rahe.",
+      "start": 300.9
     }
   ]
 }
