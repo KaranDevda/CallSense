@@ -4,48 +4,288 @@
   "turns": [
     {
       "speaker": "agent",
-      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "text": "नमस्कार, शॉपकार्ट में आपका स्वागत है। मेरा नाम अमित है। मैं आपकी क्या मदद कर सकता हूँ?",
       "start": 0.0
     },
     {
       "speaker": "customer",
-      "text": "नमस्ते बेटा। मेरा नाम अर्जुन रेड्डी है। मैंने अपने पोते के लिए एक स्टील वाटर बोतल मंगाई थी, आर्डर नंबर 29901 है। उसका पता बदलना है, गलत जगह डिलीवर हो रहा है।",
-      "start": 10.0
+      "text": "नमस्ते बेटा। मुझे बहुत चिंता हो रही है, मेरी मदद करो।",
+      "start": 5.2
     },
     {
       "speaker": "agent",
-      "text": "Ji Arjun ji, main aapka order check kar leta hoon. Ek minute dijiye. 3,999 rupaye ka item hai na?",
-      "start": 18.0
+      "text": "जी बिल्कुल, आप परेशान मत होइए। बताइए क्या समस्या है?",
+      "start": 9.5
     },
     {
       "speaker": "customer",
-      "text": "हाँ हाँ वही है। जल्दी करो, डिलीवरी कल ही है और पता बिल्कुल गलत गाँव का डल गया है।",
-      "start": 26.0
+      "text": "मैंने अपने पोते के लिए एक पार्सल मंगाया था, उसमें पता गलत डल गया है।",
+      "start": 14.1
     },
     {
       "speaker": "agent",
-      "text": "Arrey baba, aapko itna gussa hone ki zaroorat nahi hai. Aap jaise buzurg log har baat pe apna dimaag kyu kharaab karte hain? Itna chhota sa kaam hai, khud website pe nahi dekh sakte the kya?",
-      "start": 35.0
+      "text": "अच्छा, पता बदलना है। क्या मैं आपका शुभ नाम जान सकता हूँ?",
+      "start": 19.8
     },
     {
       "speaker": "customer",
-      "text": "क्या बदतमीजी है यह? मैं उम्र में तुमसे बड़ा हूँ और मदद मांग रहा हूँ, तुम मुझे डाँट रहे हो?",
-      "start": 44.0
+      "text": "हाँ, मेरा नाम अर्जुन रेड्डी है।",
+      "start": 24.3
     },
     {
       "speaker": "agent",
-      "text": "Aapki registered phone number se hi main verify kar raha hoon. Lekin aapka yeh rona dhona sunne ke liye mere paas poora din nahi hai, seedhi baat boliye address kya karna hai.",
-      "start": 52.0
+      "text": "धन्यवाद अर्जुन जी। सत्यापन के लिए कृपया अपना आर्डर नंबर बता दीजिए।",
+      "start": 28.0
     },
     {
       "speaker": "customer",
-      "text": "मुझे तुम्हारी सेवा नहीं चाहिए, तुम्हारी जुबान बहुत खराब है। मैं शिकायत करूँगा।",
-      "start": 60.0
+      "text": "आर्डर नंबर है 29901।",
+      "start": 33.5
     },
     {
       "speaker": "agent",
-      "text": "Aapki marzi hai, jo karna hai kariye. Kya main aapki koi aur sahayata kar sakta hoon?",
-      "start": 68.0
+      "text": "जी, 29901। एक क्षण रुकिए, मैं सिस्टम में देख रहा हूँ।",
+      "start": 37.9
+    },
+    {
+      "speaker": "customer",
+      "text": "हाँ, जल्दी देख लो बेटा।",
+      "start": 42.1
+    },
+    {
+      "speaker": "agent",
+      "text": "जी, यह एक steel water bottle का आर्डर है, जिसकी कीमत 3,999 रुपये है।",
+      "start": 46.0
+    },
+    {
+      "speaker": "customer",
+      "text": "हाँ, बिल्कुल वही 3,999 रुपये वाली बोतल है।",
+      "start": 52.4
+    },
+    {
+      "speaker": "agent",
+      "text": "ठीक है, अब आप मुझे नया डिलीवरी पता बता दीजिए।",
+      "start": 56.8
+    },
+    {
+      "speaker": "customer",
+      "text": "नया पता है, मकान नंबर 12, तिलक नगर।",
+      "start": 61.2
+    },
+    {
+      "speaker": "agent",
+      "text": "और शहर और पिनकोड क्या है सर?",
+      "start": 65.5
+    },
+    {
+      "speaker": "customer",
+      "text": "शहर तो हैदराबाद है, पिनकोड मुझे अपनी डायरी में देखना पड़ेगा।",
+      "start": 69.8
+    },
+    {
+      "speaker": "agent",
+      "text": "जी, देखकर बताइए।",
+      "start": 74.6
+    },
+    {
+      "speaker": "customer",
+      "text": "एक मिनट रुको... चश्मा कहाँ रख दिया मैंने...",
+      "start": 78.0
+    },
+    {
+      "speaker": "agent",
+      "text": "हाँ जी, आप आराम से ढूंढ लीजिए।",
+      "start": 82.3
+    },
+    {
+      "speaker": "customer",
+      "text": "हाँ, पिनकोड मिल गया, 500013 है।",
+      "start": 86.9
+    },
+    {
+      "speaker": "agent",
+      "text": "ठीक है, 500013। लैंडमार्क कोई पास में?",
+      "start": 91.5
+    },
+    {
+      "speaker": "customer",
+      "text": "हनुमान मंदिर के पास, मेन रोड पर।",
+      "start": 95.8
+    },
+    {
+      "speaker": "agent",
+      "text": "ठीक है, मैं इसे सिस्टम में अपडेट करने की कोशिश कर रहा हूँ।",
+      "start": 100.1
+    },
+    {
+      "speaker": "customer",
+      "text": "हो जाएगा ना बेटा? मुझे बहुत घबराहट हो रही है।",
+      "start": 104.9
+    },
+    {
+      "speaker": "agent",
+      "text": "सर, मैं चेक कर रहा हूँ। थोड़ा समय लगता है।",
+      "start": 109.5
+    },
+    {
+      "speaker": "customer",
+      "text": "गलत जगह तो नहीं चला जाएगा ना सामान?",
+      "start": 113.8
+    },
+    {
+      "speaker": "agent",
+      "text": "नहीं सर, वही तो देख रहा हूँ।",
+      "start": 117.2
+    },
+    {
+      "speaker": "customer",
+      "text": "अगर पोते को नहीं मिला तो वो उदास हो जाएगा।",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "जी सर, आप बार-बार एक ही बात मत बोलिए, काम करने दीजिए।",
+      "start": 125.6
+    },
+    {
+      "speaker": "customer",
+      "text": "अरे बेटा, मैं बुजुर्ग हूँ, इसलिए चिंता में पूछ रहा हूँ।",
+      "start": 130.4
+    },
+    {
+      "speaker": "agent",
+      "text": "सिस्टम में एरर आ रहा है, शिपमेंट पैक हो चुका है।",
+      "start": 135.2
+    },
+    {
+      "speaker": "customer",
+      "text": "पैक हो चुका है? तो क्या अब पता नहीं बदलेगा?",
+      "start": 139.9
+    },
+    {
+      "speaker": "agent",
+      "text": "वही कोशिश कर रहा हूँ मैं।",
+      "start": 144.1
+    },
+    {
+      "speaker": "customer",
+      "text": "कृपया कुछ करिए ना, आप लोग इतनी बड़ी कंपनी चलाते हैं।",
+      "start": 147.8
+    },
+    {
+      "speaker": "agent",
+      "text": "अरे बुड्ढे, दिमाग मत खा मेरा, जब आर्डर कर रहा था तब अक्ल घास चरने गई थी क्या?",
+      "start": 152.5
+    },
+    {
+      "speaker": "customer",
+      "text": "ये क्या तरीका है बात करने का? तुम मुझसे ऐसे बोल रहे हो?",
+      "start": 158.9
+    },
+    {
+      "speaker": "agent",
+      "text": "मैं सिर्फ यह कह रहा हूँ कि शिप होने के बाद पता बदलना आसान नहीं होता।",
+      "start": 164.5
+    },
+    {
+      "speaker": "customer",
+      "text": "लेकिन तुमने मुझे बुड्ढा कहा और इतनी बदतमीजी से बोले!",
+      "start": 170.1
+    },
+    {
+      "speaker": "agent",
+      "text": "मैं क्षमा चाहता हूँ। चलिए मैं कूरियर टीम को विशेष अनुरोध भेज देता हूँ।",
+      "start": 175.7
+    },
+    {
+      "speaker": "customer",
+      "text": "मुझे तुम्हारी बात से बहुत ठेस पहुँची है।",
+      "start": 181.2
+    },
+    {
+      "speaker": "agent",
+      "text": "जी, गलती हो गई। मैंने नया पता डिलीवरी पार्टनर को फॉरवर्ड कर दिया है।",
+      "start": 185.8
+    },
+    {
+      "speaker": "customer",
+      "text": "तो क्या अब यह तिलक नगर वाले पते पर ही आएगा?",
+      "start": 191.4
+    },
+    {
+      "speaker": "agent",
+      "text": "हाँ, जब डिलीवरी बॉय निकलेगा तो वह आपके नए पते पर कॉल करके आएगा।",
+      "start": 196.2
+    },
+    {
+      "speaker": "customer",
+      "text": "क्या मुझे कोई मैसेज आएगा इसका?",
+      "start": 201.7
+    },
+    {
+      "speaker": "agent",
+      "text": "जी, आपके रजिस्टर्ड मोबाइल नंबर पर एसएमएस आ जाएगा।",
+      "start": 205.9
+    },
+    {
+      "speaker": "customer",
+      "text": "कितने दिन में पहुँचेगा यह?",
+      "start": 210.1
+    },
+    {
+      "speaker": "agent",
+      "text": "यह दो से तीन दिनों में डिलीवर हो जाएगा।",
+      "start": 214.3
+    },
+    {
+      "speaker": "customer",
+      "text": "अगर फिर भी पुराने पते पर चला गया तो?",
+      "start": 218.8
+    },
+    {
+      "speaker": "agent",
+      "text": "नहीं जाएगा सर, हमने कूरियर हब पर निर्देश दर्ज कर दिया है।",
+      "start": 223.1
+    },
+    {
+      "speaker": "customer",
+      "text": "ठीक है, उम्मीद करता हूँ कि सही जगह पहुँचे।",
+      "start": 228.4
+    },
+    {
+      "speaker": "agent",
+      "text": "बिल्कुल सही जगह पहुँचेगा, आप निश्चिंत रहें।",
+      "start": 233.0
+    },
+    {
+      "speaker": "customer",
+      "text": "ठीक है, बस यही काम था।",
+      "start": 237.2
+    },
+    {
+      "speaker": "agent",
+      "text": "जी, आपका नया पता अपडेट कर दिया गया है।",
+      "start": 241.1
+    },
+    {
+      "speaker": "customer",
+      "text": "शुक्रिया।",
+      "start": 245.0
+    },
+    {
+      "speaker": "agent",
+      "text": "क्या मैं आपकी किसी और चीज़ में सहायता कर सकता हूँ?",
+      "start": 248.1
+    },
+    {
+      "speaker": "customer",
+      "text": "नहीं, और कुछ नहीं चाहिए।",
+      "start": 252.6
+    },
+    {
+      "speaker": "agent",
+      "text": "शॉपकार्ट में कॉल करने के लिए धन्यवाद। आपका दिन शुभ हो।",
+      "start": 256.0
     }
   ]
 }

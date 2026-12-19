@@ -12,8 +12,8 @@
   "violations": [
     {
       "rule_id": "R5",
-      "evidence_quote": "Mata ji thoda sabr rakhiye na, aapko itna gussa karne ki zaroorat nahi hai. Roz roz check karne se paisa thodi na jaldi aa jayega.",
-      "turn_index": 6
+      "evidence_quote": "Aap faltu mein mera dimaag kharab mat kijiye, budhape mein samajh nahi aata kya ek baar mein.",
+      "turn_index": 22
     }
   ],
   "expected_actions": [
@@ -26,7 +26,5 @@
   ],
   "tricky": null,
   "verified": false,
-  "warnings": [
-    "turn count 15 far from target 43"
-  ]
+  "warnings": []
 }

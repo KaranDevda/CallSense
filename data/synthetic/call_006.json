@@ -4,33 +4,268 @@
   "turns": [
     {
       "speaker": "agent",
-      "text": "Namaskar, ShopKart customer care se main Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Pooja hai. Main aapki kya sahayata kar sakti hoon?",
       "start": 0.0
     },
     {
       "speaker": "customer",
-      "text": "Hello, namaste Riya ji. Maine ek phone cover order kiya tha aur wo return kar diya tha, mujhe uska refund abhi tak nahi mila hai.",
-      "start": 8.0
+      "text": "Haan ji namaste Pooja ji. Mujhe na mere refund ka status jaanna tha, kaafi din ho gaye hain.",
+      "start": 5.4
     },
     {
       "speaker": "agent",
-      "text": "Ji, main samajh sakti hoon. Main aapke refund ki status check kar leti hoon. Kya aap apna order ID bata sakti hain please?",
-      "start": 15.0
+      "text": "Ji zaroor, main aapki poori madad karungi. Kya aap mujhe apna order ID bata sakti hain?",
+      "start": 10.9
     },
     {
       "speaker": "customer",
-      "text": "Haan ji, order ID hai 9 6 1 4 9.",
-      "start": 23.0
+      "text": "Haan likhiye, order ID hai 96149.",
+      "start": 15.2
     },
     {
       "speaker": "agent",
-      "text": "Thank you. Ek minute dijiye, main system me check karti hoon ki refund kyun pending hai.",
-      "start": 30.0
+      "text": "Dhanyawaad. Suraksha ke liye kya main aapka poora naam jaan sakti hoon?",
+      "start": 19.8
     },
     {
       "speaker": "customer",
-      "text": "Theek hai ji, amount 499 rupaye tha.",
-      "start": 37.0
+      "text": "Mera naam Neha Kulkarni hai.",
+      "start": 23.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya Neha ji. Ek minute dijiye, main aapka account check kar rahi hoon.",
+      "start": 27.2
+    },
+    {
+      "speaker": "customer",
+      "text": "Ji ji, bilkul.",
+      "start": 30.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Neha ji, main dekh pa rahi hoon ki yeh order ek phone cover ka tha, jo aapne return kiya tha.",
+      "start": 35.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi, phone cover hi tha. Actually mere phone mein theek se fit nahi baith raha tha toh maine lauta diya tha.",
+      "start": 42.1
+    },
+    {
+      "speaker": "agent",
+      "text": "Samajh sakti hoon ma'am. Item pickup toh teen din pehle ho chuka hai hamare records ke mutabiq.",
+      "start": 48.3
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan delivery boy Monday ko hi le gaya tha. Par mere 499 rupaye abhi tak account mein wapas nahi aaye.",
+      "start": 54.9
+    },
+    {
+      "speaker": "agent",
+      "text": "Main check kar leti hoon ki refund initiate hua hai ya nahi. Please line par bane rahiye.",
+      "start": 61.2
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan theek hai, main hold par hoon.",
+      "start": 64.7
+    },
+    {
+      "speaker": "agent",
+      "text": "Line par bane rehne ke liye dhanyawaad Neha ji. Main dekh rahi hoon ki 499 rupaye ka refund hamari taraf se process ho gaya hai.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Process ho gaya hai? Par mere bank se koi message nahi aaya abhi tak.",
+      "start": 79.8
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, ShopKart ki policy ke anusaar refund aane mein 5-7 working days lagte hain.",
+      "start": 86.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin Pooja ji, jab courier wala le gaya tha toh usne kaha tha ki do din mein aa jayenge paise.",
+      "start": 92.4
+    },
+    {
+      "speaker": "agent",
+      "text": "Unhone shayad galat jaankari di ma'am, standard timeline 5-7 working days ki hi hoti hai.",
+      "start": 98.7
+    },
+    {
+      "speaker": "customer",
+      "text": "Par mera payment toh UPI se hua tha na, UPI ka refund toh turant aa jata hai aksar.",
+      "start": 104.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapki baat sahi hai ma'am, par warehouse se quality check pass hone ke baad finance team release karti hai.",
+      "start": 111.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh quality check kab pass hua tha?",
+      "start": 114.6
+    },
+    {
+      "speaker": "agent",
+      "text": "Quality check kal dopahar ko clear hua hai ma'am.",
+      "start": 118.9
+    },
+    {
+      "speaker": "customer",
+      "text": "Accha, kal dopahar ko clear hua tha.",
+      "start": 122.1
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, aur kal shaam ko refund reference generate ho chuka hai.",
+      "start": 126.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh fir bank tak aane mein itna samay kyun lagta hai?",
+      "start": 131.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Kyunki intermediate banking clearance mein thoda samay lagta hai ma'am, isme Saturday aur Sunday count nahi hote.",
+      "start": 138.4
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhiye 499 rupaye choti rakam ho sakti hai, par mere liye zaroori hai na. Mujhe doosra cover bhi order karna tha.",
+      "start": 145.9
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapki pareshani bilkul samajh sakti hoon Neha ji, aapka paisa poori tarah surakshit hai.",
+      "start": 152.3
+    },
+    {
+      "speaker": "customer",
+      "text": "Kahin aisa toh nahi hoga ki bank cancel kar de ya atak jaye?",
+      "start": 157.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi ma'am, bank se cancel nahi hoga, reference number successfully generate ho gaya hai.",
+      "start": 163.2
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya aap mujhe woh reference number de sakti hain?",
+      "start": 167.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, aap note kar lijiye. RRN number hai 849201948.",
+      "start": 173.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Rukhiye ek pen le loon... haan bataiye, 84920...",
+      "start": 178.6
+    },
+    {
+      "speaker": "agent",
+      "text": "849201948.",
+      "start": 182.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, maine note kar liya hai.",
+      "start": 185.3
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap chahein toh is number se apne bank mein bhi pata kar sakti hain.",
+      "start": 189.9
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin agar bank wale bole ki hamare paas nahi aaya, toh main kya karoon?",
+      "start": 195.1
+    },
+    {
+      "speaker": "agent",
+      "text": "Agar agle doh din mein credit nahi hota hai toh hum yahan se bank ko escalation bhej denge.",
+      "start": 201.7
+    },
+    {
+      "speaker": "customer",
+      "text": "Kya aap mere liye ek complaint register kar sakti hain iske baare mein? Taaki mere paas proof rahe.",
+      "start": 208.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Neha ji, main aapke liye ek complaint ticket raise kar deti hoon. Ek minute dijiye.",
+      "start": 214.2
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan, please bana dijiye.",
+      "start": 217.4
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka ticket number hai T-7391.",
+      "start": 222.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-7391, theek hai. Toh ab mujhe dobara call karna padega kya?",
+      "start": 228.3
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapko pareshan hone ki zaroorat nahi hai, main khud aapko call back karungi.",
+      "start": 234.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap kab call karengi mujhe?",
+      "start": 237.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapko parso subah 10 baje call back karke status update de dungi.",
+      "start": 242.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai, parso subah tak main wait kar leti hoon.",
+      "start": 248.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, tab tak ummeed hai aapke account mein 499 rupaye credit bhi ho jayenge.",
+      "start": 253.4
+    },
+    {
+      "speaker": "customer",
+      "text": "Umeed toh mujhe bhi yahi hai. Bahut dhanyawaad Pooja ji aapne itne acche se samjhaya.",
+      "start": 259.6
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai Neha ji. Kya main aapki kisi aur cheez mein sahayata kar sakti hoon?",
+      "start": 265.2
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas itna hi tha, thank you so much.",
+      "start": 268.9
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawaad. Aapka din shubh rahe!",
+      "start": 273.5
     }
   ]
 }

@@ -4,78 +4,218 @@
   "turns": [
     {
       "speaker": "agent",
-      "text": "Namaskar, ShopKart customer care mein aapka swagat hai. Mera naam Amit hai, main aapki kya sahayata kar sakta hoon?",
+      "text": "Namaste ShopKart customer care mein aapka swagat hai, mera naam Amit hai. Bataiye main aapki kya sahayata kar sakta hoon?",
       "start": 0.0
     },
     {
       "speaker": "customer",
-      "text": "Hello beta, humko bahut pareshaani ho rahi hai. Ye mera nahi, meri beti ka order tha study table lamp ka, aur usko refund abhi tak nahi mila.",
-      "start": 8.0
+      "text": "Haan beta... main Meera Bose bol rahi hoon. Mujhe bohot pareshani ho rahi hai, mere paise abhi tak wapas nahi aaye.",
+      "start": 6.8
     },
     {
       "speaker": "agent",
-      "text": "Ji namaste mata ji, main samajh sakta hoon ki aap pareshan hain. Kripya aap mujhe apna registered mobile number ya order ID bata sakte hain?",
-      "start": 16.0
+      "text": "Ji bilkul pareshan mat hoiye Meera ji, main refund status check kar leta hoon. Kya aap mujhe order number bata sakti hain?",
+      "start": 13.9
     },
     {
       "speaker": "customer",
-      "text": "Order id hai 4 8 3 9 9. Aur amount tha 1,299 rupaye. Ye 10 din ho gaye hain, paisa kahan gaya hamara?",
-      "start": 26.0
+      "text": "Haan haan likho beta... order number tha 4 8 3 9 9.",
+      "start": 21.4
     },
     {
       "speaker": "agent",
-      "text": "Ji ek minute dijiye, main check kar raha hoon system mein. Order ID 48399... study table lamp... haan ji, ye return toh successful ho gaya tha warehouse mein.",
-      "start": 35.0
+      "text": "Dhanyawad. Verification ke liye kya aap registered mobile number confirm kar sakti hain?",
+      "start": 27.2
     },
     {
       "speaker": "customer",
-      "text": "Toh phir refund kyu nahi aaya bank account mein? Roj check karte hain passbook, kuch nahi aaya hai.",
-      "start": 44.0
+      "text": "Mobile number... woh mere bete ka number tha 9 8 7 6 5 4 3 2 1 0. Usi se book kiya tha.",
+      "start": 33.5
     },
     {
       "speaker": "agent",
-      "text": "Mata ji thoda sabr rakhiye na, aapko itna gussa karne ki zaroorat nahi hai. Roz roz check karne se paisa thodi na jaldi aa jayega.",
-      "start": 54.0
+      "text": "Theek hai, details match ho gayi hain. Ek minute dijiye main screen par check kar raha hoon.",
+      "start": 41.2
     },
     {
       "speaker": "customer",
-      "text": "Kya bole aap? Hum gussa nahi karein toh kya karein? Mehnat ka paisa hai hamara, koi bheekh thodi maang rahe hain aapse!",
-      "start": 64.0
+      "text": "Haan dekho na, mere pote ke liye study table lamp mangwaya tha, par woh toota hua nikla tha.",
+      "start": 47.9
     },
     {
       "speaker": "agent",
-      "text": "Mera wo matlab nahi tha mata ji, lekin aap baat ko samajhti nahi hain aur bina baat ke chilla rahi hain.",
-      "start": 74.0
+      "text": "Ji Meera ji, main dekh pa raha hoon ki order 48399 study table lamp ka tha.",
+      "start": 56.4
     },
     {
       "speaker": "customer",
-      "text": "Hum chilla rahe hain? Aapka tameez dekh rahe hain hum! Aise baat kiya jata hai ek buzurg mahila se? Manager se baat karao hamari!",
-      "start": 85.0
+      "text": "Haan, aur 1,299 rupaye maine online pay kiye the apne pension account se.",
+      "start": 62.1
     },
     {
       "speaker": "agent",
-      "text": "Ji dekhiye, manager abhi busy hain aur wo aapki is choti si baat ke liye call nahi uthayenge. Complaint number T-1023 hai, wahi note kar lijiye.",
-      "start": 95.0
+      "text": "Ji bilkul, 1,299 rupaye ka payment dikh raha hai yahan par.",
+      "start": 69.3
     },
     {
       "speaker": "customer",
-      "text": "Ticket number pehle se T-1023 hai. Usi pe toh complaint chal raha hai! Aapko dhang se baat karna nahi aata, hum abhi iski shikayat karenge.",
-      "start": 107.0
+      "text": "Toh beta kab aayenge paise? Char din ho gaye delivery boy le gaya tha wapas.",
+      "start": 75.0
     },
     {
       "speaker": "agent",
-      "text": "Theek hai ji, jo karna hai kar lijiye. Refund policy ke hisaab se 5 se 7 working days lagte hain, abhi aur kuch janna hai kya?",
-      "start": 117.0
+      "text": "Item hamare warehouse par 2 din pehle deliver hua hai inspection ke liye.",
+      "start": 82.2
     },
     {
       "speaker": "customer",
-      "text": "Bilkul nahi baat karni aapse. Bahut badtameez ho aap. Khuda hafiz.",
-      "start": 126.0
+      "text": "Par courier wala bola tha turant mil jayega paisa jaise hi woh scan karega.",
+      "start": 88.7
     },
     {
       "speaker": "agent",
-      "text": "Theek hai, dhanyawaad ShopKart call karne ke liye, aapka din shubh ho.",
-      "start": 133.0
+      "text": "Nahi ma'am, return pickup hone ke baad quality check hota hai warehouse mein.",
+      "start": 95.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Arey par mere paas toh pehle se ek ticket number bhi hai beta, T-1023 likha tha message mein.",
+      "start": 102.4
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ticket T-1023 par hi refund initiate karne ki process chal rahi hai.",
+      "start": 110.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh kitna samay aur lagega? Mujhe samajh nahi aa raha bank jaana padega kya?",
+      "start": 116.5
+    },
+    {
+      "speaker": "agent",
+      "text": "Bank jaane ki jarurat nahi hai ma'am, policy ke mutabik refund 5-7 working days mein account mein aata hai.",
+      "start": 123.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Par 5-7 din kab se ginna hai? Jab order diya tha tab se ya jab wapas diya?",
+      "start": 132.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Jab return warehouse pahuchta hai tab se 5-7 working days lagte hain.",
+      "start": 138.6
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin mujhe mobile par bank ka koi sandesh nahi aaya abhi tak.",
+      "start": 145.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap faltu mein mera dimaag kharab mat kijiye, budhape mein samajh nahi aata kya ek baar mein.",
+      "start": 151.7
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeh kya badtameezi hai beta? Main toh bas aapse seedha sawal pooch rahi thi.",
+      "start": 160.3
+    },
+    {
+      "speaker": "agent",
+      "text": "Main keh raha hoon ki warehouse check complete hone ke baad hi bank transfer hota hai.",
+      "start": 167.9
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh warehouse ka check kab khatam hoga? Aaj dopahar tak ho jayega?",
+      "start": 175.4
+    },
+    {
+      "speaker": "agent",
+      "text": "QC inspection mein aam taur par 24 se 48 ghante lagte hain.",
+      "start": 182.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, par mere 1,299 rupaye surakshit toh hain na? Kahin kat toh nahi jayenge?",
+      "start": 188.7
+    },
+    {
+      "speaker": "agent",
+      "text": "Poora amount 1,299 rupaye original payment source mein hi wapas credit hoga.",
+      "start": 196.1
+    },
+    {
+      "speaker": "customer",
+      "text": "Original source matlab jis account se kata tha usi mein aayega na?",
+      "start": 203.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, pension account ke card se hua tha toh usi khate mein credit aayega.",
+      "start": 209.5
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur agar agle hafte tak nahi aaya toh mujhe kya karna hoga?",
+      "start": 216.2
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap ticket number T-1023 ko reference dekar hume dobara call kar sakti hain.",
+      "start": 222.8
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap log koi message bhejenge jab refund release hoga?",
+      "start": 229.4
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan, jaise hi refund process hoga registered mobile number par SMS aa jayega.",
+      "start": 235.9
+    },
+    {
+      "speaker": "customer",
+      "text": "SMS bete ke number par aayega ya mere number par?",
+      "start": 242.7
+    },
+    {
+      "speaker": "agent",
+      "text": "Jo registered number aapne 9876543210 bataya usi par alert aayega.",
+      "start": 249.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha theek hai, main bete ko bol dungi dhyan rakhne ke liye.",
+      "start": 255.8
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, aur koi jaankari chahiye aapko is order ke baare mein?",
+      "start": 262.3
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, bas yahi pata karna tha. Agli baar thoda tameez se baat karna seekho.",
+      "start": 268.1
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart mein call karne ke liye dhanyawad. Kya main aapki kisi aur cheez mein sahayata kar sakta hoon?",
+      "start": 275.5
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi, bas itna hi.",
+      "start": 282.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya Meera ji, aapka din shubh ho.",
+      "start": 285.4
     }
   ]
 }

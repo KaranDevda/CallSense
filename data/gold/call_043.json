@@ -12,8 +12,8 @@
   "violations": [
     {
       "rule_id": "R5",
-      "evidence_quote": "Arrey baba, aapko itna gussa hone ki zaroorat nahi hai. Aap jaise buzurg log har baat pe apna dimaag kyu kharaab karte hain? Itna chhota sa kaam hai, khud website pe nahi dekh sakte the kya?",
-      "turn_index": 4
+      "evidence_quote": "अरे बुड्ढे, दिमाग मत खा मेरा, जब आर्डर कर रहा था तब अक्ल घास चरने गई थी क्या?",
+      "turn_index": 34
     }
   ],
   "expected_actions": [
@@ -33,7 +33,5 @@
   ],
   "tricky": null,
   "verified": false,
-  "warnings": [
-    "turn count 9 far from target 57"
-  ]
+  "warnings": []
 }

@@ -27,8 +27,5 @@
   ],
   "tricky": "near_violation",
   "verified": false,
-  "warnings": [
-    "turn count 6 far from target 53",
-    "callback_time phrase not found verbatim"
-  ]
+  "warnings": []
 }
