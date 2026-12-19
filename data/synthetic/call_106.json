@@ -1,0 +1,151 @@
+{
+  "call_id": "call_106",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Amit. Main aapki kya sahayata kar sakta hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello bhaiya, maine na ek phone cover order kiya tha app se, par mujhe uska address change karna hai. Pata nahi kaise hoga.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapka address update karne mein help karta hoon. Pehle aap mujhe apna order id bata sakte hain please?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, order id hai 66143 aur amount 1299 rupaye hai.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you ji. 66143 order id hai. Ek minute dijiye, main check kar raha hoon system mein.",
+      "start": 31.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aaram se dekhiye. Main pehli baar use kar rahi hoon ye app toh mujhe thoda confusion ho raha hai.",
+      "start": 39.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Koi baat nahi Fatima ji, sab samajh aa jayega. Aapka order phone cover ke liye hai, 1299 rupaye ka, right?",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi wala. Abhi wo out for delivery nahi hua hai na? Mujhe delivery address dusre mohalle ka dena hai.",
+      "start": 56.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Madam, main dekh raha hoon ki ye order already dispatch ho chuka hai hamare hub se.",
+      "start": 64.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Acha? Dispatch ho gaya? Toh ab kya address nahi badal sakta kya?",
+      "start": 71.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, dispatch hone ke baad system mein direct address modification ka option nahi hota hai.",
+      "start": 79.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Are yaar, mujhe kisi aur jagah jana tha aur parcel wahan pahunch jayega toh problem hogi. Koi toh tarika hoga na?",
+      "start": 87.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap delivery boy ko phone karke bol sakti hain jab wo aapko call karega parcel ke liye.",
+      "start": 95.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Par agar wo dusre raste chala gaya toh? Mujhe ye aise nahi chalega, mujhe kisi bade officer se baat karni hai jo ye change kar sake.",
+      "start": 103.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Madam officer nahi bolte, supervisor bolte hain. Par main bata raha hoon na ki system allow nahi kar raha.",
+      "start": 112.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main bol rahi hoon mujhe supervisor se baat karni hai, aap please line transfer kijiye.",
+      "start": 120.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Dekhiye baat karne se bhi policy change nahi hogi, dispatch ke baad address change nahi hota hai.",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aap meri baat kyun nahi sun rahe ho? Mujhe senior manager ya supervisor se connect karo abhi.",
+      "start": 136.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main khud senior agent hoon yahan par, mere paas bhi wahi system access hai jo baakiyon ke paas hai.",
+      "start": 144.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh bhi aapko transfer karna padega, ye kaisa customer service hai ki aap help bhi nahi kar rahe aur aage bhi nahi bhej rahe.",
+      "start": 152.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap gussa mat hoiye Fatima ji. Delivery partner jab aapko call karega tab aap unko naya address bata dena, wo le aayenge.",
+      "start": 160.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mujhe ye risk nahi lena hai. Aap please mera ticket number do aur supervisor ko phone lagao.",
+      "start": 168.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai, main aapka ek complaint raise kar deta hoon jiska ticket id T-1105 rahega.",
+      "start": 176.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ticket id se kya hoga? Mera address change karo ya supervisor se baat karao.",
+      "start": 184.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ticket id T-1105 ke zariye hamari team 24 ghante mein aapko update degi ki package wapas warehouse jayega ya nahi.",
+      "start": 192.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aapne meri ek bhi baat nahi maani aur na hi supervisor se baat karwayi. Ye bohot hi kharab service hai.",
+      "start": 200.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Maine aapko process bata diya hai madam, dispatch order ka address change nahi ho sakta.",
+      "start": 208.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai fir, rakh raha hoon phone, aapko jo karna hai karo.",
+      "start": 216.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan theek hai, thank you for calling ShopKart. Good bye.",
+      "start": 224.0
+    }
+  ]
+}

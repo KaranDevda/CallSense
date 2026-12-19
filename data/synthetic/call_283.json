@@ -1,0 +1,101 @@
+{
+  "call_id": "call_283",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namनमस्कार, thank you for calling ShopKart support. My name is Amit. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, I am Kavita Joshi. I placed an order for steel water bottle for my shop, order number 10140, worth 1,599 rupaye. It was supposed to arrive three days ago! Where is my stock?",
+      "start": 5.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Good afternoon, Kavita ji. Let me check the status of order 10140 for the steel water bottle right away. I see here it was shipped via Delhivery and is currently delayed at the local hub due to heavy rain.",
+      "start": 12.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Rain? It has been sitting at your hub for four days! My shop customers are asking for these bottles. This is terrible service.",
+      "start": 20.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration, ma'am. Running a shop means timely inventory is crucial. Let me see what else I can do from my side.",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "What can you do? Just cancel it and refund my money. I will buy from wholesale market directly.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can definitely process a cancellation and refund for you, Kavita ji. Since the item is already out for delivery today, I will raise a return-to-origin request.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Out for delivery? Your tracking system is useless. First it says delayed, now out for delivery. If it comes today, I have to refuse it.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes ma'am, once the delivery executive arrives, you can simply refuse the package and tell him to return it to ShopKart.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "And how many days will my 1,599 rupaye take to come back to my account?",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "According to ShopKart refund policy, once the courier marks the item as returned to warehouse, the refund will be processed within 5-7 working days.",
+      "start": 74.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, make sure it is credited to my original payment method quickly.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji ma'am, it will automatically go back to your original payment source. I have also raised a formal complaint ticket for this delivery delay, your ticket number is T-8942.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine. Note down that my business suffered because of this delay.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Noted, ma'am. I have added your feedback regarding the courier delay to the complaint notes as well.",
+      "start": 105.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright. Is there anything else needed from my end?",
+      "start": 112.0
+    },
+    {
+      "speaker": "agent",
+      "text": "No ma'am, everything is updated from my side. Is there anything else I can help you with today?",
+      "start": 118.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all. Thank you.",
+      "start": 125.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, Kavita ji. Have a great day ahead and good luck with your shop!",
+      "start": 131.0
+    }
+  ]
+}

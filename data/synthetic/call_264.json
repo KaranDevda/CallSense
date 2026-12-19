@@ -1,0 +1,181 @@
+{
+  "call_id": "call_264",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care se Riya baat kar rahi hoon. Main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta, mera naam Vikram Singh hai. Main bahut pareshaan ho gaya hoon. Mera paisa abhi tak wapas nahi aaya.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Vikram ji, main samajh sakti hoon ki aapko asuvidha hui hai. Kripya aap mujhe apna order id bata sakte hain?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Order id hai 4 8 4 1 1. Yeh bluetooth speaker mangwaya tha jo kharab nikla aur return kiya tha.",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, main system mein check kar leti hoon. Ek minute dijiye mujhe.",
+      "start": 32.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Jaldi kariye beta. Main retired schoolteacher hoon, mere paas poora din baithne ka samay nahi hai.",
+      "start": 39.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main dekh rahi hoon. Aapka order id 48411 hai aur product bluetooth speaker hai, 1,299 rupaye ka amount tha.",
+      "start": 48.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan wahi! 1299 rupaye mere account se kaat liye the jab order kiya tha. Return bhi ho gaya hafte bhar pehle.",
+      "start": 57.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, mujhe yahan pe ek purana ticket bhi dikh raha hai T-1263, jo ki is hi order se juda hua hai.",
+      "start": 65.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-1263 toh pichle hafte banaya tha jab maine phone kiya tha. Lekin abhi tak refund mere bank mein nahi aaya.",
+      "start": 74.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajh rahi hoon sir. Ticket T-1263 ke anusar refund process ho chuka hai hamari taraf se.",
+      "start": 83.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Process ho chuka hai toh kahan gaya paisa? Mere bank account mein toh ek paisa nahi aaya abhi tak!",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, main check kar leti hoon ki koi bank rejection toh nahi hua hai. Aap thoda sabar rakhiye.",
+      "start": 99.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Sabar hi toh kar rahe hain pichle das din se. Koi dhang se jawab hi nahi deta yahan.",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap gussa mat hoiye sir. Main poori koshish kar rahi hoon ki aapki yeh samasya jald se jald hal ho jaye.",
+      "start": 115.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hal tab hoga jab mere paise wapas milenge. Yeh 1299 rupaye ki baat hai, chote bacche ke pocket money jitna nahi hai.",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir. Maine aapke ticket T-1263 ki status ko update kar diya hai aur priority bhi badha di hai.",
+      "start": 133.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Priority badhane se kya hoga? Pehle bhi bola tha ki priority high kar rahe hain, par kuch nahi hua.",
+      "start": 141.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is baar main khud isko follow up karungi sir. Hamari company ki policy ke mutabik refund 5 se 7 working days mein credit ho jata hai.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "7 working days toh kab ke nikal gaye beta. Aaj 9th day hai.",
+      "start": 158.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Oh, achha. Agar 7 working days se zyada ho gaye hain toh main isko finance team ko escalate kar deti hoon turant.",
+      "start": 166.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan karo escalate. Mujhe mera paisa chaahiye jaldi se.",
+      "start": 174.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, maine finance team ko high priority alert bhej diya hai is ticket T-1263 ke andar.",
+      "start": 182.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai. Kya mujhe koi naya ticket number milega ya purana hi chalega?",
+      "start": 190.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka purana ticket T-1263 hi active rahega sir, usi mein update kiya hai maine saari details.",
+      "start": 198.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye theek hai. Phir yeh bataiye ki kitne din mein paisa aa jayega mere account mein?",
+      "start": 206.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, escalate karne ke baad aamtaur par 2 se 3 working days lagte hain bank ke end se reflect hone mein.",
+      "start": 215.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Agar is baar bhi nahi aaya na, toh main consumer forum mein complaint karunga. Bahut ho gaya ab.",
+      "start": 223.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main samajhti hoon aapka gussa sir, aur main aashwasan deti hoon ki is baar aisi der nahi hogi.",
+      "start": 231.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Dekhte hain. Mere paas ticket T-1263 ka message bhi hai mobile par.",
+      "start": 239.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, aap us ticket number ko sambhal kar rakhiye. Ussi se saari jankari mil jayegi aapko.",
+      "start": 246.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta. Aapne baat acche se suni, uske liye dhanyawad.",
+      "start": 254.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Shukriya sir, aapne itna samay diya. Kya main aapki kisi aur cheez mein sahayata kar sakti hoon?",
+      "start": 261.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, filhal aur kuch nahi chahiye. Bas mera paisa wapas aa jaye.",
+      "start": 269.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, aapka paisa jald hi mil jayega. ShopKart mein call karne ke liye dhanyawad, aapka din shubh ho.",
+      "start": 277.0
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "call_id": "call_298",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, welcome to ShopKart customer support, my name is Amit. Aapki main kaise help kar sakta hu?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello Amit, maine ek mixer grinder order kiya tha order number 2 8 8 5 6, aur iska amount hai 4 9 9 rupaye. Mujhe ye cancel karana hai urgent.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Meera ji, main aapka order 2 8 8 5 6 check kar raha hu ek minute dijiye.",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji jaldi kijiye, mujhe thoda anxious feel ho raha hai kyunki ye wrong address pe dispatch na ho jaye.",
+      "start": 23.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka order successfully screen pe show ho raha hai, mixer grinder worth 4 9 9 rupaye. Main abhi cancellation request file kar deta hu.",
+      "start": 30.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, aur iska refund kitne din mein aayega?",
+      "start": 38.0
+    },
+    {
+      "speaker": "agent",
+      "text": "ShopKart ke policy ke mutabiq refund aapke original payment source mein 5 se 7 working days ke andar credit ho jayega.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Pichli baar bhi 5-7 din lage the, I know the process. Lekin kya iska koi ticket number milega mujhe?",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, main aapko ticket number generate karke de deta hu.",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, note down karva dijiye.",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka complaint ticket number hai T-9921.",
+      "start": 72.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-9921, right? Note kar liya maine.",
+      "start": 80.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji, bilkul theek.",
+      "start": 86.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur kuch karna padega kya cancellation ke liye?",
+      "start": 91.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Nahi, aur kuch nahi karna hai. Cancellation request successfully submit ho chuki hai.",
+      "start": 97.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great, thank you Amit.",
+      "start": 104.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for contacting ShopKart, have a good day.",
+      "start": 110.0
+    }
+  ]
+}

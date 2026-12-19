@@ -1,0 +1,141 @@
+{
+  "call_id": "call_236",
+  "language": "english",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello, thank you for calling ShopKart customer support, my name is Riya. How can I help you today?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, I placed an order earlier today for a bedsheet set, order number 61522. I need to change the delivery address immediately.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I can certainly help you with that, Mr. Verma. Could you please share your registered mobile number for verification?",
+      "start": 16.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, it is 9876543210. Listen, I need this address changed to my office address in Koramangala. Why is your app not letting me edit it directly once placed?",
+      "start": 24.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for verifying, sir. Once an order is successfully placed in our system, our app restricts direct modifications because the item is already being processed at our fulfillment center.",
+      "start": 33.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Well, that is extremely inconvenient! I use ShopKart all the time and this is a terrible limitation. You people should update your app!",
+      "start": 41.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I completely understand your frustration, sir, and I apologize for the inconvenience caused by this system limitation. However, I am here to assist you with this right now.",
+      "start": 50.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Look, I am losing patience here, why can't you just fix it with one click? It is just a simple address update! Do your job properly!",
+      "start": 59.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, I hear your concern and I am noting down your new address details right now. Please share the complete new street address and pincode for Koramangala.",
+      "start": 68.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Fine! It is Flat number 402, Sunshine Apartments, 3rd Main Road, Koramangala 4th Block, Bangalore 560034.",
+      "start": 76.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, Mr. Verma. Let me read that back to you: Flat 402, Sunshine Apartments, 3rd Main Road, Koramangala 4th Block, Bangalore, pincode 560034.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, that is correct. And the amount for this bedsheet set was 649 rupaye, right? Just making sure no extra charges apply for this change.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "That is correct, sir, the total amount is 649 rupaye and there are no extra charges for updating the delivery address.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Good. Make sure it goes to this new address because I will not be at home to receive the package.",
+      "start": 108.0
+    },
+    {
+      "speaker": "agent",
+      "text": "I have successfully submitted the address modification request for your order 61522. The logistics team has been notified.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "How long will it take for this update to reflect in the tracking system? I want to be 100 percent sure.",
+      "start": 124.0
+    },
+    {
+      "speaker": "agent",
+      "text": "It usually takes up to 4 hours for our courier partner to update the delivery routing in their system.",
+      "start": 132.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Alright. Can I get a confirmation SMS or email once it is updated?",
+      "start": 140.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, absolutely. You will receive an SMS confirmation on your registered mobile number as soon as the courier partner acknowledges the address change.",
+      "start": 148.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, that is reassuring. I appreciate you handling this politely despite my annoyance earlier.",
+      "start": 156.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for your understanding, sir. We truly value you as a frequent ShopKart buyer.",
+      "start": 164.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Could you also give me a ticket number for this request just in case I need to follow up?",
+      "start": 172.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Certainly, sir. Your complaint and request reference ticket number is T-88421.",
+      "start": 180.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Noted. T-88421. Thanks for the quick note.",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Is there anything else I can assist you with today, Mr. Verma?",
+      "start": 196.0
+    },
+    {
+      "speaker": "customer",
+      "text": "No, that is all I needed. Have a good day.",
+      "start": 204.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for calling ShopKart, and have a wonderful evening ahead!",
+      "start": 212.0
+    }
+  ]
+}

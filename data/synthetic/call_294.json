@@ -1,0 +1,111 @@
+{
+  "call_id": "call_294",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer care mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 3.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello beta. Mera naam Sanjay Verma hai. Maine ek kuch dino pehle bluetooth speaker order kiya tha, usko mujhe cancel karna hai.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Sanjay ji, main aapka order cancel kar deti hoon. Kya aap mujhe apna order ID bata sakte hain?",
+      "start": 15.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order ID hai 10648.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, ek minute dijiye main check karti hoon... Ji, 10648 number order, bluetooth speaker, 1599 rupaye ka, right?",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan bilkul theek. Yahi wala hai.",
+      "start": 35.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka yeh order abhi dispatch nahi hua hai sir, toh main isko yahin se cancel kar sakti hoon. Kya main ise cancel kar doon?",
+      "start": 42.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, isko cancel hi karna hai. Mujhe ab nahi chahiye.",
+      "start": 49.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, main yeh order cancel kar rahi hoon. Aapka cancellation request darj ho gaya hai.",
+      "start": 56.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha beta, yeh batao ki mera jo paisa kata tha, woh wapas kaise milega?",
+      "start": 63.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Sir, payment aapne online kiya tha toh refund aapke usi source account mein 5 se 7 working days ke andar aa jayega.",
+      "start": 70.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, 5 se 7 din mein aa jayega na? Koi dikkat toh nahi hogi?",
+      "start": 77.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bilkul nahi sir, ShopKart ki policy ke mutabiq 5-7 working days mein refund safely process ho jata hai.",
+      "start": 84.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye yeh toh acchi baat hai. Mujhe ek complaint number bhi chahiye hoga, taaki main baad mein track kar saku.",
+      "start": 92.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Zaroor sir, main aapko ticket number de deti hoon. Aapka complaint ticket number hai T-5821.",
+      "start": 100.0
+    },
+    {
+      "speaker": "customer",
+      "text": "T-5821. Theek hai, maine note kar liya hai beta.",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achhe sir. Aapka order cancel ho gaya hai aur refund bhi 5-7 din mein mil jayega.",
+      "start": 114.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe aur kuch nahi chahiye. Dhanyawad.",
+      "start": 121.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Kya main iske alawa aapki koi aur sahayata kar sakti hoon?",
+      "start": 128.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, bas itna hi kaam tha. Shukriya.",
+      "start": 135.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, ShopKart mein call karne ke liye shukriya. Aapka din shubh ho.",
+      "start": 141.0
+    }
+  ]
+}

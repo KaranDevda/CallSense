@@ -1,0 +1,17 @@
+{
+  "call_id": "call_287",
+  "intent": "cancellation",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "72212",
+    "amount": 899,
+    "product": "wireless earbuds",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [],
+  "tricky": null,
+  "verified": false,
+  "warnings": []
+}

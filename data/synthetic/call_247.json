@@ -1,0 +1,241 @@
+{
+  "call_id": "call_247",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaste, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya madad kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello ma'am, mera naam Rahul Khanna hai. Maine ek order kiya tha apne shop ke liye, steel water bottle, usme address change karwana tha.",
+      "start": 7.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji namaskar Rahul ji. ShopKart mein call karne ke liye shukriya. Main aapka address change zaroor kar doongi. Kya aap mujhe apna order id bata sakte hain?",
+      "start": 14.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, order id hai 17128, aur amount 649 rupaye hai.",
+      "start": 21.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye Rahul ji, main system me order check kar leti hoon. 17128...",
+      "start": 28.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ma'am, aram se kijiye. Mera shop Lajpat Nagar me hai, par delivery mujhe dusre address par chahiye.",
+      "start": 36.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, maine order dekh liya hai. Steel water bottle hai quantity ek, aur price 649 rupaye. Address change ke liye naya address bataiye na please.",
+      "start": 44.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Naya address note kijiye. Shop number 45, Main Market, Kalkaji, New Delhi, pin code 110019.",
+      "start": 52.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek second main note kar rahi hoon. Shop number 45, Main Market, Kalkaji, New Delhi, pin code 110019. Yehi hai na sir?",
+      "start": 60.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji, bilkul theek hai. Ye address mere business ke liye hai toh wahi par deliver hona chahiye.",
+      "start": 67.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul, address update kar diya hai maine system me. Par ek choti si baat, kya ye order aapke registered number se hi hai na?",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ji haan, mera number wahi hai jo account me registered hai.",
+      "start": 82.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut achha sir. Address successfully change ho gaya hai naye address Kalkaji wale par. Dispatch hone se pehle update ho gaya toh koi issue nahi aayega.",
+      "start": 90.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek minute ma'am, mujhe yaad aya, Kalkaji wale me thoda confusion hai. Kya main address wapas purane wale par hi rakhu ya fir... rukiye, ek aur address hai mere paas.",
+      "start": 98.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, bataiye aapko kya karna hai? Aap chahte hain ki address change na karein ya koi aur address dalein?",
+      "start": 106.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Main confuse ho gaya hoon. Mera ek aur godown hai Okhla me. Agar waha bhejwa sakein toh aur bhi accha rahega mere business ke liye.",
+      "start": 113.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Acha Okhla me? Theek hai sir, hum dobara address change kar sakte hain jab tak order dispatch nahi hota. Aap Okhla ka complete address bata dijiye.",
+      "start": 121.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Okhla Phase 2, Industrial Area, Plot Number 12, New Delhi, pin code 110020.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Noted sir. Okhla Phase 2, Industrial Area, Plot Number 12, New Delhi, pin 110020. Main ise update kar deti hoon.",
+      "start": 135.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Par ek baat bataiye, kya ye pakka wahi deliver hoga na? Kyunki meri shop ke liye urgent chahiye water bottle.",
+      "start": 142.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, maine Okhla address save kar diya hai system me. Ye order ab aapke is naye address par hi aayega.",
+      "start": 150.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Waise ek baat aur, agar main chahu ki ye order cancel karke dobara order karu toh?",
+      "start": 157.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aap cancel bhi kar sakte hain sir, par address update ho chuka hai toh cancellation ki zaroorat nahi padni chahiye. Phir bhi aapki marzi hai.",
+      "start": 165.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi nahi, cancel nahi karte, address hi theek hai. Okhla wala address hi final rakhte hain.",
+      "start": 172.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut badhiya sir. Okhla Phase 2 wala address permanent kar diya hai is order ke liye.",
+      "start": 180.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Lekin mujhe thoda darr hai ki delivery boy fir bhi purane address par na chala jaye.",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aisa bilkul nahi hoga sir. Delivery partner ke app me live update ho jata hai. Unko Okhla ka hi location dikhega.",
+      "start": 196.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe aapki baat par bharosa hai. Par main ek baar apne supervisor ko bhi bolna chahta tha ki kya ye address change properly hua hai ya nahi, kya main kisi senior se baat kar sakta hoon?",
+      "start": 204.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul sir, agar aapko supervisor se baat karni hai toh main call transfer kar sakti hoon ya fir aapke liye ek complaint ticket raise kar deti hoon jisse senior aapko dekh lein.",
+      "start": 213.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ticket bana dijiye aur agar possible ho toh supervisor ko line par le aaiye.",
+      "start": 221.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek minute dijiye sir, main supervisor queue me transfer kar rahi hoon, aur aapka ticket T-1250 generate kar diya hai.",
+      "start": 228.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai ma'am, main hold par hu.",
+      "start": 235.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, line par bani rahiye, main check kar rahi hu ki senior available hain ya nahi.",
+      "start": 242.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan jaldi kikijiye thoda, mera shop ka time ho raha hai opening ka.",
+      "start": 250.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Samajh sakti hu Rahul ji. Senior officer currently busy hain, par unhone aapka note dekh liya hai aur address update confirm kar diya hai.",
+      "start": 258.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Chaliye agar confirm ho gaya hai tab toh koi baat nahi. Mujhe bas yehi tasalli chahiye thi.",
+      "start": 266.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji sir, aapka address Okhla Phase 2 wala hi locked hai.",
+      "start": 273.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Ek aur baat puchni thi, kya is steel water bottle par koi warranty hai?",
+      "start": 281.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji is product par 1 saal ki manufacturer warranty milti hai sir.",
+      "start": 288.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut accha. Aur payment toh maine online pehle hi kar di thi 649 rupaye.",
+      "start": 296.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Haan ji sir, prepaid order hai aapka, isliye payment ka koi issue nahi hai.",
+      "start": 303.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, mujhe aur kuch nahi puchna. Aapne mera address theek kar diya, uske liye thank you.",
+      "start": 310.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka swagat hai sir. ShopKart ke sath judne ke liye dhanyawad.",
+      "start": 317.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Have a nice day ma'am.",
+      "start": 324.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Aapka bhi din shubh ho sir. Kya main aapki koi aur sahayata kar sakti hoon?",
+      "start": 331.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi ma'am, aur koi help nahi chahiye. Bye.",
+      "start": 338.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai sir, bye, take care.",
+      "start": 345.0
+    }
+  ]
+}

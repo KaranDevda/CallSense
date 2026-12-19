@@ -1,0 +1,17 @@
+{
+  "call_id": "call_247",
+  "intent": "address_change",
+  "secondary_intent": null,
+  "entities": {
+    "order_id": "17128",
+    "amount": 649,
+    "product": "steel water bottle",
+    "callback_time": null,
+    "refund_promise_days": null
+  },
+  "violations": [],
+  "expected_actions": [],
+  "tricky": "changes_mind",
+  "verified": false,
+  "warnings": []
+}

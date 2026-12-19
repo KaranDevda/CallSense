@@ -1,0 +1,141 @@
+{
+  "call_id": "call_185",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar, ShopKart customer support mein aapka swagat hai. Mera naam Riya hai, main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Riya, suno na, maine ek order kiya tha running shoes ka, order number 18732 hai, aur woh aaj deliver hua hai par box mein product poora damaged nikla hai.",
+      "start": 9.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji Ananya ji, main samajh sakti hoon aapki pareshani. Aapko damaged product mila hai, yeh toh bilkul galat hua. Main aapka details check kar leti hoon ek minute.",
+      "start": 18.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan please jaldi karo yaar, meri ek meeting hai 15 minute mein, mujhe turant iska kuch solution chahiye.",
+      "start": 28.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main bilkul samajh rahi hoon aapka urgency. Main system mein dekh rahi hoon order ID 18732... yeh 2,499 rupaye ka running shoes ka order hai na?",
+      "start": 37.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan, wahi hai. 2499 rupaye ka order tha. Ab batao iska kya karna hai, return hoga ya replacement milega?",
+      "start": 48.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, iske liye humein ek complaint raise karni padegi aur kuch photos upload karni hongi damaged item ki. Lekin main abhi aapka verification ke liye registered phone number confirm karna chahti hoon, kya aap apna registered number bata sakti hain?",
+      "start": 57.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Mera number end mein 9823 hai. Jaldi karo na please.",
+      "start": 69.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you Ananya ji, verification complete ho gaya hai. Main aapke is damaged product ke case ke liye ek ticket generate kar rahi hoon.",
+      "start": 78.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ticket number kya hai?",
+      "start": 89.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji aapka ticket number hai T-89421. Aap please ShopKart app par jaakar 'My Orders' section se damaged shoes ki do-teen clear photos upload kar dijiye.",
+      "start": 96.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Photos toh main abhi office ke baad karungi upload, par mera refund kab tak aayega?",
+      "start": 107.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji jaise hi aap photos upload kar dengi aur hamara pickup boy item collect karke warehouse le aayega, uske baad hamari standard policy ke mutabiq 5-7 working days mein aapke source account mein refund credit ho jayega.",
+      "start": 116.0
+    },
+    {
+      "speaker": "customer",
+      "text": "5 se 7 working days? Itna time lagega? Mera meeting ka time ho raha hai, mujhe details ek baar SMS ya WhatsApp par bhej do please.",
+      "start": 128.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji bilkul Ananya ji, main saari ticket details aur instructions aapke registered WhatsApp number par bhejwa deti hoon.",
+      "start": 139.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Great. Aur haan, pickup ke liye koi specific time rakha ja sakta hai kya? Main subah 10 baje ke pehle ya shaam ko hi available hoti hoon.",
+      "start": 149.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main aapki pickup preference note kar leti hoon. Delivery executive jab aapko call karega toh aap unse time schedule karwa sakti hain.",
+      "start": 159.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, chalega. Aur kuch toh nahi chahiye na abhi mujhe?",
+      "start": 169.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji nahi, bas aapko photos upload karni hain. Main ek baar dobara cross-check kar leti hoon ki sab clear hai na.",
+      "start": 178.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan sab clear hai, thank you.",
+      "start": 188.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ek choti si request aur thi Ananya ji, kya main aapko aaj raat 8 baje ek callback kar sakti hoon yeh ensure karne ke liye ki aapne photos successfully upload kar di hain?",
+      "start": 195.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan aaj raat 8 baje kar lena, tab tak main free ho jaungi aur photos bhi upload kar dungi.",
+      "start": 206.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut-bahut shukriya Ananya ji. Maine apna note set kar liya hai, main aapko aaj raat 8 baje callback karungi.",
+      "start": 215.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai Riya, bye, meri meeting start ho rahi hai.",
+      "start": 225.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji, thank you for calling ShopKart. Have a great day ahead! Kya main aur kuch sahayata kar sakti hoon jaane se pehle?",
+      "start": 232.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi bas, thank you, bye!",
+      "start": 241.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, take care!",
+      "start": 247.0
+    }
+  ]
+}

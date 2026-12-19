@@ -1,0 +1,156 @@
+{
+  "call_id": "call_256",
+  "language": "hinglish",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Namaskar ShopKart mein aapka swagat hai, mera naam Riya hai. Aaj main aapki kya sahayata kar sakti hoon?",
+      "start": 0.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Beta namaste. Wo maine ek cotton kurta mangwaya tha, order number 21073 hai, usko cancel karna chahti hoon main.",
+      "start": 8.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji namaste ma'am. Main aapka order cancel karne mein poori madad karungi. Ek minute dijiye main details check karti hoon.",
+      "start": 16.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, kya aap apna registered phone number bata sakti hain confirmation ke liye?",
+      "start": 25.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan beta, mera number hai 9898234567.",
+      "start": 33.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Bahut-bahut dhanyawad ma'am details batane ke liye. Aapka cotton kurta 299 rupaye ka hai, right?",
+      "start": 41.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan ji beta, wahi daam hai uska.",
+      "start": 49.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am. Main dekh rahi hoon ki order abhi shipping ke liye ready ho raha hai warehouse se.",
+      "start": 57.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Arre beta, mujhe wo nahi chahiye abhi, tabhi maine phone kiya hai ki waqt pe cancel ho jaye.",
+      "start": 66.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main samajh sakti hoon ma'am. Main system mein cancellation request dal deti hoon abhi.",
+      "start": 75.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Kitna samay lagega beta isko process hone mein?",
+      "start": 83.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ma'am, kyunki order dispatching stage par hai, toh mujhe warehouse team se ek baar approval lena padega.",
+      "start": 91.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha achha, koi baat nahi beta, aap kar lijiye baat.",
+      "start": 99.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Iske liye main ek ticket number generate kar deti hoon, T-1256 hai ma'am.",
+      "start": 107.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai, ticket number main likh leti hoon. T-1256, hai na?",
+      "start": 116.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji haan bilkul sahi, T-1256.",
+      "start": 124.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Aur beta, mere paas pehle se ek aur ticket bhi tha, T-1255, uske baare mein bhi kuch pata chal sakta hai kya?",
+      "start": 133.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji main check kar leti hoon T-1255 ke baare mein bhi. Ek chota sa break lungi system check ke liye, line par rahiye.",
+      "start": 142.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Haan haan beta, aaram se dekhiye, koi jaldi nahi hai.",
+      "start": 151.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Dhanyawad ma'am wait karne ke liye. Ticket T-1255 jo hai wo aapki ek purani query thi jo resolve ho chuki hai.",
+      "start": 159.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Achha wo theek ho gaya tha, yaad aa gaya mujhe.",
+      "start": 168.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji. Abhi jo naya cancellation ka case hai order 21073 ke liye, wo warehouse se confirm hone ke baad hi aage badhega.",
+      "start": 176.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Toh mujhe kab tak pata chalega ki cancel hua ya nahi?",
+      "start": 185.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Main aapko call back karwa doongi ma'am, kal shaam 6 baje.",
+      "start": 193.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Theek hai beta, kal shaam 6 baje aap phone kar lijiyega.",
+      "start": 201.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ji zaroor ma'am. Main yahan note kar leti hoon ki kal shaam 6 baje aapko update dena hai.",
+      "start": 210.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Bahut shukriya beta, aapne bahut acche se baat ki.",
+      "start": 218.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Ye toh mera farz hai ma'am. Kya main aapki kuch aur sahayata kar sakti hoon aaj?",
+      "start": 226.0
+    },
+    {
+      "speaker": "customer",
+      "text": "Nahi beta, aur kuch nahi chahiye, bas yahi kaam tha.",
+      "start": 234.0
+    },
+    {
+      "speaker": "agent",
+      "text": "Theek hai ma'am, ShopKart mein call karne ke liye dhanyawad, aapka din shubh rahe!",
+      "start": 242.0
+    }
+  ]
+}
