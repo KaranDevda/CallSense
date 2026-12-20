@@ -180,3 +180,33 @@ def test_report_counts(specs):
         specs, ids, {}, None, {"rate": 0.05, "with_disagreement": 5, "checked": 100}
     )
     assert "transcripts generated: 100" in text and "5.0%" in text
+
+
+def test_review_loop_only_confirms_on_explicit_answer(tmp_path, monkeypatch):
+    import json
+
+    from app.datagen import review
+
+    gold = tmp_path / "gold"
+    syn = tmp_path / "syn"
+    gold.mkdir()
+    syn.mkdir()
+    base = {
+        "call_id": "",
+        "intent": "wrong_number",
+        "entities": {},
+        "violations": [],
+        "expected_actions": [],
+        "verified": False,
+        "warnings": [],
+    }
+    for cid in ("call_901", "call_902"):
+        (gold / f"{cid}.json").write_text(json.dumps({**base, "call_id": cid}))
+        (syn / f"{cid}.json").write_text(json.dumps({"turns": []}))
+    monkeypatch.setattr(review, "GOLD", gold)
+    monkeypatch.setattr(review, "SYNTHETIC", syn)
+    monkeypatch.setattr("app.datagen.split.candidates", lambda: ["call_901", "call_902"])
+    answers = iter(["y", "s"])
+    review.loop(ask=lambda _: next(answers))
+    assert json.loads((gold / "call_901.json").read_text())["verified"] is True
+    assert json.loads((gold / "call_902.json").read_text())["verified"] is False

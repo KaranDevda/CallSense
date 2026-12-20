@@ -3,6 +3,7 @@
 python -m app.datagen.review queue            # list the calls to read
 python -m app.datagen.review show call_017    # transcript + draft gold
 python -m app.datagen.review confirm call_017 # mark verified (edit the gold JSON first if wrong)
+python -m app.datagen.review loop             # walk the todo queue: show, then YOU press a key per call
 """
 
 import argparse
@@ -35,9 +36,32 @@ def confirm(call_id: str, ack_warnings: bool = False) -> None:
     print(f"{call_id} verified")
 
 
+def loop(ask=input) -> None:
+    """Walk the todo queue. Nothing is confirmed unless you answer y/a for that call."""
+    from app.datagen.split import candidates
+
+    todo = [c for c in candidates() if not read_json(GOLD / f"{c}.json").get("verified")]
+    for n, cid in enumerate(todo, 1):
+        show(cid)
+        warns = Gold.model_validate(read_json(GOLD / f"{cid}.json")).warnings
+        if warns:
+            print(f"\n!! WARNINGS: {warns}")
+        ans = ask(
+            f"\n[{n}/{len(todo)}] {cid}: y=confirm  a=confirm+ack warnings  s=skip  q=quit > "
+        )
+        ans = ans.strip().lower()
+        if ans == "q":
+            return
+        if ans in ("y", "a"):
+            try:
+                confirm(cid, ack_warnings=(ans == "a"))
+            except SystemExit as e:
+                print(e)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["queue", "show", "confirm"])
+    ap.add_argument("cmd", choices=["queue", "show", "confirm", "loop"])
     ap.add_argument("call_id", nargs="?")
     ap.add_argument("--ack-warnings", action="store_true")
     a = ap.parse_args()
@@ -47,6 +71,8 @@ def main() -> None:
         for c in candidates():
             g = read_json(GOLD / f"{c}.json")
             print(c, "VERIFIED" if g.get("verified") else "todo")
+    elif a.cmd == "loop":
+        loop()
     elif a.cmd == "show":
         show(a.call_id)
     else:

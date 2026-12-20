@@ -54,7 +54,8 @@ def known_call_ids() -> dict[str, Path]:
     out: dict[str, Path] = {}
     for d in (SYNTHETIC, SAMPLES):
         for p in sorted(d.glob("*.json")):
-            out[p.stem] = p
+            if p.stem.startswith(("call_", "sample_")):  # skip report files like alignment_summary
+                out[p.stem] = p
     return out
 
 
