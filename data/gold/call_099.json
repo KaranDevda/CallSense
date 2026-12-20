@@ -19,6 +19,7 @@
     }
   ],
   "tricky": "changes_mind",
-  "verified": false,
-  "warnings": []
+  "verified": true,
+  "warnings": [],
+  "verified_at": "2026-12-20T07:32:02+00:00"
 }
