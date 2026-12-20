@@ -317,7 +317,9 @@ def main() -> None:
         raise SystemExit("re-run with --yes to start (this may spend API money)")
     if a.cache_only:
         deps.client = CacheOnlyClient()
-    elif not settings.anthropic_api_key:
+    elif settings.llm_provider == "openai_compat" and not settings.llm_api_key:
+        raise SystemExit("LLM_API_KEY is empty (put it in .env), or use --cache-only")
+    elif settings.llm_provider != "openai_compat" and not settings.anthropic_api_key:
         raise SystemExit("ANTHROPIC_API_KEY is empty (put it in .env), or use --cache-only")
 
     t0 = time.time()
