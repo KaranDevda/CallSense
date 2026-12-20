@@ -18,6 +18,7 @@
   ],
   "expected_actions": [],
   "tricky": null,
-  "verified": false,
-  "warnings": []
+  "verified": true,
+  "warnings": [],
+  "verified_at": "2026-12-20T07:24:20+00:00"
 }

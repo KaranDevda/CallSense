@@ -20,6 +20,7 @@
     }
   ],
   "tricky": "near_violation",
-  "verified": false,
-  "warnings": []
+  "verified": true,
+  "warnings": [],
+  "verified_at": "2026-12-20T07:23:29+00:00"
 }

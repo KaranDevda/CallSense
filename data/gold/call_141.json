@@ -12,6 +12,7 @@
   "violations": [],
   "expected_actions": [],
   "tricky": "changes_mind",
-  "verified": false,
-  "warnings": []
+  "verified": true,
+  "warnings": [],
+  "verified_at": "2026-12-20T07:23:41+00:00"
 }
