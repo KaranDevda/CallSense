@@ -16,7 +16,7 @@ jobs:
       - run: uv python install 3.12
       - name: Lint
         run: cd backend && uv run ruff check . ../eval && uv run ruff format --check . ../eval
-      - name: Tests (no real API calls: every test uses a fake client)
+      - name: "Tests (no real API calls: every test uses a fake client)"
         run: cd backend && uv run pytest -q
         env:
           TEST_DATABASE_URL: postgresql://callsense:callsense@localhost:5432/callsense_test
