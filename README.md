@@ -21,6 +21,12 @@ are orchestrated by LangGraph; actions execute through a custom MCP server over 
 > and a frozen 50 dev / 100 test split. **The evaluation (E0–E5) has not been run yet**, so there are no result
 > numbers; the results table stays empty until `eval/results/` has output. See [Current status](#current-status).
 
+## The problem
+
+After a support call, someone has to write the notes, spot what the agent did wrong and create the follow-ups. A model
+can draft all of that, but it can also invent a violation or change a customer record it should not touch. CallSense
+lets agents do the reading and drafting, and keeps the evidence checks and the approval in code.
+
 ## See it
 
 <img src="docs/media/call.webp" width="100%" alt="A call page: the agent pipeline above the masked transcript">
@@ -205,6 +211,15 @@ Without an API key the dashboard loads and runs fail cleanly with a visible erro
 Dashboard pages: **Calls** (`/`), call detail (`/calls/[id]`: summary, entities, compliance flags, actions blocked
 by guardrails), **Review queue** (`/queue`), **Trace timeline** (`/trace/[id]`), **Evaluation** (`/results`).
 
+### Configuration
+| Variable in `.env` | Purpose |
+|---|---|
+| `DATABASE_URL` | Postgres connection |
+| `ANTHROPIC_API_KEY` | Key for the default provider |
+| `MODEL_SONNET`, `MODEL_HAIKU` | Model used for each role |
+| `LLM_PROVIDER=openai_compat`, `LLM_BASE_URL`, `LLM_API_KEY` | Use an OpenAI-compatible provider instead |
+| `CACHE_DIR` | Where model replies are cached |
+
 From the command line:
 ```
 make run CALL=call_017                  # run one call through the graph (pauses for approval)
@@ -257,7 +272,7 @@ Rebuilding the dataset (already done, outputs are committed): `make specs`, `mak
 | Synthetic data | 300 specs, 300 transcripts, alignment check run |
 | Gold labels and split | 150 of 300 human-verified; 50 dev / 100 test split frozen |
 | Evaluation E0–E5, judge agreement check | **Not run** (`eval/results/` is empty) |
-| CI | Configured, but GitHub cannot parse `.github/workflows/ci.yml` (line 19: the step name contains an unquoted `: `), so runs fail before starting |
+| CI | Passing on `main`: ruff, all 97 backend tests against Postgres, and the frontend lint and build |
 | Docker | Dockerfiles and `docker-compose.full.yml` written, not yet built ([decision 39](docs/decisions.md)) |
 | Public demo and GIF | Not deployed or recorded yet: [docs/DEPLOY.md](docs/DEPLOY.md), [docs/demo_script.md](docs/demo_script.md) |
 | `docs/dataset_report.md` | Written before verification and the split; regenerate with `make report` |
