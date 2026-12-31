@@ -1,4 +1,15 @@
+<p align="center">
+  <img src="docs/media/banner.webp" width="100%" alt="CallSense banner: what happened on that call?">
+</p>
+
 # CallSense – multi-agent post-call intelligence
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3.12-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
+  <img src="https://img.shields.io/badge/LangGraph-agents-4b3aa8?style=flat-square" alt="LangGraph agents">
+  <img src="https://img.shields.io/badge/MCP-8_tools-6d5bd0?style=flat-square" alt="MCP 8 tools">
+  <img src="https://img.shields.io/badge/Next.js-16-111111?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16">
+</p>
 
 Transcript of a finished support call in → **summary, entities, compliance flags and CRM follow-ups out, with a
 human approving every action before it runs.** Specialist agents (triage, extractor, compliance, summary, planner)
@@ -9,6 +20,16 @@ are orchestrated by LangGraph; actions execute through a custom MCP server over 
 > [docs/SOP.md](docs/SOP.md)), and the dataset is ready: 300 synthetic transcripts, 150 human-verified gold labels
 > and a frozen 50 dev / 100 test split. **The evaluation (E0–E5) has not been run yet**, so there are no result
 > numbers; the results table stays empty until `eval/results/` has output. See [Current status](#current-status).
+
+## See it
+
+<img src="docs/media/call.webp" width="100%" alt="A call page: the agent pipeline above the masked transcript">
+
+**One call.** The agents that will run, next to the transcript with personal details masked.
+
+<img src="docs/media/calls.webp" width="100%" alt="List of synthetic support calls">
+
+**All calls.** Both screenshots show synthetic data, before any agent run.
 
 ## How it works
 
